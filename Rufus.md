@@ -1,4 +1,4 @@
-## The Resourceful USB Formatting Utility (BETA)
+## The Reliable USB Formatting Utility (BETA)
 **Download:**  
   
 Click [here](https://github.com/downloads/pbatard/rufus/rufus.exe) to download the latest version.  
