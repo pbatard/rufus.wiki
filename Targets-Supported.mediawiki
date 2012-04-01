@@ -12,6 +12,7 @@ The way Rufus supports XP as well as any WinPE 1.x based installation media (200
 # <code>txtsetup.sif</code> is parsed to find if the <code>/minint</code> option was provided
 # The USB target is formatted as bootable NTFS and the ISO content is extracted as is.
 # <code>setupldr.bin</code> is copied to the root directory of the USB as <code>bootmgr</code>, and <code>txtsetup.sif</code> as well as <code>ntdetect.com</code> are also copied to root.
+# If <code>/minint</code> is not in use then <code>\txtsetup.sif</code> sees the line <code>SetupSourceDevice = "\device\harddisk1\partition1"</code> added under the <code>[SetupData]</code> section.
 # <code>\bootmgr</code> is patched as follows:
 ** If Windows 2003 is used, then the CRC check for the 32 bit part is disabled (<code>0x00002060: 0x74 0x03 -> 0xEB 0x1A</code>)
 ** If <code>/minint</code> was provided and a <code>\minint</code> exists on the CD, nothing is patched
@@ -20,14 +21,12 @@ The way Rufus supports XP as well as any WinPE 1.x based installation media (200
 *** A custom MBR that prompts the user to press for a key to boot from the USB if a bootable HDD is detected and that also masquerades BIOS drives 0x80 (USB) as 0x81 and 0x81 (first bootable HDD) as 0x80 is also installed. For more info about this custom MBR, see [https://github.com/pbatard/rufus/tree/master/res/mbr]
 *** Because of the masquerading above <code>rdisk(0)</code> is replaced with <code>rdisk(1)</code> so that <code>bootmgr</code>/<code>setupldr</code> properly uses the masqueraded USB (seen as 0x81 rather than 0x80) as the source for setup files
 *** <code>$WIN_NT$_~BT</code> is also replaced with <code>i386</code> to have the setup process locate the initial setup files.
-# If <code>/minint</code> is not in use then <code>\txtsetup.sif</code> sees the line <code>SetupSourceDevice = "\device\harddisk1\partition1"</code> added under the <code>[SetupData]</code> section.
 ===Windows 2003===
 Same limitations as Windows XP, except for SP. Windows 2003 ISOs should work from first release. Note however that we patch setupldr.bin to remove the CRC check on the 32 bit part (which we also patch), and only the stupldr.bin from 2003 SP1 was tested.<br />
 If your Windows 2003 installation media came as 2 CDs, you should copy the content of the second CD onto the USB after Rufus has finished extracting the first one. Or you can just provide the content of CD2 later on as requested.
-===BartPE and other WinPE 1.x based ISOs==
+===BartPE and other WinPE 1.x based ISOs===
 
 ===Windows Vista, Windows 7, Windows 8 Preview===
 These platforms should work without special considerations needed.
 ==Linux==
 ==Others==
-===BartPE===
