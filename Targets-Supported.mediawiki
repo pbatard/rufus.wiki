@@ -14,7 +14,6 @@ The way Rufus supports XP as well as any WinPE 1.x based installation media (200
 # <code>setupldr.bin</code> is copied to the root directory of the USB as <code>bootmgr</code>, and <code>txtsetup.sif</code> as well as <code>ntdetect.com</code> are also copied to root.
 # If <code>/minint</code> is not in use then <code>\txtsetup.sif</code> sees the line <code>SetupSourceDevice = "\device\harddisk1\partition1"</code> added under the <code>[SetupData]</code> section.
 # <code>\bootmgr</code> is patched as follows:
-** If Windows 2003 is used, then the CRC check for the 32 bit part is disabled (<code>0x00002060: 0x74 0x03 -> 0xEB 0x1A</code>)
 ** If <code>/minint</code> was provided and a <code>\minint</code> exists on the CD, nothing is patched
 ** If the CD uses <code>\i386</code>, then <code>\bootmgr</code> is patched to replace <code>\minint\txtsetup.sif</code> and <code>\minint\system32\</code> with <code>\i386\txtsetup.sif</code> and <code>\i386\system32\</code> repectively (regardless of whether the <code>/minint</code> option is used or not)
 ** If <code>/minint</code> is not in use then the following is also applied:
@@ -22,7 +21,8 @@ The way Rufus supports XP as well as any WinPE 1.x based installation media (200
 *** Because of the masquerading above <code>rdisk(0)</code> is replaced with <code>rdisk(1)</code> so that <code>bootmgr</code>/<code>setupldr</code> properly uses the masqueraded USB (seen as 0x81 rather than 0x80) as the source for setup files
 *** <code>$WIN_NT$_~BT</code> is also replaced with <code>i386</code> to have the setup process locate the initial setup files.
 ===Windows 2003===
-Same limitations as Windows XP, except for SP. Windows 2003 ISOs should work from first release. Note however that we patch setupldr.bin to remove the CRC check on the 32 bit part (which we also patch), and only the stupldr.bin from 2003 SP1 was tested.<br />
+Same limitations as Windows XP, except for SP. Windows 2003 ISOs should work from first release. The detection/patching is the same as for XP with the following addon: if <code>\bootmgr</code> is patched, its CRC check for the 32 bit part is also disabled (<code>0x00002060: 0x74 0x03</code> &rarr; <code>0xEB 0x1A</code>). We expect the CRC disable patch to work on all version of Windows 2003, but it was only tested on 2003 R2 with SP1.
+
 If your Windows 2003 installation media came as 2 CDs, you should copy the content of the second CD onto the USB after Rufus has finished extracting the first one. Or you can just provide the content of CD2 later on as requested.
 ===BartPE and other WinPE 1.x based ISOs===
 
