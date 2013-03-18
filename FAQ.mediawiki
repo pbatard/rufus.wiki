@@ -1,0 +1,66 @@
+= General =
+
+== Who are you? Who or what is Akeo? ==
+
+I'm just a [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast and Software Developer residing in Ireland. ''Akeo'' is the name of my company, but it's really all just a one man operation.
+
+== Why is Rufus development so slow? ==
+
+A few reasons:
+# I have a regular 9 to 5 job (in another company than ''Akeo''), so all of my public software development activities have to occur in my '''limited''' spare time.
+# Rufus is only '''one''' of the many Open Source projects in which I participate.
+# See [https://github.com/pbatard/libwdi/wiki/Backlog here].
+
+== Why did you create Rufus? ==
+
+Mostly because I really can't stand proprietary software and I grew tired of seeing everyone use the old and limited HPUSBFW formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting little challenge. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
+
+= Rufus Features =
+
+== Do you plan to add multiboot support? ==
+
+No.<br />
+If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then you want to perform '''custom''' sysadmin operations, which quickly becomes a pain in the ass to automate because no 2 people ever want the same thing. If you want to use your flash drive as a sysadmin would, then it's only fair that you should strive to acquire sysadmin skills to do that yourself. On the other hand, if you need a tool to handle multiboot for you, you're probably not quite ready to perform sysadmin stuff, so you'd better stick with a single bootable entity.
+
+== Do you plan to add multiple partition support? ==
+
+Not at this stage.<br />
+I briefly toyed with the idea, but I don't think it's worth it, especially as it's a lot more than just creating a bunch of partitions. As with multiboot, you're probably much better off acquiring the knowledge of doing it yourself, than relying on an automated tool to do that for you, and have no clue what's going on when you run into trouble.
+
+== Do you plan to add Linux persistent data support (e.g. for Ubuntu)? ==
+
+Not unless I get a lot of free time on my hands, which is unlikely to happen.<br />
+Once you boot the OS, you should have everything you need to create some space for peristent data, so there's no real need for Rufus to do that.
+
+== Do you plan to add commandline support? ==
+
+Yes.<br />
+It's in [https://github.com/pbatard/rufus/issues/111 progress], but don't expect anything fast.
+
+== Do you plan to port Rufus to Linux/OS X/U-Name-It? ==
+
+No.<br />
+I just don't have enough time for that, and Rufus was designed to work very closely with the Windows APIs in the first place, so porting it would just take too much work. Also, most of these platforms already have tools that should help you achieve what you want. As a matter of fact. Rufus does rely on non Windows tools such as [http://www.syslinux.org Syslinux], [http://ms-sys.sourceforge.net ms-sys] or the bad blocks check feature from [http://e2fsprogs.sourceforge.net e2fsprogs], so most of the capabilities Rufus provides can be obtained on other platforms.
+
+= Rufus Behaviour =
+
+== Rufus connects to the internet, but I didn't ask it to - what the heck? ==
+
+That is a result of the check for update feature and the '''name''' of the executable you use. Depending on the name of the Rufus executable you downloaded, the check for update will or will not be enabled by default. In the second case, you will be prompted to decide whether you want to let Rufus access the internet to check for updates, to which you can say no if you want.
+
+To explain this behaviour, I have to provide some history:<br />
+As a software user, I too prefer to use software that is opt in, i.e. that lets users know that it may try to connect to the internet, and asks users for their permission before it attempts to do so.
+
+As such, initially, I was planning to make Rufus opt-in always.
+However, I got requests from people redistributing Rufus NOT to prompt the user with regards to connecting to the internet, on account that some people would be confused by the question.
+
+How could I solve this dilemma then? Simple:
+If you look at [http://rufus.akeo.ie/downloads/] you'll see there are actually 2 versions of the latest Rufus version, one called <code>rufus_v#.#.#.exe</code> and the other called <code>rufus.exe</code>. They are essentially the same binary file (<code>rufus.exe</code> is actually just a symbolic link to the first one on the web server). However, when Rufus starts, it checks checks for the name of its executable, and if it finds that it is called "rufus.exe", it does not display the question on whether a user wants to check for update, and enables that check automatically.
+
+On the other hand, if you launch <code>rufus_v#.#.#.exe</code> (or any version of Rufus that isn't named <code>rufus.exe</code>), you '''will''' be prompted on whether you want to enable the check for updates, in which case you have the option to disable it altogether, as well as find more information about the information we collect.
+
+If by any chance you downloaded <code>rufus.exe</code> (or accepted the prompt without realizing it), and want to disable the update check you can one of the following:
+# Go to ''About'' &rarr; ''Updates'' and set the ''Check for updates:'' dropdown to disabled
+# Press <code>Alt-R</code> in Rufus: You should get a message that states <code>Application registry keys successfully deleted</code> (since we need to write some information in the registry for the update check as well). Then if you exit Rufus and launch it again (as long as you are not launching <code>rufus.exe</code> but <code>rufus#something.exe<code>), you will see the initial opt-in prompt and have an opportunity to refuse. 
+
+== Does Rufus createe/modify registry keys? ==
