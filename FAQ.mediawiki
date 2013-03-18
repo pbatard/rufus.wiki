@@ -45,7 +45,7 @@ I just don't have enough time for that, and Rufus was designed to work very clos
 
 = Rufus Behaviour =
 
-== Rufus connects to the internet, but I didn't ask it to - what the heck? ==
+== Rufus connects to the internet, but I never allowed it to - what the heck? ==
 
 That is a result of the check for update feature and the '''name''' of the executable you use. Depending on the name of the Rufus executable you downloaded, the check for update will or will not be enabled by default. In the second case, you will be prompted to decide whether you want to let Rufus access the internet to check for updates, to which you can say no if you want.
 
