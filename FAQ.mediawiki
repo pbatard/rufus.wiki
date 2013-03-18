@@ -20,27 +20,27 @@ Mostly because I really can't stand proprietary software and I grew tired of see
 
 == Do you plan to add multiboot support? ==
 
-No.<br />
+'''No'''.<br />
 If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then you want to perform '''custom''' sysadmin operations, which quickly becomes a pain in the ass to automate because no 2 people ever want the same thing. If you want to use your flash drive as a sysadmin would, then it's only fair that you should strive to acquire sysadmin skills to do that yourself. On the other hand, if you need a tool to handle multiboot for you, you're probably not quite ready to perform sysadmin stuff, so you'd better stick with a single bootable entity.
 
 == Do you plan to add multiple partition support? ==
 
-Not at this stage.<br />
+'''Not at this stage'''.<br />
 I briefly toyed with the idea, but I don't think it's worth it, especially as it's a lot more than just creating a bunch of partitions. As with multiboot, you're probably much better off acquiring the knowledge of doing it yourself, than relying on an automated tool to do that for you, and have no clue what's going on when you run into trouble.
 
 == Do you plan to add Linux persistent data support (e.g. for Ubuntu)? ==
 
-Not unless I get a lot of free time on my hands, which is unlikely to happen.<br />
+'''No''' (unless I get a lot of free time on my hands, which is unlikely to happen).<br />
 Once you boot the OS, you should have everything you need to create some space for peristent data, so there's no real need for Rufus to do that.
 
 == Do you plan to add commandline support? ==
 
-Yes.<br />
+'''Yes'''.<br />
 It's in [https://github.com/pbatard/rufus/issues/111 progress], but don't expect anything fast.
 
 == Do you plan to port Rufus to Linux/OS X/Some other OS? ==
 
-No.<br />
+'''No'''.<br />
 I just don't have enough time for that, and Rufus was designed to work very closely with the Windows APIs in the first place, so porting it would just take too much work. Also, most of these platforms already have tools that should help you achieve what you want. As a matter of fact. Rufus does rely on non Windows tools such as [http://www.syslinux.org Syslinux], [http://ms-sys.sourceforge.net ms-sys] or the bad blocks check feature from [http://e2fsprogs.sourceforge.net e2fsprogs], so most of the capabilities Rufus provides can be obtained on other platforms.
 
 = Rufus Behaviour =
