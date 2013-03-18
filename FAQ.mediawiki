@@ -2,7 +2,7 @@
 
 == Who are you? Who or what is Akeo? ==
 
-I'm just a [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast and Software Developer residing in Ireland<br />
+I'm just a [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast and Software Developer, currently residing in Ireland<br />
 ''Akeo'' is the name of my company, but it's all really just a one man operation, in my spare time.
 
 == Why is Rufus development so slow? ==
