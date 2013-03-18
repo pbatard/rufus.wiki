@@ -16,7 +16,7 @@ A few reasons:
 
 Mostly because I really can't stand proprietary software and I grew tired of seeing everyone use the old and limited HPUSBFW formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting little challenge. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
 
-= Rufus Features =
+= Planned Features =
 
 == Do you plan to add multiboot support? ==
 
