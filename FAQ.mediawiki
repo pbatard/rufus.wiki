@@ -81,7 +81,7 @@ This Local Group Policy, and the associated Registry settings, are restored to t
 
 = Post flash drive creation behaviour =
 
-== Help! I've used the iso X, but after it boots, I have problem Y ==
+== Help! I've used iso X, but after it boots, I'm encountering problem Y ==
 
 The short answer: If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
 
