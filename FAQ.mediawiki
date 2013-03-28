@@ -48,7 +48,7 @@ Then again, Rufus is Free Software, so if anybody wants to try to port it to ano
 
 == Help, my USB drive is not detected! ==
 
-Try [[FAQ#wiki-List_of_Rufus_cheat_modes|Alt-F]]
+Try [[FAQ#wiki-List_of_Rufus_cheat_modes|Alt-F]].
 
 == Why does Rufus need elevated privileges to run? ==
 
