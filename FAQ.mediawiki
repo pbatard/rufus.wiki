@@ -79,6 +79,17 @@ These keys can be deleted by pressing <code>Alt-R</code> while Rufus is running.
 Also, while Rufus is running, Rufus will modify the Local Group Policy so that you don't get a Windows notification about a newly inserted USB device. Otherwise, Windows will prompt you to choose what you want to do with the device, which is annoying when all you probably want to do is use Rufus to format it.
 This Local Group Policy, and the associated Registry settings, are restored to their original value when Rufus exits.
 
+= Post flash drive creation behaviour =
+
+== Help! I've used the iso X, but after it boots, I have problem Y ==
+
+The short answer: If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
+
+The long answer: As you can expect, there are plenty of ISOs, with plenty of different boot processes out there (If only all ISOs actually booted the same way. But there's El Torito with emulation, Syslinux, NTLDR, bootmgr, EFI, which are all '''completely''' different to setup), and once boot has been achieved, there's nothing guaranteeing that whatever application has been booted (OS installer, live/recovery system, utility...) will actually work with an USB drive. If an application was designed to boot from optical media, it may very well still try to access subsequent files from optical media and completely ignore what is present on USB.
+
+As you can understand, there are way too many bootable ISOs out there for me to become familiar with each one, and tell you how to make the one you are trying to use work... if it can work at all.<br />
+Once the application has booted, you should really take it with the developers or the community of users of that application, if you want to get help, as they will be much more suited to provide it.
+
 = List of Rufus cheat modes =
 
 * <code>Alt-F</code> - Enable fixed disk detection:<br />This '''UNSUPPORTED''' mode will let Rufus detect and format USB drives such as USB HDDs, which it doesn't do by default. The reason is that we consider that this is a risky operation as Rufus is also meant to be used by non technical-savvy people. For instance, someone may keep an USB HDD as a backup drive, and may inadvertently format it and would be prone to lose their data if USB HDD was enabled by default. Thus, if you use Rufus with fixed disk detection enabled, '''you are on your own!'''<br />
