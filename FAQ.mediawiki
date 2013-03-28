@@ -2,14 +2,14 @@
 
 == Who are you? Who or what is Akeo? ==
 
-I'm just a [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast and Software Developer, currently residing in Ireland<br />
-''Akeo'' is the name of my company, but it's all really just a one man operation, that I conduct in my spare time.
+I'm an unaffiliated Software Developer and [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast, who simply enjoys contributing to Open Source projects.<br />
+''Akeo'' is the name of my company. But it's really just a one man operation, conducted in my spare time, so please don't expect it to have the same level of resources as Microsoft, Google or Apple when it comes to development or support.
 
 == Why is Rufus development so slow? ==
 
 A few reasons:
-# I have a regular 9 to 5 job (in another company than ''Akeo''), so all of my public software development activities have to occur in my '''limited''' spare time.
-# Rufus is only '''one''' of the many Open Source projects in which I participate.
+# I have a regular 9 to 5 job (in company other than ''Akeo''), so all of my public software development activities occur in my spare time, which is '''limited'''.
+# Rufus is only '''one''' of the [http://libusbx.org many] [http://libwdi.akeo.ie/ Open] [http://code.google.com/p/akeo/ Source] [http://sourceforge.net/apps/trac/cecd/wiki projects] in which I participate.
 # See [https://github.com/pbatard/libwdi/wiki/Backlog here].
 
 == Why did you create Rufus? ==
@@ -41,7 +41,8 @@ It's in [https://github.com/pbatard/rufus/issues/111 progress], but don't expect
 == Do you plan to port Rufus to Linux/OS X/Some other OS? ==
 
 '''No'''.<br />
-I just don't have enough time for that, and Rufus was designed to work very closely with the Windows APIs in the first place, so porting it would just take too much work. Also, most of these platforms already have tools that should help you achieve what you want. As a matter of fact. Rufus does rely on non Windows tools such as [http://www.syslinux.org Syslinux], [http://ms-sys.sourceforge.net ms-sys] or the bad blocks check feature from [http://e2fsprogs.sourceforge.net e2fsprogs], so most of the capabilities Rufus provides can be obtained on other platforms.
+I simply don't have enough time for that and also, Rufus was designed to work very closely with the Windows APIs, so porting it would take a lot of work. Moreover, most of these platforms already have the tools to help you achieved the same as what Rufus does (though perhaps not in as convenient a package). As a matter of fact, Rufus does rely on non Windows tools such as [http://www.syslinux.org Syslinux], [http://ms-sys.sourceforge.net ms-sys] or the bad blocks check feature from [http://e2fsprogs.sourceforge.net e2fsprogs], at least these capabilities should be accessible obtained on other platforms.
+Then again, Rufus is Free Software, so if anybody wants to try to port it to another platform, they should have everything they need to do so.
 
 = Rufus Behaviour =
 
