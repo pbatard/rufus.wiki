@@ -83,9 +83,9 @@ This Local Group Policy, and the associated Registry settings, are restored to t
 
 == Help! I've used iso X, but after it boots, I'm encountering problem Y ==
 
-The short answer: If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
+''The short answer'': If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
 
-The long answer: As you can expect, there are plenty of ISOs, with plenty of different boot processes out there (If only all ISOs actually booted the same way. But there's El Torito with emulation, Syslinux, NTLDR, bootmgr, EFI, which are all '''completely''' different to setup), and once boot has been achieved, there's nothing guaranteeing that whatever application has been booted (OS installer, live/recovery system, utility...) will actually work with an USB drive. If an application was designed to boot from optical media, it may very well still try to access subsequent files from optical media and completely ignore what is present on USB.
+''The long answer'': As you can expect, there are plenty of ISOs, with plenty of different boot processes out there (If only all ISOs actually booted the same way. But there's El Torito with emulation, Syslinux, NTLDR, bootmgr, EFI, which are all '''completely''' different to setup), and once boot has been achieved, there's nothing guaranteeing that whatever application has been booted (OS installer, live/recovery system, utility...) will actually work with an USB drive. If an application was designed to boot from optical media, it may very well still try to access subsequent files from optical media and completely ignore what is present on USB.
 
 As you can understand, there are way too many bootable ISOs out there for me to become familiar with each one, and tell you how to make the one you are trying to use work... if it can work at all.<br />
 Once the application has booted, you should really take it with the developers or the community of users of that application, if you want to get help, as they will be much more suited to provide it.
