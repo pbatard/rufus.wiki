@@ -14,7 +14,7 @@ A few reasons:
 
 == Why did you create Rufus? ==
 
-Mostly because I found that I really couldn't stand proprietary software and grew tired of seeing everyone use the trusted, but old and limited [http://h30499.www3.hp.com/t5/Business-PCs-Compaq-Elite-Pro/Where-on-hp-com-can-I-download-HPUSBFW-exe/td-p/2343149 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting challenge, so I just went for it. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
+Mostly because I found that I really can't stand proprietary software and grew tired of seeing everybody use the trusted, yet old and limited [http://h30499.www3.hp.com/t5/Business-PCs-Compaq-Elite-Pro/Where-on-hp-com-can-I-download-HPUSBFW-exe/td-p/2343149 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting challenge, so I just went for it. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
 
 = Planned Features =
 
