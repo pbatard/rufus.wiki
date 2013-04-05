@@ -2,26 +2,28 @@
 
 == Who are you? Who or what is Akeo? ==
 
-I'm an unaffiliated Software Developer and [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast, who simply enjoys contributing to Open Source projects.<br />
-''Akeo'' is the name of my company. But it's really just a one man operation, conducted in my spare time, so please don't expect it to have the same level of resources as Microsoft, Google or Apple when it comes to development or support.
+I'm an unaffiliated Software Developer who is also a [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast and Open Source projects contributor.<br />
+''Akeo'' is the name of my company, but it's really just a one-man operation that I conduct in my spare time, so please don't expect it to have the same level of resources as Microsoft, Google or Apple when it comes to development or support...
 
 == Why isn't Rufus development faster? ==
 
 A few reasons:
-# I have a regular 9 to 5 job (in company other than ''Akeo''), so all of my public software development activities occur in my spare time, which is '''limited'''.
-# Rufus is only '''one''' of the [http://libusbx.org many] [http://libwdi.akeo.ie/ Open] [http://code.google.com/p/akeo/ Source] [http://sourceforge.net/apps/trac/cecd/wiki projects] in which I participate.
+# I have a regular 9 to 5 job (in company other than ''Akeo'') so all of my public software development activities have to occur in my '''limited''' spare time.
+# Rufus is only '''one''' of the [http://libusbx.org many] [http://libwdi.akeo.ie/ Open] [http://code.google.com/p/akeo/ Source] [http://sourceforge.net/apps/trac/cecd/wiki projects] in which I try to participate.
 # See [https://github.com/pbatard/libwdi/wiki/Backlog here].
 
 == Why did you create Rufus? ==
 
-Mostly because I really can't stand proprietary software and I grew tired of seeing everyone use the old and limited [http://h30499.www3.hp.com/t5/Business-PCs-Compaq-Elite-Pro/Where-on-hp-com-can-I-download-HPUSBFW-exe/td-p/2343149 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting little challenge. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
+Mostly because I found that I really couldn't stand proprietary software and grew tired of seeing everyone use the trusted, but old and limited [http://h30499.www3.hp.com/t5/Business-PCs-Compaq-Elite-Pro/Where-on-hp-com-can-I-download-HPUSBFW-exe/td-p/2343149 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting challenge, so I just went for it. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
 
 = Planned Features =
 
 == Do you plan to add multiboot support? ==
 
 '''No'''.<br />
-If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then you want to perform '''custom''' sysadmin operations, which quickly becomes a pain in the ass to automate because no 2 people ever want the same thing. If you want to use your flash drive as a sysadmin would, then it's only fair that you should strive to acquire sysadmin skills to do that yourself. On the other hand, if you need a tool to handle multiboot for you, you're probably not quite ready to perform sysadmin stuff, so you'd better stick with a single bootable entity.
+If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then you want to perform '''custom''' sysadmin operations, and that quickly becomes a pain in the ass to automate because no two people ever want the same thing from such automation. If you want to use your flash drive in a sysadmin manner, then I would say that you should strive to acquire sysadmin skills first, to be able to add multiboot exactly as you want it. If, on the other hand, you need a tool to handle multiboot for you, you're probably not quite ready to perform sysadmin stuff, so I would advise you to stick with a single boot USB drive, and just switch images when needed.
+
+Now, if you really insist on using Rufus as as base for multiboot, you might be interested in [http://www.rmprepusb.com/tutorials/rufus this tutorial from our friends at RMPrepUSB]... or you might as well switch to using [http://www.rmprepusb.com/home/what-you-can-do-with-rmprepusb RMPrepUSB] altogether, as it's probably what you're really looking for.
 
 == Do you plan to add multiple partition support? ==
 
