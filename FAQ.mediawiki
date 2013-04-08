@@ -79,11 +79,13 @@ If by any chance you downloaded <code>rufus.exe</code> (or accepted the prompt w
 
 == Does Rufus create/modify registry keys? ==
 
-Whether you enable or disable the check for updates, Rufus needs to store some registry keys under <code>HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\</code>.
+'''Yes'''<br />
+1. Whether you enable or disable the check for updates, Rufus needs to store some registry keys under <code>HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\</code> so that it can identify whether the check for update was enabled by the end-user, and how this check should behave (how frequent, when the last check was ran, etc.).
 These keys can be deleted by pressing <code>Alt-R</code> while Rufus is running.
 
-Also, while Rufus is running, Rufus will modify the Local Group Policy so that you don't get a Windows notification about a newly inserted USB device. Otherwise, Windows will prompt you to choose what you want to do with the device, which is annoying when all you probably want to do is use Rufus to format it.
-This Local Group Policy, and the associated Registry settings, are restored to their original value when Rufus exits.
+2. Also, while Rufus is running, it '''temporarily''' modifies the [http://en.wikipedia.org/wiki/Group_Policy#Local_Group_Policy Local Group Policy] so that you don't get a Windows notification about a newly inserted USB device. If we weren't doing that, Windows would prompt you to choose what you want to do with the device, which is annoying when all you probably want to do is use Rufus to format it.
+This Local Group Policy, and the associated Registry settings, are restored to their original value when Rufus exits (and if there are any residuals, they are the result of Windows not properly reverting the policy changes, rather than Rufus, as we make sure we restore the policies exactly as we found them).
+For more on this, please have a look at [https://github.com/pbatard/rufus/blob/master/src/rufus.c#L1900 <code>SetLGP()</code>] [https://github.com/pbatard/rufus/blob/master/src/rufus.c#L1981 calls] in <code>rufus.c</code>, and the implementation of <code>SetLGP()</code> in [https://github.com/pbatard/rufus/blob/master/src/stdfn.c#L305 <code>stdfn.c</code>].
 
 = Post flash drive creation behaviour =
 
