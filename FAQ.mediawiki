@@ -63,7 +63,7 @@ As such, you '''must''' have the right to run applications will elevated privile
 That is a result of the check for update feature and the '''name''' of the executable you use. Depending on the name of the Rufus executable you downloaded, the check for update will or will not be enabled by default. In the second case, you will be prompted to decide whether you want to let Rufus access the internet to check for updates, to which you can say no if you want.
 
 To explain this behaviour, I have to provide some history:<br />
-As a software user, I too prefer to use software that is opt in, i.e. that lets users know that it may try to connect to the internet, and asks users for their permission before it attempts to do so.
+As a software user, I too prefer to use software that is [http://en.wikipedia.org/wiki/Opt_in_e-mail opt-in], i.e. that lets users know that it may try to connect to the internet, and asks users for their permission before it attempts to do so.
 
 As such, initially, I was planning to make Rufus opt-in always.
 However, I got requests from people redistributing Rufus NOT to prompt the user with regards to connecting to the internet, on account that some people would be confused by the question.
