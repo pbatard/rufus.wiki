@@ -107,3 +107,10 @@ Once the application has booted, you should really take it with the developers o
 * <code>Alt-S</code> - Disable size limit for ISOs:<br />By default, Rufus will not copy ISOs that are larger than in size than the target USB drive. If this is enabled, the size check is disabled.<br />
 * <code>Alt-D</code> - Delete the <code>NoDriveTypeAutorun</code> key on exit:<br />This key is used to disable Windows popup messages when an USB drive is plugged in. Rufus does modify it through the use of Local Group Policies. This is only useful if the app crashed and it was enabled.<br />
 
+= List of software and hardware Rufus isn't compatible with =
+
+If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, by going as far as preventing operations that are 100% legitimate.<br />
+If you want to use Rufus, I would '''strongly''' advise to use a different alternative than any of the items below:
+* [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
+* [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
+* [http://www.eset.ie/ie/home/products/smart-security/ ESET Smart Security] 
