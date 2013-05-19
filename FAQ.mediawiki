@@ -16,6 +16,10 @@ A few reasons:
 
 Mostly because I found that I really can't stand proprietary software and grew tired of seeing everybody use the trusted, yet old and limited [http://h30499.www3.hp.com/t5/Business-PCs-Compaq-Elite-Pro/Where-on-hp-com-can-I-download-HPUSBFW-exe/td-p/2343149 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting challenge, so I just went for it. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
 
+== I e-mailed you some time ago, but you never replied - what gives? ==
+
+I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy where I will see your mail, leave it to reply later because I have something more pressing going on, and then forget about it. I'm only human here. So if you think I have been ignoring your mail, you can always wait a little while and try to remind me about it.
+
 = Planned Features =
 
 == Do you plan to add multiboot support? ==
@@ -88,9 +92,21 @@ This Local Group Policy, and the associated Registry settings, are restored to t
 
 Oh, and since I'm getting some very vocal complaints about this, if you freak out about an application modifying registry keys and/or using the methodology ([http://msdn.microsoft.com/en-us/library/windows/desktop/ee663280.aspx Group Policies]) that Microsoft advocates system administrators to use when changing Windows settings, then you're probably better off not using Windows at all. Seriously.
 
-= Post flash drive creation behaviour =
+= Flash drive creation behaviour =
 
-== Help! I've used iso X, but after it boots, I'm encountering problem Y ==
+== I'm trying to work with an ISO, but Rufus says it's unsupported - what can I do? ==
+
+Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO format Rufus doesn't support are very custom and not used very much.
+
+However, if the bootable content is ISO based, which would be the case for most unsupported El Torito bootable ISOs, you can usually work around the limitation, by doing the following. For this example, I am going to use the [http://www.seagate.com/support/downloads/item/seatools-dos-master/ SeaTools for DOS] bootable ISO image provided by Seagate. The other tool that you should also have installed for the following is the invaluable [http://www.7-zip.org/ 7-zip].
+
+The steps then are as follows:
+# Create a bootable USB from Rufus using FAT32 for the file system and FreeDOS as the target
+# Open the seatools.iso with 7-zip. In this case, you will see something like this:<br/>[[images/seatools_1.png|none|frame|SeaTools ISO content]]
+# In this case, the content of the root drive doesn't seem to contain the DOS files. However the <tt>SeaTools.ima</tt> file looks interesting, as it appears to be a virtual disk image. Let's open it with 7-zip (just double click on the file):<br/>[[images/seatools_2.png|none|frame|SeaTools.ima content]]
+# That's more like it! These are DOS files. Simply extract them to the root of the bootable USB you created with Rufus (overwriting existing files if needed) and see how it goes. 
+
+== I've used iso X, but after it boots, I'm encountering problem Y ==
 
 ''The short answer'': If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
 
