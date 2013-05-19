@@ -104,7 +104,7 @@ The steps then are as follows:
 # Create a bootable USB from Rufus using FAT32 for the file system and FreeDOS as the target
 # Open the seatools.iso with 7-zip. In this case, you will see something like this:<br/>[[images/seatools_1.png|none|frame|SeaTools ISO content]]
 # In this case, the content of the root drive doesn't seem to contain the DOS files. However the <tt>SeaTools.ima</tt> file looks interesting, as it appears to be a virtual disk image. Let's open it with 7-zip (just double click on the file):<br/>[[images/seatools_2.png|none|frame|SeaTools.ima content]]
-# That's more like it!<br/>These are DOS files, so you can try extracting them to the root of the bootable USB you created with Rufus (overwriting existing files if needed) and see how it goes.
+# That's more like it! These are DOS files, so you can try extracting them to the root of the bootable USB you created with Rufus (overwriting existing files if needed) and see how it goes...
 
 == I've used iso X, but after it boots, I'm encountering problem Y ==
 
