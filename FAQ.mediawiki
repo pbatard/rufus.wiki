@@ -16,7 +16,7 @@ A few reasons:
 
 Mostly because I found that I really can't stand proprietary software and grew tired of seeing everybody use the trusted, yet old and limited [http://h30499.www3.hp.com/t5/Business-PCs-Compaq-Elite-Pro/Where-on-hp-com-can-I-download-HPUSBFW-exe/td-p/2343149 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting challenge, so I just went for it. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
 
-== I e-mailed you some time ago, but you never replied - what gives? ==
+== I contacted you some time ago, but you never replied - why? ==
 
 I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy where I will see your mail, leave it to reply later because I have something more pressing going on, and then forget about it. I'm only human here. So if you think I have been ignoring your mail, you can always wait a little while and try to remind me about it.
 
@@ -62,7 +62,7 @@ Formatting a drive, and even more so altering its boot record, '''is''' a privil
 If unprivileged users had the ability to perform it, then the first malicious application ran as a non-elevated user could do all sorts of nasty things. It doesn't matter whether the drive is an USB flash drive or a system disk, the same restrictions apply.<br />
 As such, you '''must''' have the right to run applications will elevated privileges if you run Rufus, and '''no''', it is not possible to create a version of Rufus that doesn't require elevation.
 
-== Rufus connects to the internet, but I never allowed it to - what the heck? ==
+== Rufus connects to the internet, but I never allowed it to - why? ==
 
 That is a result of the check for update feature and the '''name''' of the executable you use. Depending on the name of the Rufus executable you downloaded, the check for update will or will not be enabled by default. In the second case, you will be prompted to decide whether you want to let Rufus access the internet to check for updates, to which you can say no if you want.
 
