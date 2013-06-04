@@ -18,7 +18,8 @@ Mostly because I found that I really can't stand proprietary software and grew t
 
 == I contacted you some time ago, but you never replied - why? ==
 
-I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy where I will see your mail, leave it to reply later because I have something more pressing going on, and then forget about it. I'm only human here. So if you think I have been ignoring your mail, you can always wait a little while and try to remind me about it.
+I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy where I will see your mail, make a mental note to reply to it later because I have something more pressing going on, and then forget about it. Yes, I'm afraid I'm only human...<br />
+But if you think I have been forgetting about your mail, you can always wait a little and send a gentle reminder ;)
 
 = Planned Features =
 
@@ -114,6 +115,18 @@ The steps then are as follows:
 
 As you can understand, there are way too many bootable ISOs out there for me to become familiar with each one, and tell you how to make the one you are trying to use work... if it can work at all.<br />
 Once the application has booted, you should really take it with the developers or the community of users of that application, if you want to get help, as they will be much more suited to provide it.
+
+=== Windows XP installation issues ===
+
+Unfortunately, and unlike what is the case for later versions of Windows, the XP installation process was never designed by Microsoft to be USB compatible. This means that one of the first things an "XP-from-USB" installer application does, including Rufus, is to try to apply some kind of workaround to the XP installation process. For instance, some XP USB installers use a virtual optical drive emulation layer, others will try to modify the installation files, etc.
+
+However, any time you apply a workaround, especially if you don't have the testing resources of Microsoft, you introduce a risk that a specific environment you can't test against will break things. This may be due to some form of BIOS incompatibility, hardware configuration, and so on.
+
+In the vast majority of cases, the installation of Windows XP from an USB drive created by Rufus should work fine. But you may be one of the unlucky few who find that it doesn't with the specific hardware you are trying to install XP on.
+
+Hopefully, you will understand that, as a developer with limited development time, I am reluctant to invest resources for the support of a specific hardware configuration, especially if it is the installation of an OS that will be [http://www.microsoft.com/en-us/windows/endofsupport.aspx officially retired by Microsoft very soon]. The reality is that only a handful of people will benefit from identifying and fixing issues that seem to occur on specific hardware, whereas a lot more people could benefit from adding general features to Rufus, such as localization, and therefore, spending time identifying rare XP installation errors doesn't seem a good investment. This being said, remember that Rufus is 100% Open Source, so if you or someone else wants to invest the time figuring out why your XP installation fails and how to fix it, I'll be happy to accept a patch.
+
+Still, if you are one of the few unlucky people running into an issue during the installation of XP from an USB drive created by Rufus, I would also dvise you to try one of the other tools that can perform the same, but that use a different method, such as [http://www.rmprepusb.com RMPrepUSB], [http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3 Universal USB Installer] or [http://unetbootin.sourceforge.net UNetbootin].
 
 = List of Rufus cheat modes =
 
