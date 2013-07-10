@@ -56,6 +56,7 @@ Then again, Rufus is Free Software, so if anybody wants to try to port it to ano
 == Help, my USB drive is not detected! ==
 
 Try to check <tt>List fixed (non flash) or unpartitioned USB disks</tt> in the advanced options (To display the advanced options, click on the white triangle) or [[FAQ#wiki-List_of_Rufus_cheat_modes|Alt-F]].<br />
+[[images/list_fixed_drive.png|none|frame|List fixed drives]]
 Note however that formatting non flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
 == Why does Rufus need elevated privileges to run? ==
