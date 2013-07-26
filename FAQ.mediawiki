@@ -28,7 +28,7 @@ But if you think I have been forgetting about your mail, you can always wait a l
 '''Yes!''' I'm actually [https://github.com/pbatard/rufus/commits/localization working on it right now].
 Just bear in mind that, as I explained above, the time I can devote to developing Rufus is limited, and that properly localizing an application is '''a lot more''' than just translating a bunch of strings and recompiling the app. 
 
-=== Will I have to download a different version of Rufus for each language? ===
+=== Will I have to download a different file for each language? ===
 
 Currently, my plan is to embed the translation of what '''I''' consider the 25 or so most prevalent languages into a single version of Rufus, and then have a separate localization file for other languages. This means that, if your language is one the 25 I have selected, you shouldn't have to download anything else but the main version of Rufus. And even if you language is outside these 25, you should just have to download an extra localization file (a process which I'll try to automate), while the main app will remain exactly the same.
 
