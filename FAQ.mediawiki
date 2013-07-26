@@ -34,31 +34,37 @@ Currently, my plan is to embed the translation of what '''I''' consider the 25 o
 
 The current [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''semi arbitrary'''] list of the language I am planning to support by default in the Rufus executable is as follows (in alphabetical order):
 
-* Arabic
-* Chinese (Simplified?)
-* Czech
-* Danish
-* Dutch
-* English
-* Finnish
-* French
-* German
-* Greek
-* Hebrew
-* Hungarian
-* Italian
-* Japanese
-* Korean
-* Norwegian
-* Polish
-* Portuguese
-* Russian
-* Slovak
-* Slovenian
-* Spanish
-* Swedish
-* Thai
-* Turkish
+{|
+| Arabic
+| English
+| Hebrew
+| Norwegian
+| Slovenian
+|-
+| Chinese (Simplified?)
+| Finnish
+| Hungarian
+| Polish
+| Spanish
+|-
+| Czech
+| French
+| Italian
+| Portuguese
+| Swedish
+|-
+| Danish
+| German
+| Japanese
+| Russian
+| Thai
+|-
+| Dutch
+| Greek
+| Korean
+| Slovak
+| Turkish
+|}
 
 Depending on how much space the above takes, I may add or remove some languages, so this is by no means a definitive list. It can change at any time, according to whatever I please. You are also free to complain to me if your language is not on the list above.
 
