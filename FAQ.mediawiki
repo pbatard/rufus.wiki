@@ -23,6 +23,57 @@ But if you think I have been forgetting about your mail, you can always wait a l
 
 = Planned Features =
 
+== Do you plan to localize Rufus into other languages? ==
+
+'''Yes!''' I'm actually [https://github.com/pbatard/rufus/commits/localization working on it right now].
+Just bear in mind that, as I explained above, the time I can devote to developing Rufus is limited, and that properly localizing an application is '''a lot more''' than just translating a bunch of strings and recompiling the app. 
+
+=== Will I have to download a different version of Rufus for each language? ===
+
+Currently, my plan is to embed the translation of what '''I''' consider the 25 or so most prevalent languages into a single version of Rufus, and then have a separate localization file for other languages. This means that, if your language is one the 25 I have selected, you shouldn't have to download anything else but the main version of Rufus. And even if you language is outside these 25, you should just have to download an extra localization file (a process which I'll try to automate), while the main app will remain exactly the same.
+
+The current [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''semi arbitrary'''] list of the language I am planning to support by default in the Rufus executable is as follows (in alphabetical order):
+
+* Arabic
+* Chinese (Simplified?)
+* Czech
+* Danish
+* Dutch
+* English
+* Finnish
+* French
+* German
+* Greek
+* Hebrew
+* Hungarian
+* Italian
+* Japanese
+* Korean
+* Norwegian
+* Polish
+* Portuguese
+* Russian
+* Slovak
+* Slovenian
+* Spanish
+* Swedish
+* Thai
+* Turkish
+
+Depending on how much space the above takes, I may add or remove some languages, so this is by no means a definitive list. It can change at any time, according to whatever I please. You are also free to complain to me if your language is not on the list above.
+
+=== Will you accept translation for language X? ===
+
+Absolutely! However I am not ready right now to give the details on how you can produce a translation, as I first need to add the base code for localization, and then write a guide telling you how you should translate messages.
+
+But if you are interested, I would love to hear from you as the only translators I have so far are for:
+* French
+* Hungarian
+* Italian
+* Russian
+
+If you want to register your interest for a specific translation, please send me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>.
+
 == Do you plan to add multiboot support? ==
 
 '''No'''.<br />
