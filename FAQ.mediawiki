@@ -16,10 +16,32 @@ A few reasons:
 
 Mostly because I found that I really can't stand proprietary software and grew tired of seeing everybody use the trusted, yet old and limited [http://h30499.www3.hp.com/t5/Business-PCs-Compaq-Elite-Pro/Where-on-hp-com-can-I-download-HPUSBFW-exe/td-p/2343149 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting challenge, so I just went for it. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
 
+== Why don't you sell Rufus? ==
+
+Let me ask you this then: Would you pay $.99 for an utility that simply creates bootable USBs?<br/>
+Or would you just pick one of the many free alternatives?
+
+Heck, even '''I''' would not pay $.99 for such an utility, despite being accurately aware of the costs associated with its development.
+
+So, even if it ultimately costs me, I'd much rather try to benefit millions of users, instead of just a few thousands.
+
+Besides, with the code being Free Source (which is a very deliberate choice as Rufus would never be as good as it is if it was closed source, and that's because it is able to [http://www.ridgecrop.demon.co.uk/index.htm?fat32format.htm leverage] [http://e2fsprogs.sourceforge.net the] [http://www.freedos.org/ great] [http://www.syslinux.org/wiki/index.php/The_Syslinux_Project work] [http://ms-sys.sourceforge.net/ of] [http://www.gnu.org/software/libcdio/ others]!), anybody could recompile and distribute the same version free of charge. So I don't see much of any other choice, really, than providing it for free.
+
 == I contacted you some time ago, but you never replied - why? ==
 
 I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy where I will see your mail, make a mental note to reply to it later because I have something more pressing going on, and then forget about it. Yes, I'm afraid I'm only human...<br />
 But if you think I have been forgetting about your mail, you can always wait a little and send a gentle reminder ;)
+
+== Why can't you just add the feature I want? I mean, you're a developer - it shouldn't be that hard! ==
+
+Well, there's no good way to answer that question without sounding like a condescending #"£$%, so I'll be brutally honest:
+
+# As already pointed out, I don't get paid for developing Rufus. At all.<br />Even with ads and a million downloads, I'm not going to come close to what I'd consider a suitable minimal wage (and you better believe that I am not a greedy person!).<br />So any time I invest in developing Rufus is time that costs '''me''' and that I have to compensate from another source. Therefore, since I can't work on Rufus full time, I have to prioritize features and fixes that are likely to benefit a large number of people.<br />As such if the issue is that you can't boot on '''your''' specific machine (when everybody else's machine seems to be fine) or you are using an obscure ISO image, or you are experiencing a problem with Rufus under conditions that very few other people are expected to meet, I will most likely push your request to the bottom of the pile of what I am planning to work on next.
+# I can't stress that one enough: '''Developing doesn't stop with adding code!'''<br />To give you an idea, I estimate that, right now, I am spending more than 33% of my "development" time on non code related activities, such as answering e-mails that relate to features that were previously added, regression testing to make sure previously added features don't break anything, etc.<br />So let me give you '''Pete's rule''' there: ''In the lifetime of an Open Source project, only 10 percent of the time spent adding a feature is actually spent on implementing it in the code.'' The other 90 percent are spent supporting that feature. If you don't plan spending 9 times as much supporting a feature than what what you plan adding the code for it, don't add the feature!<br />This means that, whenever you ask me to add a feature or fix an issue that only you seem to be experiencing, I also try to estimate how much time I will need to spend supporting it besides the code change, and depending on the outcome of that estimation, the odds of the change being "quick and easy" may not actually be in your favour.
+# Developing '''is''' hard, and even adding the code takes '''much''' longer than you think!<br />To illustrate this, let me give you an example from now later than the last thing I spent time on: Because I want localization support to allow translators to modify any aspect of the UI as they see fit, to accommodate for their translations, I added a feature that can resize any control from a simple set of instructions provided in a translation control file. Now, outside of parsing these instructions, you'd think that, once you have both the identifier for the target control and the desired increase in dimensions, an Operating System such as Windows would make it super-easy to just resize anything you want, right?</br>
+Wrong. The Windows resizing methods work fine as long as your control is a simple button or text box. But if you try to use the same method to resize a dialog box, you'll find that it produces unexpected results.
+Cue in a '''2 hours''' session where various advice was perused and various things were tried, such as directly hooking in <tt>Dwmapi.dll</tt> to use <tt>DwmGetWindowAttribute()</tt> (which is a Vista and later specific call, so requires special time-consumming-to-implement handling), before finally settling on using <tt>AdjustWindowRectEx</tt> to get the dimensions of the borders, as this is what you need to add when resizing a dialog.<br/>
+That's 2 hours, just to achieve something super-elementary such as having a function call that can resize both a control and a dialog. And when developing anything for Windows, '''IT'S ALWAYS LIKE THAT!''' <sup>But I wouldn't want to have it any other way ;)</sup>
 
 = Planned Features =
 
