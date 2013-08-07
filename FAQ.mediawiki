@@ -96,6 +96,7 @@ But if you are interested, I would love to hear from you as the only translators
 * French
 * Hungarian
 * Italian
+* Polish
 * Russian
 
 If you want to register your interest for a specific translation, please send me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>.
