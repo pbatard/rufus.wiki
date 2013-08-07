@@ -60,7 +60,7 @@ The current [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''semi arbi
 | Norwegian
 | Slovenian
 |-
-| Chinese (Simplified?)
+| Chinese (Traditional)
 | Finnish
 | Hungarian
 | Polish
@@ -69,7 +69,7 @@ The current [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''semi arbi
 | Czech
 | French
 | Italian
-| Portuguese
+| Brazilian Portuguese
 | Swedish
 |-
 | Danish
@@ -92,6 +92,7 @@ Depending on how much space the above takes, I may add or remove some languages,
 Absolutely! However I am not ready right now to give the details on how you can produce a translation, as I first need to add the base code for localization, and then write a guide telling you how you should translate messages.
 
 But if you are interested, I would love to hear from you as the only translators I have so far are for:
+* Brazilian Portuguese
 * French
 * Hungarian
 * Italian
