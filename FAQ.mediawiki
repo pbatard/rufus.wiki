@@ -1,3 +1,9 @@
+= DUDE, YOUR SITE IS DOWN!! WHERE CAN I DOWNLOAD RUFUS? =
+
+I know. There is an unavoidable server downtime (which has been announced for a few weeks now), starting on Saturday 2013.08.10 at 01:00 GMT. Since the server IP will change, it may take 12 to 24 hours before you can access the site again.
+
+During that time, please see [http://reboot.pro/index.php?app=downloads&showfile=145 HERE] for the latest version of Rufus.
+
 = General =
 
 == Who are you? Who or what is Akeo? ==
