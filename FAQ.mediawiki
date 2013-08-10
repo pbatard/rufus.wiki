@@ -218,6 +218,12 @@ Still, with Rufus being 100% Open Source, if you or someone else want to spend t
 
 Finally, you may also want to try one of the other tools that can perform XP installation, but use a different method, such as [http://www.rmprepusb.com RMPrepUSB], [http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3 Universal USB Installer] or [http://unetbootin.sourceforge.net UNetbootin].
 
+== I used an EFI bootable ISO based on grub, but all I get is the grub prompt ==
+
+This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
+
+In this case, you need to select <tt>GPT partition scheme for UEFI computer</tt>, and the grub.efi boot should work as expected.
+
 = List of Rufus cheat modes =
 
 * <code>Alt-F</code> - Enable fixed disk detection:<br />This is the same as enabling <tt>List fixed (non flash) or unpartitioned USB disks</tt> in the advanced options. This '''UNSUPPORTED''' mode will let Rufus detect and format USB drives such as USB HDDs, which it doesn't do by default. The reason is that we consider that this is a risky operation as Rufus is also meant to be used by non technical-savvy people. For instance, someone may keep an USB HDD as a backup drive, and may inadvertently format it and would be prone to lose their data if USB HDD was enabled by default. Thus, if you use Rufus with fixed disk detection enabled, '''you are on your own!'''<br />
