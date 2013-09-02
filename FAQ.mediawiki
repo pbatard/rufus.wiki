@@ -219,17 +219,17 @@ Still, with Rufus being 100% Open Source, if you or someone else want to spend t
 
 Finally, you may also want to try one of the other tools that can perform XP installation, but use a different method, such as [http://www.rmprepusb.com RMPrepUSB], [http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3 Universal USB Installer] or [http://unetbootin.sourceforge.net UNetbootin].
 
-== How can I remove the "Press any key to boot from USB" prompt for the USB? ==
+== How can I remove the "Press any key to boot from USB" prompt? ==
 
 First of all, a little reminder as to why this prompt is here in the first place.
 
 By default, the Windows installation process is a two step one. The first step is to boot from USB and copy the installation files to the hard drive, and the second step (after reboot), is to boot from the hard drive and continue the installation.
 
-Obviously, if Rufus creates an USB that will always boot, regardless of the step being executed, unattended installations of Windows would be impossible, as someone would need to be in front of the computer after the first step is completed to remove the USB or change the BIOS option and ensure the computer will boot from the HDD.
+Obviously, if Rufus creates an USB that will always boot, regardless of the step being executed, unattended installations of Windows would be impossible, as someone would need to be in front of the computer to remove the USB or change the BIOS option after the first step is completed to ensure the computer boots from the HDD.
 
-By installing an MBR that prompts the user and will default to boot from the HDD if no action is taken (and it is bootable - if not the USB is always booted), Rufus lets users perform unattended installation of Windows, which is a very desirable feature. As a matter of fact, the "Press any key to boot from USB" prompt mimics the "Press any key to boot from CD" prompt you get when installing Windows from optical media. 
+By installing an MBR that prompts the user and will default to boot from the HDD if no action is taken (and it is bootable - if not the USB is always booted), Rufus does let users perform unattended installation of Windows, which is a very desirable feature. As a matter of fact, the "Press any key to boot from USB" prompt mimics the "Press any key to boot from CD" prompt you get when installing Windows from optical media, so in that respect, Rufus tries to be as close as possible to the behaviour one would get when installing from the CD or DVD.
 
-Now, if for any reason you want to disable that prompt and ensure that the USB will always boot no matter whar, here's what you should do:
+Now, there may be some cases where you still want to disable that prompt, and ensure that your USB will boot always. If so, here's what you should do:
 [[images/disable_rufus_mbr.png|none|frame|Disable Rufus MBR]]
 
 # Click on the arrow to display the advanced options.
