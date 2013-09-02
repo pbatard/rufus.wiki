@@ -219,6 +219,22 @@ Still, with Rufus being 100% Open Source, if you or someone else want to spend t
 
 Finally, you may also want to try one of the other tools that can perform XP installation, but use a different method, such as [http://www.rmprepusb.com RMPrepUSB], [http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3 Universal USB Installer] or [http://unetbootin.sourceforge.net UNetbootin].
 
+== How can I remove the "Press any key to boot from USB" prompt for the USB? ==
+
+First of all, a little reminder as to why this prompt is here in the first place.
+
+By default, the Windows installation process is a two step one. The first step is to boot from USB and copy the installation files to the hard drive, and the second step (after reboot), is to boot from the hard drive and continue the installation.
+
+Obviously, if Rufus creates an USB that will always boot, regardless of the step being executed, unattended installations of Windows would be impossible, as someone would need to be in front of the computer after the first step is completed to remove the USB or change the BIOS option and ensure the computer will boot from the HDD.
+
+By installing an MBR that prompts the user and will default to boot from the HDD if no action is taken (and it is bootable - if not the USB is always booted), Rufus lets users perform unattended installation of Windows, which is a very desirable feature. As a matter of fact, the "Press any key to boot from USB" prompt mimics the "Press any key to boot from CD" prompt you get when installing Windows from optical media. 
+
+Now, if for any reason you want to disable that prompt and ensure that the USB will always boot no matter whar, here's what you should do:
+[[images/disable_rufus_mbr.png|none|frame|Disable Rufus MBR]]
+
+# Click on the arrow to display the advanced options.
+# Uncheck the checkbox for "Use Rufus MBR with BIOS ID:", which should have been checked by default.
+
 == I used an EFI bootable ISO based on grub, but all I get is the grub prompt ==
 
 This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
