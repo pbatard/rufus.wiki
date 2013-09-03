@@ -93,12 +93,14 @@ Absolutely! However I am not ready right now to give the details on how you can 
 
 But if you are interested, I would love to hear from you as the only translators I have so far are for:
 * Brazilian Portuguese
+* Chinese
 * Dutch
 * French
 * Hungarian
 * Italian
 * Polish
 * Russian
+* Spanish
 
 If you want to register your interest for a specific translation, please send me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>.
 
