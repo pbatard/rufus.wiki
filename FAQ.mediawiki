@@ -233,7 +233,7 @@ When Starting the installation of openSUSE, you may get the error:
 
  Try again?
 
-If that is the case, you should answer <tt>Yes</tt> and on the "YaST2" prompt that appears enter <tt>/media.1</tt> in the "Directory" field (you can leave the "Repository Name" field empty). Then you should be able to proceed with the installation.
+If that is the case, you should answer <tt>Yes</tt> and on the ''YaST2'' prompt that appears and enter <tt>/media.1</tt> in the '''Directory''' field (you can leave the '''Repository Name''' field empty). Then you should be able to proceed with the installation.
 
 == How can I remove the "Press any key to boot from USB" prompt? ==
 
