@@ -223,16 +223,16 @@ Finally, you may also want to try one of the other tools that can perform XP ins
 
 === openSUSE installation issues ===
 When Starting the installation of openSUSE, you may get the error:
+<pre>
+Unable to create repository from URL 'hd:/?device=/dev/disk/by-id/usb-Your_USB_Brand_AABBCCDDEEFF1234567890-0:0-part1'.
 
- Unable to create repository from URL 'hd:/?device=/dev/disk/by-id/usb-Your_USB_Brand_AABBCCDDEEFF1234567890-0:0-part1'.
+Details:
+[|] Valid metadata not found at the specified URL
+History:
+ - [|] Repository type can't be determined.
 
- Details:
- [|] Valid metadata not found at the specified URL
- History:
-  - [|] Repository type can't be determined.
-
- Try again?
-
+Try again?
+</pre>
 If that is the case, you should answer <tt>Yes</tt> and on the ''YaST2'' prompt that appears and enter <tt>/media.1</tt> in the '''Directory''' field (you can leave the '''Repository Name''' field empty). Then you should be able to proceed with the installation.
 
 == How can I remove the "Press any key to boot from USB" prompt? ==
