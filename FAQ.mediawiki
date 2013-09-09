@@ -179,7 +179,7 @@ For more on this, please have a look at [https://github.com/pbatard/rufus/blob/m
 
 Oh, and since I'm getting some very vocal complaints about this, if you freak out about an application modifying registry keys and/or using the methodology ([http://msdn.microsoft.com/en-us/library/windows/desktop/ee663280.aspx Group Policies]) that Microsoft advocates system administrators to use when changing Windows settings, then you're probably better off not using Windows at all. Seriously.
 
-= Flash drive creation behaviour =
+= Flash drive creation and boot behaviour =
 
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
@@ -220,6 +220,20 @@ This being said:
 Still, with Rufus being 100% Open Source, if you or someone else want to spend time to figure what Rufus should do to make your XP installation work, I'll be happy to accept a patch.
 
 Finally, you may also want to try one of the other tools that can perform XP installation, but use a different method, such as [http://www.rmprepusb.com RMPrepUSB], [http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3 Universal USB Installer] or [http://unetbootin.sourceforge.net UNetbootin].
+
+=== openSUSE installation issues ===
+When Starting the installation of openSUSE, you may get the error:
+
+ Unable to create repository from URL 'hd:/?device=/dev/disk/by-id/usb-Your_USB_Brand_AABBCCDDEEFF1234567890-0:0-part1'.
+
+ Details:
+ [|] Valid metadata not found at the specified URL
+ History:
+  - [|] Repository type can't be determined.
+
+ Try again?
+
+If that is the case, you should answer <tt>Yes</tt> and on the "YaST2" prompt that appears enter <tt>/media.1</tt> in the "Directory" field (you can leave the "Repository Name" field empty). Then you should be able to proceed with the installation.
 
 == How can I remove the "Press any key to boot from USB" prompt? ==
 
