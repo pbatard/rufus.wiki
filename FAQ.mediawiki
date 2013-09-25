@@ -194,6 +194,14 @@ The steps then are as follows:
 # In this case, the content of the root drive doesn't seem to contain the DOS files. However the <tt>SeaTools.ima</tt> file looks interesting, as it appears to be a virtual disk image. Let's open it with 7-zip (just double click on the file):<br/>[[images/seatools_2.png|none|frame|SeaTools.ima content]]
 # That's more like it! These are DOS files, so you can try extracting them to the root of the bootable USB you created with Rufus (overwriting existing files if needed) and see how it goes...
 
+== Error writing file: [0x00000015] The device is not ready ==
+
+This error has been reported by a handful of people when using various ISOs and trying to create a bootable ''USB 3.0'' flash drive. It appears to be due to connecting an USB 3.0 device through an extension cable, or using devices with flaky connection and is not an issue with Rufus (yes, even if other bootable USB creation tools don't seem to have that issue!).
+
+The reason is that USB 3.0 is '''''fast''''' and therefore very prone to cross-talk and interferences if the connection to the device is of poor quality, due to a bad cable/connector. When that happens, a temporary disconnection of the flash drive may occur, and because Rufus is usually faster to transfer data than the other tools, it will be less forgiving.
+
+If many people seem to experience this issue, I may add code that attempts to retry the writing of the file if that happens, but the issue, really, is that your USB 3.0 flash drive is probably not using a solid connection, and you should try to take measures to avoid that.
+
 == I've used iso X, but after it boots, I'm encountering problem Y ==
 
 ''The short answer'': If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
@@ -221,14 +229,6 @@ This being said:
 Still, with Rufus being 100% Open Source, if you or someone else want to spend time to figure what Rufus should do to make your XP installation work, I'll be happy to accept a patch.
 
 Finally, you may also want to try one of the other tools that can perform XP installation, but use a different method, such as [http://www.rmprepusb.com RMPrepUSB], [http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3 Universal USB Installer] or [http://unetbootin.sourceforge.net UNetbootin].
-
-=== Error writing file: [0x00000015] The device is not ready ===
-
-This error has been reported by a handful of people when using various ISOs and trying to create a bootable ''USB 3.0'' flash drive. It appears to be due to connecting an USB 3.0 device through an extension cable, or using devices with flaky connection and is not an issue with Rufus (yes, even if other bootable USB creation tools don't seem to have that issue!).
-
-The reason is that USB 3.0 is '''''fast''''' and therefore very prone to cross-talk and interferences if the connection to the device is of poor quality, due to a bad cable/connector. When that happens, a temporary disconnection of the flash drive may occur, and because Rufus is usually faster to transfer data than the other tools, it will be less forgiving.
-
-If many people seem to experience this issue, I may add code that attempts to retry the writing of the file if that happens, but the issue, really, is that your USB 3.0 flash drive is probably not using a solid connection, and you should try to take measures to avoid that.
 
 === openSUSE installation issues ===
 When Starting the installation of openSUSE, you may get the error:
