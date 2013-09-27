@@ -266,7 +266,7 @@ Now, there may be some cases where you still want to disable that prompt, and en
 
 This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
 
-In this case, you need to select <tt>GPT partition scheme for UEFI computer</tt>, and the grub.efi boot should work as expected.
+In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>, and the grub.efi boot should work as expected.
 
 = List of Rufus cheat modes =
 
