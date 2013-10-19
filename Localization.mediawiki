@@ -1,1 +1,44 @@
-This page will contain instructions on how to add a new translation to Rufus.
+= Introduction =
+
+The release version of Rufus is intended to natively support about 25 languages (i.e. a single executable will support '''ALL''' 25 languages at once), as well as add the possibility to support additional languages through the use of an external localization file.
+
+All of this is accomplished through the use of a simple <code>.loc</code> file, containing a set of elementary commands that can:
+* Change the text being displayed on a UI element (including dialog titles)
+* Change the font and font size to be used for the text display ('''not implemented in v1.4.0''')
+* Change the orientation of text back and forth between left-to-right and right-to-left ('''not implemented in v1.4.0''')
+* Change the size of an UI element (including dialog windows)
+* Change the position of an UI element in its dialog window
+
+Using this elementary set of commands, described in details below, we believe that Rufus provides translator with everything needed to produce a seamless translation of Rufus into their own language.
+
+= Translating Rufus =
+
+== Prerequisites ==
+
+Before you start translation Rufus, you should:
+* Send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
+* Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [[http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM]]. In other words, please try to use something a bit better than Windows Notepad...
+* Download and install the Windows 7 SDK. Go [[http://www.microsoft.com/en-us/download/details.aspx?id=8442 here]], click Download and then select <code>GRMSDK_EN_DVD.iso</code> if you're running a 32 bit system or <code>GRMSDKZ_EN_DVD.iso</code> if you're running a 64 bit system. Note that this download is about 570 MB. To install the SDK, use [[http://www.7-zip.org/ 7-zip]] to extract the ISO content into a directory and run <code>setup.exe</code>.
+* Download an install [[http://resedit.net resedit]] (you '''MUST''' have the SDK installed for resedit to work)
+* Download the <code>new_translation.loc</code>
+* Download <code>rufus.rc</code> and <code>resource.h</code>
+
+= What's not translatable =
+
+* The main dialog title
+* The GPLv3 license
+* The additional copyrights content in the About dialog
+* Any message that appears only in the log (The log is meant for troubleshooting, so I need to be able to understand it!)
+
+= FAQ =
+
+=== Why do I have to install more than 500 MB of data just to figure out the control names? ===
+
+I too wish there was a better solution that use resedit, but this is the closest to the interactive resource editor that comes with Visual Studio, and anything else will result in you having to guess the control names. Right now, this is really the only way I have found to ensure that you have access to all the information you need, so please bear with it.
+
+=== Could we have a button to reload a .loc file... ===
+
+...instead of having to launch Rufus again every time we modify a translation?
+
+I'd like to be able to provide such a feature, but this is more complicated that it looks, because it requires keeping track and reverting any change that was applied. Especially, this is not as simple as simply parsing a <code>.loc</code> file in reverse order, and just inverting the commands.<br />
+All in all, adding such a feature would probably require about 2 weeks of coding, which I really can't afford if the only benefit is to avoid a minor inconvenience for translators, sorry (remember that I only develop Rufus in my spare time, and that Rufus is only '''one''' of the projects that requires my time).
