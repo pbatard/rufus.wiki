@@ -15,11 +15,23 @@ Using this elementary set of commands, described in details below, we believe th
 
 Before you start translation Rufus, you should:
 * Send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
+* Ensure that you have a recent version of 7-zip installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM]. In other words, please try to use something a bit better than Windows Notepad...
-* Download and install the Windows 7 SDK. Go [http://www.microsoft.com/en-us/download/details.aspx?id=8442 here], click Download and then select <code>GRMSDK_EN_DVD.iso</code> if you're running a 32 bit system or <code>GRMSDKZ_EN_DVD.iso</code> if you're running a 64 bit system. Note that this download is about 570 MB. To install the SDK, use [http://www.7-zip.org/ 7-zip] to extract the ISO content into a directory and run <code>setup.exe</code>. If you get a warning about NET 4.0 not being installed, just ignore it (select '''OK''')
-* Download an install [http://resedit.net resedit] (you '''MUST''' have the SDK installed for resedit to work)
-* Download the <code>new_translation.loc</code>
-* Download <code>rufus.rc</code> and <code>resource.h</code>
+* Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See below for how to setup ResEdit.
+* Download the <code>new_translation.loc</code> file.
+
+=== Resedit installation ===
+
+ResEdit is required to find out the IDs you should use with some of the commands below, as not all of them are listed in the default <code>new_translation.loc</code> file. It allows you to visually identify an ID by looking at UI template used by Rufus. To setup ResEdit:
+
+* Download ResEdit from http://www.resedit.net/ and extract it to <code>C:\ResEdit\</code>. Make sure to download the 32 or 64 bit version according to your platform. Note that, unlike what is specified on the ResEdit download page, you do '''NOT''' need to install the Windows 7 SDK, as we take care of this in the next step.
+* Download the [https://github.com/pbatard/rufus/raw/master/res/localization/include.7z MinGW includes] and save the file in <code>C:\ResEdit\</code>.
+* Navigate to <code>C:\ResEdit\</code>, then right click on the <code>include.7z</code> you just downloaded and select "Extract Here"
+* A new include directory should be extracted
+* Launch ResEdit. You should be prompted by the following dialog:<br />Select Yes.
+* Navigate to the directory you extracted the include files or just type <code>C:\ResEdit\include</code>:
+
+ResEdit should now be properly configure to view RC files.
 
 == loc commands ==
 
@@ -37,7 +49,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 '''Parameters:'''<br />
 :* <code>"zh-CN"</code> (in quotes):<br/>The [http://en.wikipedia.org/wiki/IETF_language_tag IETF language tag] for Simplified Chinese in the China region. You should use the IETF language tag that matches the main region where your translation will apply. For instance, if you create a French translation, that will apply for both France and the French-speaking Canada region, you should use <code>"fr-FR"</code> rather than <code>"fr-CA"</code> and then add the LCID for French-Canadian (see below). To find the IETF language tag you should at the tags starting on page 14 (LCID <code>0x0401</code>) of the [http://download.microsoft.com/download/9/5/E/95EF66AF-9026-4BB0-A41D-A4F81802D92C/%5BMS-LCID%5D.pdf MS-LCID PDF] document.
 :* <code>"Chinese Simplified (简体中文)"</code> (in quotes):<br/>The designation of the language as it should appear in the (upcoming) language selection menu. This should be the name of the language, '''in English''', followed by the designation of the language, in its own tongue, between parenthesis.
-:* <code>0x0404, 0x0804, 0x0c04, 0x1004, 0x1404</code>:<br/>A set of Microsoft LCIDs to which this translation should apply, '''separated by a comma'''. These numeric values are what Windows uses internally to identify a language and region (in a manner equivalent to an IETF language tag). You can use either the [http://download.microsoft.com/download/9/5/E/95EF66AF-9026-4BB0-A41D-A4F81802D92C/%5BMS-LCID%5D.pdf MS-LCID PDF] document above or [http://msdn.microsoft.com/en-us/goglobal/bb964664.aspx the list on this page] to find out the LCIDs you should use.<br />In this examples, the list indicates that we want the "Chinese Simplified" translation to apply to ''"Chinese - Taiwan"'' (0x0404), ''"Chinese - People's Republic of China"'' (0x0804), ''"Chinese - Hong Kong SAR"'' (0x0c04), ''"Chinese - Singapore"'' (0x1004) and ''"Chinese - Macao SAR"'' (0x1404). A rule of thumb is that most of the LCIDs you want to apply should be separated by 0x0400 in hexadecimal.
+:* <code>0x0404, 0x0804, 0x0c04, 0x1004, 0x1404</code>:<br/>A set of Microsoft LCIDs to which this translation should apply, '''separated by a comma'''. These numeric values are what Windows uses internally to identify a language and region (in a manner equivalent to an IETF language tag). You can use either the [http://msdn.microsoft.com/en-us/goglobal/bb964664.aspx list on this page] or the [http://download.microsoft.com/download/9/5/E/95EF66AF-9026-4BB0-A41D-A4F81802D92C/%5BMS-LCID%5D.pdf MS-LCID PDF] document above to find out the LCIDs you should use.<br />In this examples, the list indicates that we want the "Chinese Simplified" translation to apply to ''"Chinese - Taiwan"'' (0x0404), ''"Chinese - People's Republic of China"'' (0x0804), ''"Chinese - Hong Kong SAR"'' (0x0c04), ''"Chinese - Singapore"'' (0x1004) and ''"Chinese - Macao SAR"'' (0x1404). A rule of thumb is that most of the LCIDs you want to apply should be separated by 0x0400 in hexadecimal.
 '''Remarks:'''
 : There should be only one <code>l</code> command for each translation.
 |}
@@ -100,10 +112,6 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 * Any message that appears only in the log (The log is meant for troubleshooting, so I need to be able to understand it!)
 
 == FAQ ==
-
-=== Why do I have to install more than 200 MB of data just to figure out the control names? ===
-
-I'll see if I can figure something out, but resedit needs to find some of the headers from the Windows 7 SDK, and Microsoft does not allow redistribution of individual headers, so you must install the full set, using the official Microsoft tools.
 
 === Could we have a button to reload a .loc file... ===
 
