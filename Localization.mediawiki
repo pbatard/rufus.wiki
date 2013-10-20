@@ -89,7 +89,102 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 
 {| style="width:75%" border="1" cellpadding="7"
 |- 
-| style="background:#eef;font-size:110%" | 
+| | 
+==== <code>t</code> (text) ====
+|-
+|'''Synopsis:'''
+: Translate a text element.
+'''Example:'''
+: <code>t IDS_DEVICE_TXT "Periphérique"</code>
+'''Parameters:'''<br />
+:* <code>IDS_DEVICE_TXT</code>:<br/>The ID of the control, dialog window or message to translate.
+:* <code>"Periphérique"</code> (in quotes):<br/>The translated text.
+'''Remarks:'''
+:* As opposed to the <code>m</code> and <code>s</code> commands, all of the IDs that can be used with the <code>t</code> command should be listed in the <code>new_translation.loc</code> file.
+:* Except for the main dialog's title, the <code>t</code> command can also be used to change the title of a dialog window (<code>IDD_</code>).
+|}
+<br />
+
+{| style="width:75%" border="1" cellpadding="7"
+|- 
+| | 
+==== <code>m</code> (move) ====
+|-
+|'''Synopsis:'''
+: Move a dialog control in x and y.
+'''Example:'''
+: <code>m IDC_ADVANCED +36,-5</code>
+'''Parameters:'''<br />
+:* <code>IDC_ADVANCED</code>:<br/>The ID of the control to move.
+:* <code>+36,-5</code>:<br/>The amount of (relative) pixels the control should move in x and y. Here, the <code>IDC_ADVANCED</code> control will move 36 pixels to the right and 5 pixels upwards.
+'''Remarks:'''
+:* A positive x value will move the control right, a negative value left.
+:* A positive y value will move the control down, a negative value up.
+:* If the UI has been scaled (e.g. for high DPI display), the pixel amount will be adjusted to the scaling factor.
+:* This command only applies to UI elements from the dialog. It should not be applied to messages or to the dialog window itself.
+:* If you want to move a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID (see below).
+|}
+<br />
+
+{| style="width:75%" border="1" cellpadding="7"
+|- 
+| | 
+==== <code>s</code> (resize) ====
+|-
+|'''Synopsis:'''
+: Resize a dialog control in width and height.
+'''Example:'''
+: <code>s IDS_CHECK_NOW_GRP +10,0</code>
+'''Parameters:'''<br />
+:* <code>IDS_CHECK_NOW_GRP</code>:<br/>The ID of the control to resize.
+:* <code>+10,0</code>:<br/>The amount of pixels the control should move in width (dx) and height (dy). Here, the <code>IDS_CHECK_NOW_GRP</code> control will be increased 10 pixels in width.
+'''Remarks:'''
+:* During a resize operation, the top left corner of the dialog remains fixed. This means that only the bottom right corner will change position, and you may have to use a move command (<code>m</code>) if you want to re-center the control.
+:* it is possible to use negative values to decrease the control's width or height.
+:* If the UI has been scaled (e.g. for high DPI display), the resize will be adjusted to the scaling factor.
+:* Unlike the move command, the resize command can be used to resize dialog windows.
+:* If you want to resize a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID (see below).
+|}
+<br />
+
+{| style="width:75%" border="1" cellpadding="7"
+|- 
+| | 
+==== <code>d</code> (direction) NOT IMPLEMENTED YET ====
+|-
+|'''Synopsis:'''
+: Switch between left-to-right or right-to-left direction
+'''Example:'''
+: <code>d 1</code>
+'''Parameters:'''<br />
+:* <code>1</code>:<br/><code>1</code> = use right-to-left orientation, <code>0</code> = use left-to-right orientation.
+'''Remarks:'''
+: The text orientation will apply until either a new <code>d</code> or a new <code>l</code> command is encountered.
+: '''THIS COMMAND IS NOT IMPLEMENTED YET'''
+|}
+<br />
+
+{| style="width:75%" border="1" cellpadding="7"
+|- 
+| | 
+==== <code>f</code> (font) NOT IMPLEMENTED YET ====
+|-
+|'''Synopsis:'''
+: Change the type and size of the font
+'''Example:'''
+: <code>f "MS Dialog" 10</code>
+'''Parameters:'''<br />
+:* <code>"MS Dialog"</code> (in quotes):<br/>The font typeface to use.
+:* <code>10</code>: The font size.
+'''Remarks:'''
+: This command cannot be applied to messages or dialog titles.
+: '''THIS COMMAND IS NOT IMPLEMENTED YET'''
+|}
+<br />
+
+{| style="width:75%" border="1" cellpadding="7"
+|- 
+| | 
 ==== <code>T</code> (TODO) ====
 |-
 |'''Synopsis:'''
