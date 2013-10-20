@@ -27,17 +27,17 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 
 {| style="width:75%" border="1" cellpadding="7"
 |- 
-| style="background:#eef;font-size:110%" | 
+| | 
 ==== <code>l</code> (locale) ====
 |-
 |'''Synopsis:'''
-: Define a new translation. (Mandatory)
+: (Mandatory) Define a new translation. 
 '''Example:'''
 : <code>l "zh-CN" "l "zh-CN" "Chinese Simplified (简体中文)" 0x0404, 0x0804, 0x0c04, 0x1004, 0x1404</code>
 '''Parameters:'''<br />
 :* <code>"zh-CN"</code> (in quotes):<br/>The [http://en.wikipedia.org/wiki/IETF_language_tag IETF language tag] for Simplified Chinese in the China region. You should use the IETF language tag that matches the main region where your translation will apply. For instance, if you create a French translation, that will apply for both France and the French-speaking Canada region, you should use <code>"fr-FR"</code> rather than <code>"fr-CA"</code> and then add the LCID for French-Canadian (see below). To find the IETF language tag you should at the tags starting on page 14 (LCID <code>0x0401</code>) of the [http://download.microsoft.com/download/9/5/E/95EF66AF-9026-4BB0-A41D-A4F81802D92C/%5BMS-LCID%5D.pdf MS-LCID PDF] document.
 :* <code>"Chinese Simplified (简体中文)"</code> (in quotes):<br/>The designation of the language as it should appear in the (upcoming) language selection menu. This should be the name of the language, '''in English''', followed by the designation of the language, in its own tongue, between parenthesis.
-:* <code>0x0404, 0x0804, 0x0c04, 0x1004, 0x1404</code>:<br/>A set of Microsoft LCIDs to which this translation should apply, '''separated by a comma'''. These numeric values are what Windows uses internally to identify a language and region (in a manner equivalent to an IETF language tag). You can use either the [http://download.microsoft.com/download/9/5/E/95EF66AF-9026-4BB0-A41D-A4F81802D92C/%5BMS-LCID%5D.pdf MS-LCID PDF] document above or [http://msdn.microsoft.com/en-us/goglobal/bb964664.aspx the list on this page] to find out the LCIDs you should use.<br />In this examples, the list indicates that we want the "Chinese Simplified" translation to apply to "Chinese - Taiwan" (0x0404), "Chinese - People's Republic of China" (0x0804), "Chinese - Hong Kong SAR" (0x0c04), "Chinese - Singapore" (0x1004) and "Chinese - Macao SAR" (0x1404). A rule of thumb is that most of the LCIDs you want to apply should be separated by 0x0400 in hexadecimal.
+:* <code>0x0404, 0x0804, 0x0c04, 0x1004, 0x1404</code>:<br/>A set of Microsoft LCIDs to which this translation should apply, '''separated by a comma'''. These numeric values are what Windows uses internally to identify a language and region (in a manner equivalent to an IETF language tag). You can use either the [http://download.microsoft.com/download/9/5/E/95EF66AF-9026-4BB0-A41D-A4F81802D92C/%5BMS-LCID%5D.pdf MS-LCID PDF] document above or [http://msdn.microsoft.com/en-us/goglobal/bb964664.aspx the list on this page] to find out the LCIDs you should use.<br />In this examples, the list indicates that we want the "Chinese Simplified" translation to apply to ''"Chinese - Taiwan"'' (0x0404), ''"Chinese - People's Republic of China"'' (0x0804), ''"Chinese - Hong Kong SAR"'' (0x0c04), ''"Chinese - Singapore"'' (0x1004) and ''"Chinese - Macao SAR"'' (0x1404). A rule of thumb is that most of the LCIDs you want to apply should be separated by 0x0400 in hexadecimal.
 '''Remarks:'''
 : There should be only one <code>l</code> command for each translation.
 |}
@@ -45,11 +45,11 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 
 {| style="width:75%" border="1" cellpadding="7"
 |- 
-| style="background:#eef;font-size:110%" | 
+| | 
 ==== <code>b</code> (base) ====
 |-
 |'''Synopsis:'''
-: The translation this section should use as its base. (Optional)
+: (Optional) The translation this section should use as its base.
 '''Example:'''
 : <code>b "en-US"</code>
 '''Parameters:'''<br />
@@ -59,6 +59,21 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
+{| style="width:75%" border="1" cellpadding="7"
+|- 
+| | 
+==== <code>g</code> (group) ====
+|-
+|'''Synopsis:'''
+: The dialog or group the next set of commands should apply to. As soon as a <code>g</code> command is encountered,, and until the next <code>g</code> the translation framework considers all commands, such a <code>t</code>, <code>m</code>, <code>s</code> to apply to elements belonging to this dialog (or to messages if the parameter is <code>IDD_MESSAGES</code>).
+'''Example:'''
+: <code>g IDD_ABOUTBOX</code>
+'''Parameters:'''<br />
+:* <code>IDD_ABOUTBOX</code>:<br/>The ID of a dialog (or <code>IDD_MESSAGES</code> for messages). This should always begin with <code>IDD_</code>.
+'''Remarks:'''
+: Please look at the [https://github.com/pbatard/rufus/blob/master/res/localization/new_translation.loc <code>new_translation.loc</code>] file for all the <code>IDD_</code> names allowed for the <code>g</code> command.
+|}
+<br />
 
 {| style="width:75%" border="1" cellpadding="7"
 |- 
