@@ -55,7 +55,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
-{| style="width:75%" border="1" cellpadding="7"
+{| border="1"
 |- 
 | | 
 ==== <code>b</code> (base) ====
@@ -71,7 +71,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
-{| style="width:75%" border="1" cellpadding="7"
+{| border="1"
 |- 
 | | 
 ==== <code>g</code> (group) ====
@@ -87,7 +87,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
-{| style="width:75%" border="1" cellpadding="7"
+{| border="1"
 |- 
 | | 
 ==== <code>t</code> (text) ====
@@ -105,7 +105,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
-{| style="width:75%" border="1" cellpadding="7"
+{| border="1"
 |- 
 | | 
 ==== <code>m</code> (move) ====
@@ -126,7 +126,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
-{| style="width:75%" border="1" cellpadding="7"
+{| border="1"
 |- 
 | | 
 ==== <code>s</code> (resize) ====
@@ -147,7 +147,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
-{| style="width:75%" border="1" cellpadding="7"
+{| border="1"
 |- 
 | | 
 ==== <code>d</code> (direction) NOT IMPLEMENTED YET ====
@@ -157,14 +157,14 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 '''Example:'''
 : <code>d 1</code>
 '''Parameters:'''<br />
-:* <code>1</code>:<br/><code>1</code> = use right-to-left orientation, <code>0</code> = use left-to-right orientation.
+:* <code>1</code>: use right-to-left orientation, <code>0</code>: use left-to-right orientation.
 '''Remarks:'''
 : The text orientation will apply until either a new <code>d</code> or a new <code>l</code> command is encountered.
 : '''THIS COMMAND IS NOT IMPLEMENTED YET'''
 |}
 <br />
 
-{| style="width:75%" border="1" cellpadding="7"
+{| border="1"
 |- 
 | | 
 ==== <code>f</code> (font) NOT IMPLEMENTED YET ====
@@ -174,7 +174,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 '''Example:'''
 : <code>f "MS Dialog" 10</code>
 '''Parameters:'''<br />
-:* <code>"MS Dialog"</code> (in quotes):<br/>The font typeface to use.
+:* <code>"MS Dialog"</code> (in quotes): The font typeface to use. Be mindful that not all typefaces may be available on all systems.
 :* <code>10</code>: The font size.
 '''Remarks:'''
 : This command cannot be applied to messages or dialog titles.
@@ -182,7 +182,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
-{| style="width:75%" border="1" cellpadding="7"
+{| border="1"
 |- 
 | | 
 ==== <code>T</code> (TODO) ====
@@ -198,19 +198,19 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 |}
 <br />
 
+== Which UI elements are not translatable? ==
 
-== What's not translatable ==
-
+For obvious reasons, the following elements are not set to be translatable, and will therefore appear in English in all localizations:
 * The main dialog title
 * The GPLv3 license
 * The additional copyrights content in the About dialog
-* Any message that appears only in the log (The log is meant for troubleshooting, so I need to be able to understand it!)
+* Any message that appears only in the log, as the log is really meant for the app developer in case a user encounters an issue, so I need to be able to understand it!
 
 == FAQ ==
 
-=== Could we have a button to reload a .loc file... ===
+=== Could we have a button to reload a .loc file? ===
 
-...instead of having to launch Rufus again every time we modify a translation?
+Instead of having to launch Rufus again every time we modify a translation...
 
-There too, I'll see what I can do, but this is a bit more complicated that it looks, because it requires keeping track and reverting any change that was applied.<br />
+I'll see what I can do, but this is a bit more complicated that it looks, because it requires keeping track and reverting any change that was applied.<br />
 Right now, I estimate that adding such a feature would probably require about 2 weeks of my time, which I really can't afford for the 1.4.0 release (remember that I only develop Rufus in my spare time, and that it's only '''one''' of the many Open Source projects that compete for my time). I hope you can bear with this inconvenience for now...
