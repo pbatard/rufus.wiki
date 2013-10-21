@@ -210,10 +210,7 @@ For instance, if you want to move the Advanced Options button (white arrow), you
 [[images/resedit.png|none|frame|ResEdit]]
 This tells you that the ID to use with the <code>t</code>, <code>m</code> or <code>s</code> commands is <code>IDC_ADVANCED</code>.
 
-Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can adding (in the <code>g IDD_DIALOG</code> section:)<br />
-<code>m IDC_ADVANCED +36,0</code>
-
-The end result will be something like this:
+Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can add the line <code>m IDC_ADVANCED +36,0</code> (in the <code>g IDD_DIALOG</code> section, which will move the advanced options button 36 pixels to the right, so that the end result looks something like this:
 [[images/move_example.png|none|frame|Move example]]
 
 == How should I test my translation? ==
