@@ -180,23 +180,16 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 : This command cannot be applied to messages or dialog titles.
 : '''THIS COMMAND IS NOT IMPLEMENTED YET'''
 |}
-<br />
 
-{| border="1"
-|- 
-| | 
-==== <code>T</code> (TODO) ====
-|-
-|'''Synopsis:'''
-: TODO
-'''Example:'''
-: <code>TODO</code>
-'''Parameters:'''<br />
-:* <code>TODO</code>:<br/>TODO.
-'''Remarks:'''
-: TODO
-|}
-<br />
+== Using ResEdit to find a control ID ==
+
+If you followed the steps highlighted in the prerequisites, you should have ResEdit installed and properly configured. Using ResEdit, you can easily find out the ID of an UI control that you want to move or resize, and that is not listed in the <code>new_translation.loc</code>, or confirm that the ID you used for a localization command is associated with the right control.
+
+Finding the ID of a control in ResEdit is very simple:
+# If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>). '''You only need to to this once'''.
+# Launch ResEdit, Got to Open project and select the <code>rufus.rc</code> you just saved.
+# Under the Resources tab, scroll down to Dialog and click on the <code>IDD_####</code> for the dialog you are after (eg, for the main Window, click on <code>IDD_DIALOG</code>). An interactive template for the dialog will be displayed
+# Click on the UI element you are interested in modifying, then check the "Properties" tab on the left for the ID element: it will give the ID you should pass the to the loc command.
 
 == Which UI elements are not translatable? ==
 
