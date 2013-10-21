@@ -199,7 +199,7 @@ If you followed the steps highlighted in the prerequisites, you should have ResE
 
 Finding the ID of a control in ResEdit is very simple:
 # If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>). '''You only need to to this once'''.
-# Launch ResEdit, Got to Open project and select the <code>rufus.rc</code> you just saved.
+# Launch ResEdit, Go to Open project and select the <code>rufus.rc</code> you just saved.
 # Under the Resources tab, scroll down to Dialog and click on the <code>IDD_####</code> for the dialog you are after (eg, for the main Window, click on <code>IDD_DIALOG</code>). An interactive template for the dialog will be displayed
 # Click on the UI element you are interested in modifying, then check the "Properties" tab on the left for the ID element: it will give the ID you should pass the to the loc command. For instance, if you want to move the Advanced Options button (white arrow), you can simply click on it to find that its ID is <code>IDC_ADVANCED</code>:
 [[images/resedit.png|none|frame|ResEdit]]
@@ -229,3 +229,11 @@ Instead of having to launch Rufus again every time we modify a translation...
 
 I'll see what I can do, but this is a bit more complicated that it looks, because it requires keeping track and reverting any change that was applied.<br />
 Right now, I estimate that adding such a feature would probably require about 2 weeks of my time, which I really can't afford for the 1.4.0 release (remember that I only develop Rufus in my spare time, and that it's only '''one''' of the many Open Source projects that compete for my time). I hope you can bear with this inconvenience for now...
+
+=== Could we use something like ResEdit instead of 'm' and 's'? ===
+
+If I had all the time in the world then sure, I could create a nice resource editor that lets you position elements graphically (or more likely, let you do that in ResEdit, then compare the original RC against your new one and produce a .loc file our of it) rather than requiring to do it from a text file and relaunch Rufus every time.
+
+Unfortunately, since this effort would only be geared towards helping translators, and, regardless of how critical your work really is, translators will probably not count more than 50 people, the return on investment doesn't seem high enough...
+
+The reality of being an Open Source developer for an application that is relatively successful is that I have way too many other tasks lined up (such as fixing Syslinux v5 support, which is currently [https://github.com/pbatard/rufus/issues/165 broken]), that are bound to impact thousands more people, to see trying to make life a bit easier for ''only'' 50 people being a good use of my time. I wish it was otherwise, but sadly, this is how things are...
