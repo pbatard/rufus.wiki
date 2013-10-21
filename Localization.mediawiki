@@ -26,12 +26,12 @@ ResEdit is required to find out the IDs you should use with some of the commands
 
 * Download ResEdit from http://www.resedit.net/ and extract it to <code>C:\ResEdit\</code>. Make sure to download the 32 or 64 bit version according to your platform. Note that, unlike what is specified on the ResEdit download page, you do '''NOT''' need to install the Windows 7 SDK, as we take care of this in the next step.
 * Download the [https://github.com/pbatard/rufus/raw/master/res/localization/include.7z MinGW includes] and save the file in <code>C:\ResEdit\</code>.
-* Navigate to <code>C:\ResEdit\</code>, then right click on the <code>include.7z</code> you just downloaded and select "Extract Here"
-* A new include directory should be extracted
-* Launch ResEdit. You should be prompted by the following dialog:<br />Select Yes.
-* Navigate to the directory you extracted the include files or just type <code>C:\ResEdit\include</code>:
+* Navigate to <code>C:\ResEdit\</code>, then right click on the <code>include.7z</code> you just downloaded and select "Extract Here":<br/>[[images/resedit_install_1.png|none|frame|ResEdit Install #1]]
+* After the extraction is complete, a new include directory should appear:<br />[[images/resedit_install_2.png|none|frame|ResEdit Install #2]]
+* Launch ResEdit. You should be prompted by the following dialog:<br />[[images/resedit_install_3.png|none|frame|ResEdit Install #3]]Select '''Yes'''.
+* Navigate to the directory you extracted the include files or just type <code>C:\ResEdit\include</code>:<br />[[images/resedit_install_4.png|none|frame|ResEdit Install #4]]
 
-ResEdit should now be properly configure to view RC files.
+Once you have done all of the above, ResEdit should be properly configured to view RC files.
 
 == Starting a new translation ==
 
