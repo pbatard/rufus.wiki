@@ -45,7 +45,7 @@ Once you have done all of the above, ResEdit should be properly configured to vi
 # If needed, add some <code>m</code> or <code>s</code> command, to reposition/resize some of the UI elements to accommodate your translation. For example of how the <code>m</code> and <code>s</code> commands are used, see existing translations from the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] (the file that Rufus uses internally) or refer to the documentation below.
 # Repeat the steps above until you're happy with your translation. Note that you '''MUST''' restart Rufus every time you modify your .loc file as there is no reload option.
 
-== loc commands ==
+== Localization commands ==
 
 The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a set of elementary commands to define translation. The set of supported commands is:
 
@@ -213,7 +213,7 @@ This tells you that the ID to use with the <code>t</code>, <code>m</code> or <co
 Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can add the line <code>m IDC_ADVANCED +36,0</code> (in the <code>g IDD_DIALOG</code> section, which will move the advanced options button 36 pixels to the right, so that the end result looks something like this:
 [[images/move_example.png|none|frame|Move example]]
 
-== How should I test my translation? ==
+== Testing a translation ==
 
 (TODO)
 * Alt-R
@@ -221,6 +221,12 @@ Using this information, if you want to accommodate for the translation of the te
 * non bootable ISO
 * new version
 * -l option
+
+== Useful tips ==
+
+(TODO)
+* If you have a github account, you should be able to edit this guide, since it's a wiki page. If there are elements that you think should be clarified for other translators, just go ahead and and edit this page! Just refer to [http://www.mediawiki.org/wiki/Help:Formatting this guide] for help on how to format text using MediaWiki.
+* Have a look at other translations! You can use the <code>-l</code> option of Rufus to switch languages and, by cross referencing the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>], find if other translators have already solved the same issue you have.
 
 == Which UI elements are not translatable? ==
 
