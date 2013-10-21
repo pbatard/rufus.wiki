@@ -35,14 +35,14 @@ Once you have done all of the above, ResEdit should be properly configured to vi
 
 == Starting a new translation ==
 
-# Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here]
+# Download the very latest version of Rufus ALPHA from [http://rufus.akeo.ie/downloads/ here]
 # Download the [https://github.com/pbatard/rufus/raw/master/res/localization/new_translation.loc <code>new_translation.loc</code>] file (click on the link) and save it in the same directory.
-# Rename <code>new_translation.loc</code> to <code>rufus.loc</code>.
-# Launch Rufus and check the log a line starting with 'LCID' (eg. <code>LCID 0x1809</code>).
+# Rename <code>new_translation.loc</code> to <code>rufus.loc</code>. This ensures that this external translation file will be used over the internal one.
+# Launch Rufus and check the log for a line starting with <code>LCID</code> (e.g. if running Rufus on an ''English (Ireland)''' system, you will see <code>LCID 0x1809</code>).
 # In <code>rufus.loc</code> edit the <code>l</code> line and set the language tag and other parameters according to your language. Please refer to the documentation for the <code>l</code> command below.
-# Translate the English messages from the .loc file into your languages. The <code>g</code> lines indicate the group a translated element belongs to. You shouldn't have to modify them.
-# (Re)launch Rufus. When a <code>rufus.loc</code> file is found in the current directory, it is used over the one embedded in the application, so you should see the messages you have translated appear.
-# If needed, add some <code>m</code> or <code>s</code> command, to reposition/resize some of the UI elements around your translation. For example of how the <code>m</code> and <code>s</code> commands are used, see existing translations from the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file or refer to the documentation below.
+# Translate the English messages from the .loc file into your languages. The <code>g</code> lines indicate the dialog or group that a translated element belongs to and you shouldn't have to modify them.
+# (Re)launch Rufus. Because your <code>rufus.loc</code> is in the current directory the messages you have translated should appear.
+# If needed, add some <code>m</code> or <code>s</code> command, to reposition/resize some of the UI elements to accommodate your translation. For example of how the <code>m</code> and <code>s</code> commands are used, see existing translations from the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] (the file that Rufus uses internally) or refer to the documentation below.
 # Repeat the steps above until you're happy with your translation. Note that you '''MUST''' restart Rufus every time you modify your .loc file as there is no reload option.
 
 == loc commands ==
@@ -134,7 +134,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 :* A positive y value will move the control down, a negative value up.
 :* If the UI has been scaled (e.g. for high DPI display), the pixel amount will be adjusted to the scaling factor.
 :* This command only applies to UI elements from the dialog. It should not be applied to messages or to the dialog window itself.
-:* If you want to move a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID (see below).
+:* If you want to move a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID. Please see below for a detailed example of how to do just that.
 |}
 <br />
 
@@ -195,14 +195,26 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 
 == Using ResEdit to find a control ID ==
 
-If you followed the steps highlighted in the prerequisites, you should have ResEdit installed and properly configured. Using ResEdit, you can easily find out the ID of an UI control that you want to move or resize, and that is not listed in the <code>new_translation.loc</code>, or confirm that the ID you used for a localization command is associated with the right control.
+If you followed the prerequisites, ResEdit should already be installed and configured.
 
-Finding the ID of a control in ResEdit is very simple:
-# If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>). '''You only need to to this once'''.
-# Launch ResEdit, Go to Open project and select the <code>rufus.rc</code> you just saved.
-# Under the Resources tab, scroll down to Dialog and click on the <code>IDD_####</code> for the dialog you are after (eg, for the main Window, click on <code>IDD_DIALOG</code>). An interactive template for the dialog will be displayed
-# Click on the UI element you are interested in modifying, then check the "Properties" tab on the left for the ID element: it will give the ID you should pass the to the loc command. For instance, if you want to move the Advanced Options button (white arrow), you can simply click on it to find that its ID is <code>IDC_ADVANCED</code>:
+With ResEdit, you can easily find out the ID of any UI control you may want to move or resize, as not all controls are listed by default in the <code>new_translation.loc</code> file. You can also use it to confirm that the ID you used for a localization command is associated with the right control.
+
+To identify the ID of a control using ResEdit:
+# If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>).
+# Launch ResEdit, select ''File'' &rarr; ''Open project...'' and open <code>rufus.rc</code>. The resource tab will now be populated on the left hand-side.
+# Reduce the <code>"RCDATA"</code> item by clicking on the black arrow (this won't be needed) and look under the <code>Dialog</code> section. There will be a list of <code>IDD_####</code> entries, and each one of those represent a dialog that contains UI control. Apart from <code>IDD_MESSAGES</code>, these are the same entries you find listed with the group (<code>g</code>) command.
+# Click on the <code>IDD_####</code> entry of the dialog you are after. For instance, if you want to find the ID of an element belonging to the main Window, you should click on <code>IDD_DIALOG</code>. The template for the dialog will then be displayed.
+# Now you can click on the UI element you are interested in modifying. If you do that, under the ''Properties'' tab appearing on the left, the ID for element will be listed. This is the ID you should pass the to the loc command.
+
+For instance, if you want to move the Advanced Options button (white arrow), you should click on the button to have it highlighted, and then lookup at the ID property on the left (red circle):
 [[images/resedit.png|none|frame|ResEdit]]
+This tells you that the ID to use with the <code>t</code>, <code>m</code> or <code>s</code> commands is <code>IDC_ADVANCED</code>.
+
+Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can adding (in the <code>g IDD_DIALOG</code> section:)<br />
+<code>m IDC_ADVANCED +36,0</code>
+
+The end result will be something like this:
+[[images/move_example.png|none|frame|Move example]]
 
 == How should I test my translation? ==
 
