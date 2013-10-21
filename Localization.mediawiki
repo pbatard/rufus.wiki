@@ -18,7 +18,7 @@ Before you start translation Rufus, you should:
 * Ensure that you have a recent version of 7-zip installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM]. In other words, please try to use something a bit better than Windows Notepad...
 * Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See below for how to setup ResEdit.
-* Download the <code>new_translation.loc</code> file.
+* Download some or all of the ISOs listed in the "Testing your translation" paragraph
 
 === Resedit installation ===
 
@@ -32,6 +32,18 @@ ResEdit is required to find out the IDs you should use with some of the commands
 * Navigate to the directory you extracted the include files or just type <code>C:\ResEdit\include</code>:
 
 ResEdit should now be properly configure to view RC files.
+
+== Starting a new translation ==
+
+# Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here]
+# Download the [https://github.com/pbatard/rufus/raw/master/res/localization/new_translation.loc <code>new_translation.loc</code>] file (click on the link) and save it in the same directory.
+# Rename <code>new_translation.loc</code> to <code>rufus.loc</code>.
+# Launch Rufus and check the log a line starting with 'LCID' (eg. <code>LCID 0x1809</code>).
+# In <code>rufus.loc</code> edit the <code>l</code> line and set the language tag and other parameters according to your language. Please refer to the documentation for the <code>l</code> command below.
+# Translate the English messages from the .loc file into your languages. The <code>g</code> lines indicate the group a translated element belongs to. You shouldn't have to modify them.
+# (Re)launch Rufus. When a <code>rufus.loc</code> file is found in the current directory, it is used over the one embedded in the application, so you should see the messages you have translated appear.
+# If needed, add some <code>m</code> or <code>s</code> command, to reposition/resize some of the UI elements around your translation. For example of how the <code>m</code> and <code>s</code> commands are used, see existing translations from the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file or refer to the documentation below.
+# Repeat the steps above until you're happy with your translation. Note that you '''MUST''' restart Rufus every time you modify your .loc file as there is no reload option.
 
 == loc commands ==
 
