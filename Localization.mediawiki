@@ -11,9 +11,9 @@ All of this is accomplished through the use of a simple <code>.loc</code> file, 
 
 Using this elementary set of commands, described in details below, we believe that Rufus provides translator with everything needed to produce a seamless translation of Rufus into their own language.
 
-== Prerequisites ==
+== Before you start ==
 
-Before you start translation Rufus, you should:
+Before you start a new translation of Rufus, you should:
 * Send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
 * Ensure that you have a recent version of 7-zip installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM]. In other words, please try to use something a bit better than Windows Notepad...
@@ -33,7 +33,7 @@ ResEdit is required to find out the IDs you should use with some of the commands
 
 Once you have done all of the above, ResEdit should be properly configured to view RC files.
 
-== Starting a new translation ==
+== Creating a new translation ==
 
 # Download the very latest version of Rufus ALPHA from [http://rufus.akeo.ie/downloads/ here]
 # Download the [https://github.com/pbatard/rufus/raw/master/res/localization/new_translation.loc <code>new_translation.loc</code>] file (click on the link) and save it in the same directory.
