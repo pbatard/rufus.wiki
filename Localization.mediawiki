@@ -203,6 +203,15 @@ Finding the ID of a control in ResEdit is very simple:
 # Under the Resources tab, scroll down to Dialog and click on the <code>IDD_####</code> for the dialog you are after (eg, for the main Window, click on <code>IDD_DIALOG</code>). An interactive template for the dialog will be displayed
 # Click on the UI element you are interested in modifying, then check the "Properties" tab on the left for the ID element: it will give the ID you should pass the to the loc command.
 
+== How should I test my translation? ==
+
+(TODO)
+* Alt-R
+* ISO with obsolete menu.c32
+* non bootable ISO
+* new version
+* -l option
+
 == Which UI elements are not translatable? ==
 
 For obvious reasons, the following elements are not set to be translatable, and will therefore appear in English in all localizations:
