@@ -4,7 +4,7 @@
 
 I'm an unaffiliated Software Developer who is also a [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast and a contributor to various Open Source projects.<br />
 '''''Akeo''''' is the name of my company, but it's really just a one-man operation that I conduct in my spare time, so please don't expect it to have the same level of resources as Microsoft, Google or Apple when it comes to development or support...<br/>
-<sub>Oh, and incidentally, '''''Akeo''''' is the name of a small lake that's only visible from the top of [http://en.wikipedia.org/wiki/Muckish Muckish], but you don't really care about that, do you?...</sub>
+<sub>Oh, and incidentally, '''''Akeo''''' is the name of a small [http://en.wikipedia.org/wiki/Lough lough] that's only visible from the top of [http://en.wikipedia.org/wiki/Muckish Muckish], but you don't really care about that, do you?...</sub>
 
 == Why isn't Rufus development faster? ==
 
