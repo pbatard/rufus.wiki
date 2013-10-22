@@ -14,7 +14,8 @@ Using this elementary set of commands, described in details below, we believe th
 == Before you start ==
 
 Before you start a new translation of Rufus, you should:
-* Send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
+* Have a look at the [[FAQ#wiki-Do_you_plan_to_localize_Rufus_into_other_languages|these entries from the FAQ]].
+* If you haven't done so, please send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
 * Ensure that you have a recent version of 7-zip installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM]. In other words, please try to use something a bit better than Windows Notepad...
 * Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See below for how to setup ResEdit.
@@ -208,7 +209,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 :* A positive y value will move the control down, a negative value up.
 :* If the UI has been scaled (e.g. for high DPI display), the pixel amount will be adjusted to the scaling factor.
 :* This command only applies to UI elements from the dialog. It should not be applied to messages or to the dialog window itself.
-:* If you want to move a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID. Please see below for a detailed example of how to do just that.
+:* If you want to move a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID. Please see above for a detailed example of how to do just that.
 |}
 <br />
 
