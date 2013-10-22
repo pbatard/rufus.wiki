@@ -92,7 +92,7 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 
 * Click the ''About'' button from the Main dialog
 * Besides all the other elements, make sure a line such as ''English translation: John Smith'' is being displayed (<code>MSG_176</code>) under ''Copyright © 2011-2013 Pete Batard / Akeo''. I '''insist''' on giving you credit for your work!!
-* The text in the ''Additional Copyrights" is not translatable. This is intentional.
+* The text in the ''Additional Copyrights'' is not translatable. This is intentional.
 * Make sure the title is translated.
 
 === License ===
