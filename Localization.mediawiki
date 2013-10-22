@@ -16,10 +16,9 @@ Using this elementary set of commands, described in details below, we believe th
 Before you start a new translation of Rufus, you should:
 * Have a look at the [[FAQ#wiki-Do_you_plan_to_localize_Rufus_into_other_languages|these entries from the FAQ]].
 * If you haven't done so, please send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
-* Ensure that you have a recent version of 7-zip installed on your computer.
+* Ensure that you have a recent version of [http://www.7-zip.org/ 7-zip] installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM]. In other words, please try to use something a bit better than Windows Notepad...
-* Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See below for how to setup ResEdit.
-* Download some or all of the ISOs listed in the "Testing your translation" paragraph
+* Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See [[#Localization-Installing_ResEdit|below]] for how to setup ResEdit.
 
 === Installing ResEdit ===
 
@@ -36,15 +35,13 @@ Once you have done all of the above, ResEdit should be properly configured to vi
 
 == Creating a translation ==
 
-# Download the very latest version of Rufus ALPHA from [http://rufus.akeo.ie/downloads/ here]
+# Download the very latest version of Rufus ALPHA from [http://rufus.akeo.ie/downloads/ here].
 # Download the [https://github.com/pbatard/rufus/raw/master/res/localization/new_translation.loc <code>new_translation.loc</code>] file (click on the link) and save it in the same directory.
 # Rename <code>new_translation.loc</code> to <code>rufus.loc</code>. This ensures that this external translation file will be used over the internal one.
-# Launch Rufus and check the log for a line starting with <code>LCID</code> (e.g. if running Rufus on an ''English (Ireland)''' system, you will see <code>LCID 0x1809</code>).
+# Launch Rufus and check the log for a line starting with <code>LCID</code> (e.g. if running Rufus on an ''English (Ireland)'' system, you will see <code>LCID 0x1809</code>).
 # In <code>rufus.loc</code> edit the <code>l</code> line and set the language tag and other parameters according to your language. Please refer to the documentation for the <code>l</code> command below.
-# Translate the English messages from the .loc file into your languages. The <code>g</code> lines indicate the dialog or group that a translated element belongs to and you shouldn't have to modify them.<br />
-'''Tip:''' Make sure you have a look at the documentation for the <code>g</code>, <code>t</code>, <code>m</code> and <code>s</code> commands below to understand the translation commands you can use.
-# (Re)launch Rufus. With <code>rufus.loc</code> in the current directory, the messages you translated there should appear.
-'''Tip:''' Make sure you have a look at the ''Testing a translation'' chapter below, which provides important guideline on how you can ensure that you test all the major parts of the interface.
+# Translate the English messages from the .loc file into your languages. The <code>g</code> lines indicate the dialog or group that a translated element belongs to and you shouldn't have to modify them.<br />'''Tip:''' Make sure you have a look at the documentation for the <code>g</code>, <code>t</code>, <code>m</code> and <code>s</code> commands below to understand the translation commands you can use.
+# (Re)launch Rufus. With <code>rufus.loc</code> in the current directory, the messages you translated there should appear.<br />'''Tip:''' Make sure you have a look at the [[Localization#wiki-Testing_a_translation|Testing a translation]] chapter, as following it will ensure that you cover all the major parts of the interface.
 # If needed, add some <code>m</code> or <code>s</code> command, to reposition/resize some of the UI elements to accommodate your translation. For example of how the <code>m</code> and <code>s</code> commands are used, see existing translations from the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] (the file that Rufus uses internally) or refer to the documentation below.
 # Repeat the steps above until you're happy with your translation. Note that you '''MUST''' restart Rufus every time you modify your .loc file as there is no reload option.
 
