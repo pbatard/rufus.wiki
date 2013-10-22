@@ -78,41 +78,41 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 * Click on the white arrow besides "Format Option". The advanced options will be displayed. Confirm that they look OK, and then click on the first checkbox. Your USB flash drive should be listed again.
 * If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/localization/menu_c32_test.iso <code>menu_c32_test.iso</code>] (Don't worry - it's only 120 KB). Make sure you uncheck the bad blocs checkbox and click on the ISO icon to select that <code>menu_c32_test.iso</code> file. You should get the "Obsolete menu.c32" dialog. Confirm that your translation is correct and select "Yes" to download the file. Then click Start to format your USB.
 * Select NTFS as the file system, select ISO for the boot type, and then click on the ISO icon but click Cancel on the ISO selection dialog and click Start. You should get a "No ISO image selected" dialog, that you can check.
-* Press "Alt-D", "Alt-F", "Alt-J", "Alt-K", "Alt-L", "Alt-R", "Alt-S", "Alt-U" and have a look at the message on the status bar for each of those. The ones with enabled/disabled can be pressed multiple times.
-* Quit Rufus and restart it. Because you use "Alt-R" above, you should get the initial dialog about allowing the check for update. Pay special attention to this dialog as this is usually the first one people will see. You can use "Alt-R" and exit Rufus at any time, if you want to test that dialog again.
+* Press ''Alt-D'', ''Alt-F'', ''Alt-J'', ''Alt-K'', ''Alt-L'', ''Alt-R'', ''Alt-S'', ''Alt-U'' and have a look at the message on the status bar for each of those. The ones with enabled/disabled can be pressed multiple times.
+* Quit Rufus and restart it. Because you use ''Alt-R'' above, you should get the initial dialog about allowing the check for update. Pay special attention to this dialog as this is usually the first one people will see. You can use ''Alt-R'' and exit Rufus at any time, if you want to test that dialog again.
 * I also encourage you to test the creation of a Windows based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
 * Also make sure that you check each dropdown, including the one in the advanced options.
 
 === Log dialog ===
 
-* Click the "Log" button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. As indicated above, the only lines from the log that are going to be translated are the ones that also appear in the Status bar. All the other lines will be in English.
+* Click the ''Log'' button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. As indicated above, the only lines from the log that are going to be translated are the ones that also appear in the Status bar. All the other lines will be in English.
 * Make sure the title is translated if needed (<code>t IDD_LOG "Some translation"</code>)
 
 === About dialog ===
 
-* Click the "About" button from the Main dialog
+* Click the ''About'' button from the Main dialog
 * Besides all the other elements, make sure a line such as ''English translation: John Smith'' is being displayed (<code>MSG_176</code>) under ''Copyright © 2011-2013 Pete Batard / Akeo''. I '''insist''' on giving you credit for your work!!
 * The text in the ''Additional Copyrights" is not translatable. This is intentional.
 * Make sure the title is translated.
 
 === License ===
 
-* From the "About" dialog, click the "License" button.
+* From the ''About'' dialog, click the ''License'' button.
 * Make sure the title and the "Close" button are translated
 * The GPLv3 license is not translatable. This is intentional.
 
 === Update Check ===
 
-* From the "About" dialog, click the "Updates" button.
+* From the ''About'' dialog, click the ''Updates'' button.
 * Make sure you check each dropdown as well as the title.
 
 === New Rufus Version ===
 
-* Before testing this, you need to enable the "Force update" setting. This is done by pressing "Alt-U" on the Main dialog. You '''must''' see a message telling you that "Force Update" is enabled.
+* Before testing this, you need to enable the "Force update" setting. This is done by pressing ''Alt-U'' on the Main dialog. You '''must''' see a message telling you that "Force Update" is enabled.
 * If you have seen the message, then you should click ''About'' &rarr; ''Updates'' &rarr; ''Check Now''.
 * After Rufus contacts the update server, and because "Force update" is enabled, you should see the new version dialog.
 * Ensure that all elements are properly translated, then click download and save the new version.
-* Pay attention to the "Download" button, which should change to "Launch" after the download is complete.
+* Pay attention to the ''Download'' button, which should change to ''Launch'' after the download is complete.
 * Also pay attention to the various message appearing on the status bar during this operation (remember that you can also open the Log to view them.
 
 If you go through all of the above, you should have all the important features of your translation covered.
