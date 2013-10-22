@@ -20,7 +20,7 @@ Before you start a new translation of Rufus, you should:
 * Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See below for how to setup ResEdit.
 * Download some or all of the ISOs listed in the "Testing your translation" paragraph
 
-=== Resedit installation ===
+=== Installing ResEdit ===
 
 ResEdit is required to find out the IDs you should use with some of the commands below, as not all of them are listed in the default <code>new_translation.loc</code> file. It allows you to visually identify an ID by looking at UI template used by Rufus. To setup ResEdit:
 
@@ -33,7 +33,7 @@ ResEdit is required to find out the IDs you should use with some of the commands
 
 Once you have done all of the above, ResEdit should be properly configured to view RC files.
 
-== Creating a new translation ==
+== Creating a translation ==
 
 # Download the very latest version of Rufus ALPHA from [http://rufus.akeo.ie/downloads/ here]
 # Download the [https://github.com/pbatard/rufus/raw/master/res/localization/new_translation.loc <code>new_translation.loc</code>] file (click on the link) and save it in the same directory.
@@ -49,7 +49,7 @@ Once you have done all of the above, ResEdit should be properly configured to vi
 
 Please make sure you have a look at the documentation for the localization commands 
 
-== Using ResEdit to find a control ID ==
+== Finding a control ID with ResEdit ==
 
 With ResEdit, you can easily find out the ID of any UI control you may want to move or resize, as not all controls are listed by default in the <code>new_translation.loc</code> file. You can also use it to confirm that the ID you used for a localization command is associated with the right control.
 
@@ -272,7 +272,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 * If you have a github account, you should be able to edit this guide, since it's a wiki page. If there are elements that you think should be clarified for other translators, just go ahead and and edit this page! Just refer to [http://www.mediawiki.org/wiki/Help:Formatting this guide] for help on how to format text using MediaWiki.
 * Have a look at other translations! You can use the <code>-l</code> option of Rufus to switch languages and, by cross referencing the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>], find if other translators have already solved the same issue you have. Currently, either of the <code>-l fr-FR</code> (French), <code>-l it-IT</code> (Italian) or <code>-l zh-ZH</code> (Chinese - PARTIAL) should work.
 
-== Which UI elements are not translatable? ==
+== Non-translatable elements ==
 
 For obvious reasons, the following elements are not set to be translatable, and will therefore appear in English in all localizations:
 * The main dialog title
