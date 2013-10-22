@@ -18,7 +18,7 @@ Before you start a new translation of Rufus, you should:
 * If you haven't done so, please send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
 * Ensure that you have a recent version of [http://www.7-zip.org/ 7-zip] installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM]. In other words, please try to use something a bit better than Windows Notepad...
-* Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See [[#Localization-Installing_ResEdit|below]] for how to setup ResEdit.
+* Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See [[Localization#wiki-Installing_ResEdit|below]] for how to setup ResEdit.
 
 === Installing ResEdit ===
 
