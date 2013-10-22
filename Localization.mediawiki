@@ -83,18 +83,41 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 * Press "Alt-D", "Alt-F", "Alt-J", "Alt-K", "Alt-L", "Alt-R", "Alt-S", "Alt-U" and have a look at the message on the status bar for each of those. The ones with enabled/disabled can be pressed multiple times.
 * Quit Rufus and restart it. Because you use "Alt-R" above, you should get the initial dialog about allowing the check for update. Pay special attention to this dialog as this is usually the first one people will see. You can use "Alt-R" and exit Rufus at any time, if you want to test that dialog again.
 * I also encourage you to test the creation of a Windows based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
+* Also make sure that you check each dropdown, including the one in the advanced options.
 
 === Log dialog ===
 
-* Click the "Log" button on the main dialog. There are only 3 buttons that should be translated, so it should be easy to check. As indicated above, the only lines from the log that are going to be translated are the ones that also appear in the Status bar. All the other lines will be in English.
+* Click the "Log" button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. As indicated above, the only lines from the log that are going to be translated are the ones that also appear in the Status bar. All the other lines will be in English.
+* Make sure the title is translated if needed (<code>t IDD_LOG "Some translation"</code>)
 
-===  About ===
+=== About dialog ===
+
+* Click the "About" button from the Main dialog
+* Besides all the other elements, make sure a line such as ''English translation: John Smith'' is being displayed (<code>MSG_176</code>) under ''Copyright © 2011-2013 Pete Batard / Akeo''. I '''insist''' on giving you credit for your work!!
+* The text in the ''Additional Copyrights" is not translatable. This is intentional.
+* Make sure the title is translated.
 
 === License ===
 
+* From the "About" dialog, click the "License" button.
+* Make sure the title and the "Close" button are translated
+* The GPLv3 license is not translatable. This is intentional.
+
 === Update Check ===
 
+* From the "About" dialog, click the "Updates" button.
+* Make sure you check each dropdown as well as the title.
+
 === New Rufus Version ===
+
+* Before testing this, you need to enable the "Force update" setting. This is done by pressing "Alt-U" on the Main dialog. You '''must''' see a message telling you that "Force Update" is enabled.
+* If you have seen the message, then you should click ''About'' &rarr; ''Updates'' &rarr; ''Check Now''.
+* After Rufus contacts the update server, and because "Force update" is enabled, you should see the new version dialog.
+* Ensure that all elements are properly translated, then click download and save the new version.
+* Pay attention to the "Download" button, which should change to "Launch" after the download is complete.
+* Also pay attention to the various message appearing on the status bar during this operation (remember that you can also open the Log to view them.
+
+If you go through all of the above, you should have all the important features of your translation covered.
 
 == Localization commands ==
 
@@ -103,7 +126,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| style="width:75%" border="1" cellpadding="7"
 |- 
 | | 
-==== <code>l</code> (locale) ====
+=== <code>l</code> (locale) ===
 |-
 |'''Synopsis:'''
 : (Mandatory) Define a new translation. 
@@ -121,7 +144,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-==== <code>b</code> (base) ====
+=== <code>b</code> (base) ===
 |-
 |'''Synopsis:'''
 : (Optional) The translation this section should use as its base.
@@ -137,7 +160,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-==== <code>g</code> (group) ====
+=== <code>g</code> (group) ===
 |-
 |'''Synopsis:'''
 : The dialog or group the next set of commands should apply to. As soon as a <code>g</code> command is encountered,, and until the next <code>g</code> the translation framework considers all commands, such a <code>t</code>, <code>m</code>, <code>s</code> to apply to elements belonging to this dialog (or to messages if the parameter is <code>IDD_MESSAGES</code>).
@@ -153,7 +176,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-==== <code>t</code> (text) ====
+=== <code>t</code> (text) ===
 |-
 |'''Synopsis:'''
 : Translate a text element.
@@ -171,7 +194,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-==== <code>m</code> (move) ====
+=== <code>m</code> (move) ===
 |-
 |'''Synopsis:'''
 : Move a dialog control in x and y.
@@ -192,7 +215,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-==== <code>s</code> (resize) ====
+=== <code>s</code> (resize) ===
 |-
 |'''Synopsis:'''
 : Resize a dialog control in width and height.
@@ -213,7 +236,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-==== <code>d</code> (direction) NOT IMPLEMENTED YET ====
+=== <code>d</code> (direction) NOT IMPLEMENTED YET ===
 |-
 |'''Synopsis:'''
 : Switch between left-to-right or right-to-left direction
@@ -230,7 +253,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-==== <code>f</code> (font) NOT IMPLEMENTED YET ====
+=== <code>f</code> (font) NOT IMPLEMENTED YET ===
 |-
 |'''Synopsis:'''
 : Change the type and size of the font
@@ -246,9 +269,8 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 
 == Useful tips ==
 
-(TODO)
 * If you have a github account, you should be able to edit this guide, since it's a wiki page. If there are elements that you think should be clarified for other translators, just go ahead and and edit this page! Just refer to [http://www.mediawiki.org/wiki/Help:Formatting this guide] for help on how to format text using MediaWiki.
-* Have a look at other translations! You can use the <code>-l</code> option of Rufus to switch languages and, by cross referencing the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>], find if other translators have already solved the same issue you have.
+* Have a look at other translations! You can use the <code>-l</code> option of Rufus to switch languages and, by cross referencing the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>], find if other translators have already solved the same issue you have. Currently, either of the <code>-l fr-FR</code> (French), <code>-l it-IT</code> (Italian) or <code>-l zh-ZH</code> (Chinese - PARTIAL) should work.
 
 == Which UI elements are not translatable? ==
 
@@ -271,6 +293,4 @@ Right now, I estimate that adding such a feature would probably require about 2 
 
 If I had all the time in the world then sure, I could create a nice resource editor that lets you position elements graphically (or more likely, let you do that in ResEdit, then compare the original RC against your new one and produce a .loc file our of it) rather than requiring to do it from a text file and relaunch Rufus every time.
 
-Unfortunately, since this effort would only be geared towards helping translators, and, regardless of how critical your work really is, translators will probably not count more than 50 people, the return on investment doesn't seem high enough...
-
-The reality of being an Open Source developer for an application that is relatively successful is that I have way too many other tasks lined up (such as fixing Syslinux v5 support, which is currently [https://github.com/pbatard/rufus/issues/165 broken]), that are bound to impact thousands more people, to see trying to make life a bit easier for ''only'' 50 people being a good use of my time. I wish it was otherwise, but sadly, this is how things are...
+Unfortunately, this effort would only be geared towards helping translators, and, regardless of how critical your work really is, translators will probably not count more than 50 people, so the return on investment doesn't seem high enough to justify adding such a feature.
