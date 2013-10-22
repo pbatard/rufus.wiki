@@ -40,10 +40,61 @@ Once you have done all of the above, ResEdit should be properly configured to vi
 # Rename <code>new_translation.loc</code> to <code>rufus.loc</code>. This ensures that this external translation file will be used over the internal one.
 # Launch Rufus and check the log for a line starting with <code>LCID</code> (e.g. if running Rufus on an ''English (Ireland)''' system, you will see <code>LCID 0x1809</code>).
 # In <code>rufus.loc</code> edit the <code>l</code> line and set the language tag and other parameters according to your language. Please refer to the documentation for the <code>l</code> command below.
-# Translate the English messages from the .loc file into your languages. The <code>g</code> lines indicate the dialog or group that a translated element belongs to and you shouldn't have to modify them.
-# (Re)launch Rufus. Because your <code>rufus.loc</code> is in the current directory the messages you have translated should appear.
+# Translate the English messages from the .loc file into your languages. The <code>g</code> lines indicate the dialog or group that a translated element belongs to and you shouldn't have to modify them.<br />
+'''Tip:''' Make sure you have a look at the documentation for the <code>g</code>, <code>t</code>, <code>m</code> and <code>s</code> commands below to understand the translation commands you can use.
+# (Re)launch Rufus. With <code>rufus.loc</code> in the current directory, the messages you translated there should appear.
+'''Tip:''' Make sure you have a look at the ''Testing a translation'' chapter below, which provides important guideline on how you can ensure that you test all the major parts of the interface.
 # If needed, add some <code>m</code> or <code>s</code> command, to reposition/resize some of the UI elements to accommodate your translation. For example of how the <code>m</code> and <code>s</code> commands are used, see existing translations from the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] (the file that Rufus uses internally) or refer to the documentation below.
 # Repeat the steps above until you're happy with your translation. Note that you '''MUST''' restart Rufus every time you modify your .loc file as there is no reload option.
+
+Please make sure you have a look at the documentation for the localization commands 
+
+== Using ResEdit to find a control ID ==
+
+With ResEdit, you can easily find out the ID of any UI control you may want to move or resize, as not all controls are listed by default in the <code>new_translation.loc</code> file. You can also use it to confirm that the ID you used for a localization command is associated with the right control.
+
+To identify the ID of a control using ResEdit:
+# If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>).
+# Launch ResEdit, select ''File'' &rarr; ''Open project...'' and open <code>rufus.rc</code>. The resource tab will now be populated on the left hand-side.
+# Reduce the <code>"RCDATA"</code> item by clicking on the black arrow (this won't be needed) and look under the <code>Dialog</code> section. There will be a list of <code>IDD_####</code> entries, and each one of those represent a dialog that contains UI control. Apart from <code>IDD_MESSAGES</code>, these are the same entries you find listed with the group (<code>g</code>) command.
+# Click on the <code>IDD_####</code> entry of the dialog you are after. For instance, if you want to find the ID of an element belonging to the main Window, you should click on <code>IDD_DIALOG</code>. The template for the dialog will then be displayed.
+# Now you can click on the UI element you are interested in modifying. If you do that, under the ''Properties'' tab appearing on the left, the ID for element will be listed. This is the ID you should pass the to the loc command.
+
+For instance, if you want to move the Advanced Options button (white arrow), you should click on the button to have it highlighted, and then lookup at the ID property on the left (red circle):
+[[images/resedit.png|none|frame|ResEdit]]
+This tells you that the ID to use with the <code>t</code>, <code>m</code> or <code>s</code> commands is <code>IDC_ADVANCED</code>.
+
+Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can add the line <code>m IDC_ADVANCED +36,0</code> (in the <code>g IDD_DIALOG</code> section, which will move the advanced options button 36 pixels to the right, so that the end result looks something like this:
+[[images/move_example.png|none|frame|Move example]]
+
+== Testing a translation ==
+
+The following provides a series of tests I '''strongly''' advise you to run, in that order, to ensure that most of the elements of the UI are tested for a translatation:
+
+=== Main dialog ===
+
+* Select FAT32 as the file system, select FreeDOS for the boot type and click Start. 
+** Pay attention to the Warning that says that all data will be erased. Ensure that it is properly translated.
+** Once the operation is completed, click the Log button and check the log for any message in your language (they will be interspersed with untranslated English messages, which is normal). The messages in your language are the lines that also appeared on the status bar during the formatting. Please ensure that they look correct.
+* Run the same test as above, but check the "Bad blocs" checkbox. Let the bad blocs check run for a while and check that the message on the status bar is correct. Then click Cancel, and confirm that you get an "Operation Cancelled" message in your language.<br />'''Important Note:''' After you interrupt the bad blocs check, your device will not be listed. This is addressed with the next step.
+* Click on the white arrow besides "Format Option". The advanced options will be displayed. Confirm that they look OK, and then click on the first checkbox. Your USB flash drive should be listed again.
+* If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/localization/menu_c32_test.iso <code>menu_c32_test.iso</code>] (Don't worry - it's only 120 KB). Make sure you uncheck the bad blocs checkbox and click on the ISO icon to select that <code>menu_c32_test.iso</code> file. You should get the "Obsolete menu.c32" dialog. Confirm that your translation is correct and select "Yes" to download the file. Then click Start to format your USB.
+* Select NTFS as the file system, select ISO for the boot type, and then click on the ISO icon but click Cancel on the ISO selection dialog and click Start. You should get a "No ISO image selected" dialog, that you can check.
+* Press "Alt-D", "Alt-F", "Alt-J", "Alt-K", "Alt-L", "Alt-R", "Alt-S", "Alt-U" and have a look at the message on the status bar for each of those. The ones with enabled/disabled can be pressed multiple times.
+* Quit Rufus and restart it. Because you use "Alt-R" above, you should get the initial dialog about allowing the check for update. Pay special attention to this dialog as this is usually the first one people will see. You can use "Alt-R" and exit Rufus at any time, if you want to test that dialog again.
+* I also encourage you to test the creation of a Windows based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
+
+=== Log dialog ===
+
+* Click the "Log" button on the main dialog. There are only 3 buttons that should be translated, so it should be easy to check. As indicated above, the only lines from the log that are going to be translated are the ones that also appear in the Status bar. All the other lines will be in English.
+
+===  About ===
+
+=== License ===
+
+=== Update Check ===
+
+=== New Rufus Version ===
 
 == Localization commands ==
 
@@ -192,35 +243,6 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 : This command cannot be applied to messages or dialog titles.
 : '''THIS COMMAND IS NOT IMPLEMENTED YET'''
 |}
-
-== Using ResEdit to find a control ID ==
-
-If you followed the prerequisites, ResEdit should already be installed and configured.
-
-With ResEdit, you can easily find out the ID of any UI control you may want to move or resize, as not all controls are listed by default in the <code>new_translation.loc</code> file. You can also use it to confirm that the ID you used for a localization command is associated with the right control.
-
-To identify the ID of a control using ResEdit:
-# If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>).
-# Launch ResEdit, select ''File'' &rarr; ''Open project...'' and open <code>rufus.rc</code>. The resource tab will now be populated on the left hand-side.
-# Reduce the <code>"RCDATA"</code> item by clicking on the black arrow (this won't be needed) and look under the <code>Dialog</code> section. There will be a list of <code>IDD_####</code> entries, and each one of those represent a dialog that contains UI control. Apart from <code>IDD_MESSAGES</code>, these are the same entries you find listed with the group (<code>g</code>) command.
-# Click on the <code>IDD_####</code> entry of the dialog you are after. For instance, if you want to find the ID of an element belonging to the main Window, you should click on <code>IDD_DIALOG</code>. The template for the dialog will then be displayed.
-# Now you can click on the UI element you are interested in modifying. If you do that, under the ''Properties'' tab appearing on the left, the ID for element will be listed. This is the ID you should pass the to the loc command.
-
-For instance, if you want to move the Advanced Options button (white arrow), you should click on the button to have it highlighted, and then lookup at the ID property on the left (red circle):
-[[images/resedit.png|none|frame|ResEdit]]
-This tells you that the ID to use with the <code>t</code>, <code>m</code> or <code>s</code> commands is <code>IDC_ADVANCED</code>.
-
-Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can add the line <code>m IDC_ADVANCED +36,0</code> (in the <code>g IDD_DIALOG</code> section, which will move the advanced options button 36 pixels to the right, so that the end result looks something like this:
-[[images/move_example.png|none|frame|Move example]]
-
-== Testing a translation ==
-
-(TODO)
-* Alt-R
-* ISO with obsolete menu.c32
-* non bootable ISO
-* new version
-* -l option
 
 == Useful tips ==
 
