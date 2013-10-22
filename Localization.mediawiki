@@ -74,10 +74,10 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 * Select FAT32 as the file system, select FreeDOS for the boot type and click Start. 
 ** Pay attention to the Warning that says that all data will be erased. Ensure that it is properly translated.
 ** Once the operation is completed, click the Log button and check the log for any message in your language (they will be interspersed with untranslated English messages, which is normal). The messages in your language are the lines that also appeared on the status bar during the formatting. Please ensure that they look correct.
-* Run the same test as above, but check the "Bad blocs" checkbox. Let the bad blocs check run for a while and check that the message on the status bar is correct. Then click Cancel, and confirm that you get an "Operation Cancelled" message in your language.<br />'''Important Note:''' After you interrupt the bad blocs check, your device will not be listed. This is addressed with the next step.
-* Click on the white arrow besides "Format Option". The advanced options will be displayed. Confirm that they look OK, and then click on the first checkbox. Your USB flash drive should be listed again.
-* If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/localization/menu_c32_test.iso <code>menu_c32_test.iso</code>] (Don't worry - it's only 120 KB). Make sure you uncheck the bad blocs checkbox and click on the ISO icon to select that <code>menu_c32_test.iso</code> file. You should get the "Obsolete menu.c32" dialog. Confirm that your translation is correct and select "Yes" to download the file. Then click Start to format your USB.
-* Select NTFS as the file system, select ISO for the boot type, and then click on the ISO icon but click Cancel on the ISO selection dialog and click Start. You should get a "No ISO image selected" dialog, that you can check.
+* Run the same test as above, but check the ''Bad blocs'' checkbox. Let the bad blocs check run for a while and check that the message on the status bar is correct. Then click Cancel, and confirm that you get an ''Operation Cancelled'' message in your language.<br />'''Important Note:''' After you interrupt the bad blocs check, your device will not be listed. This is addressed with the next step.
+* Click on the white arrow besides ''Format Option''. The advanced options will be displayed. Confirm that they look OK, and then click on the first checkbox. Your USB flash drive should be listed again.
+* If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/localization/menu_c32_test.iso <code>menu_c32_test.iso</code>] (Don't worry - it's only 120 KB). Make sure you uncheck the bad blocs checkbox and click on the ISO icon to select that <code>menu_c32_test.iso</code> file. You should get the ''Obsolete menu.c32'' dialog. Confirm that your translation is correct and select ''Yes'' to download the file. Then click Start to format your USB.
+* Select NTFS as the file system, select ISO for the boot type, and then click on the ISO icon but click Cancel on the ISO selection dialog and click Start. You should get a ''No ISO image selected'' dialog, that you can check.
 * Press ''Alt-D'', ''Alt-F'', ''Alt-J'', ''Alt-K'', ''Alt-L'', ''Alt-R'', ''Alt-S'', ''Alt-U'' and have a look at the message on the status bar for each of those. The ones with enabled/disabled can be pressed multiple times.
 * Quit Rufus and restart it. Because you use ''Alt-R'' above, you should get the initial dialog about allowing the check for update. Pay special attention to this dialog as this is usually the first one people will see. You can use ''Alt-R'' and exit Rufus at any time, if you want to test that dialog again.
 * I also encourage you to test the creation of a Windows based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
@@ -98,7 +98,7 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 === License ===
 
 * From the ''About'' dialog, click the ''License'' button.
-* Make sure the title and the "Close" button are translated
+* Make sure the title and the ''Close'' button are translated
 * The GPLv3 license is not translatable. This is intentional.
 
 === Update Check ===
@@ -108,7 +108,7 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 
 === New Rufus Version ===
 
-* Before testing this, you need to enable the "Force update" setting. This is done by pressing ''Alt-U'' on the Main dialog. You '''must''' see a message telling you that "Force Update" is enabled.
+* Before testing this, you need to enable the "Force update" setting. This is done by pressing ''Alt-U'' on the Main dialog. You '''must''' see a message telling you that ''Force Update'' is enabled.
 * If you have seen the message, then you should click ''About'' &rarr; ''Updates'' &rarr; ''Check Now''.
 * After Rufus contacts the update server, and because "Force update" is enabled, you should see the new version dialog.
 * Ensure that all elements are properly translated, then click download and save the new version.
