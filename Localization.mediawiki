@@ -209,7 +209,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 :* A positive y value will move the control down, a negative value up.
 :* If the UI has been scaled (e.g. for high DPI display), the pixel amount will be adjusted to the scaling factor.
 :* This command only applies to UI elements from the dialog. It should not be applied to messages or to the dialog window itself.
-:* If you want to move a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID. Please see above for a detailed example of how to do just that.
+:* If you want to move a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID. Please see [[Localization#wiki-Finding_a_control_ID_with_ResEdit|above]] for a detailed example of how to do just that.
 |}
 <br />
 
@@ -230,7 +230,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 :* it is possible to use negative values to decrease the control's width or height.
 :* If the UI has been scaled (e.g. for high DPI display), the resize will be adjusted to the scaling factor.
 :* Unlike the move command, the resize command can be used to resize dialog windows.
-:* If you want to resize a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID (see below).
+:* If you want to resize a control that is not already listed <code>new_translation.loc</code>, you should use ResEdit to lookup its ID (see [[Localization#wiki-Finding_a_control_ID_with_ResEdit|above]]).
 |}
 <br />
 
