@@ -292,3 +292,7 @@ Right now, I estimate that adding such a feature would probably require about 2 
 If I had all the time in the world then sure, I could create a nice resource editor that lets you position elements graphically (or more likely, let you do that in ResEdit, then compare the original RC against your new one and produce a .loc file our of it) rather than requiring to do it from a text file and relaunch Rufus every time.
 
 Unfortunately, this effort would only be geared towards helping translators, and, regardless of how critical your work really is, translators will probably not count more than 50 people, so the return on investment doesn't seem high enough to justify adding such a feature.
+
+=== When will right to left language be supported? ===
+
+I honestly don't know. I still have so much to do in and out of Rufus that it will probably be a few months before I can look into it. But I am definitely not forgetting about you, Arabic and Hebrew speaking people!
