@@ -63,7 +63,7 @@ The current [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''semi arbi
 | Norwegian
 | Slovenian
 |-
-| Chinese (Traditional)
+| Chinese (Traditional & Simplified)
 | Finnish
 | Hungarian
 | Polish
