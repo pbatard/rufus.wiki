@@ -2,7 +2,60 @@
 
 The release version of Rufus is intended to natively support about 25 languages (i.e. a single executable will support '''ALL''' 25 languages at once), as well as add the possibility to support additional languages through the use of an external localization file.
 
-All of this is accomplished through the use of a simple <code>.loc</code> file, containing a set of elementary commands that can:
+All of this is accomplished through the use of a simple <code>rufus.loc</code> file, containing elementary commands that look something like this (the following is an excerpt for the French translation):
+<pre>################################################################################
+l "fr-FR" "French (Français)" 0x040c, 0x080c, 0x0c0c, 0x100c, 0x140c, 0x180c, 0x1c0c, 0x200c, 0x240c, 0x280c, 0x2c0c, 0x300c, 0x340c, 0x380c, 0xe40c
+b "en-US"
+
+g IDD_DIALOG
+t IDS_DEVICE_TXT "Periphérique"
+t IDS_PARTITION_TYPE_TXT "Type de partition et système de destination"
+t IDS_FILESYSTEM_TXT "Système de fichiers"
+t IDS_CLUSTERSIZE_TXT "Taille de clusters"
+t IDS_LABEL_TXT "Nouveau label"
+t IDS_FORMAT_OPTIONS_GRP "Options de Formattage       "
+t IDC_BADBLOCKS "Vérification de mauvais blocs:"
+s IDC_BADBLOCKS +10,0
+m IDC_NBPASSES +5,0
+
+g IDD_UPDATE_POLICY
+s IDD_UPDATE_POLICY +30,0
+t IDD_UPDATE_POLICY "Paramètres de mises à jour"
+s IDC_POLICY +30,0
+t IDS_UPDATE_SETTINGS_GRP "Options"
+s IDS_UPDATE_SETTINGS_GRP +20,0
+t IDS_UPDATE_FREQUENCY_TXT "Recherche mises à jour:"
+s IDS_UPDATE_FREQUENCY_TXT -3,0
+t IDS_INCLUDE_BETAS_TXT "Inclure les bétas:"
+m IDC_UPDATE_FREQUENCY -3,0
+m IDC_INCLUDE_BETAS -3,0
+s IDC_UPDATE_FREQUENCY +25,0
+m IDS_CHECK_NOW_GRP 14,0
+s IDS_CHECK_NOW_GRP +16,0
+t IDC_CHECK_NOW "Chercher maintenant"
+m IDC_CHECK_NOW 5,0
+s IDC_CHECK_NOW +34,0
+t IDCANCEL "Fermer"
+m IDCANCEL 5,0
+
+g IDD_MESSAGES
+t MSG_001 "Autre instance detectée"
+t MSG_002 "Une autre instance de Rufus est en cours d'exécution.\n"
+	"Veuillez fermer la première instance avant d'en lancer une seconde."
+t MSG_003 "ATTENTION: TOUTES LES DONNEES DU VOLUME '%s' VONT ETRE EFFACEES.\n"
+	"Pour continuer cette operation, cliquez sur OK.\nPour quitter cliquez sur ANNULER."
+t MSG_004 "Mises à jour"
+t MSG_005 "Voulez-vous authoriser Rufus à chercher des mises à jour en ligne?"
+t MSG_006 "Fermer"
+t MSG_007 "Annuler"
+t MSG_008 "Oui"
+t MSG_009 "Non"
+t MSG_010 "Blocs défectueux détectés"
+t MSG_011 "Vérification complète: %u bloc(s) défectueux détecté(s)\n"
+	"  %d erreur(s) de lecture\n  %d erreur(s) d'écriture\n  %d erreur(s) de corruption\n"
+t MSG_012 "%s\nUn rapport plus détaillé peut être obtenu à:\n%s"</pre>
+
+These elementary commands can:
 * Change the text being displayed on a UI element (including dialog titles)
 * Change the font and font size to be used for the text display ('''not implemented in v1.4.0''')
 * Change the orientation of text back and forth between left-to-right and right-to-left ('''not implemented in v1.4.0''')
