@@ -2,7 +2,7 @@
 
 The release version of Rufus is intended to natively support about 25 languages (i.e. a single executable will support '''ALL''' 25 languages at once), as well as add the possibility to support additional languages through the use of an external localization file.
 
-All of this is accomplished through the use of a simple <code>rufus.loc</code> file, containing elementary commands that look something like this (the following is an excerpt for the French translation):
+All of this is accomplished through the use of a simple [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file, containing elementary commands that look something like this (the following is an excerpt for the French translation):
 <pre>
 ################################################################################
 l "fr-FR" "French (Français)" 0x040c, 0x080c, 0x0c0c, 0x100c, 0x140c, 0x180c, 0x1c0c, 0x200c, 0x240c, 0x280c, 0x2c0c, 0x300c, 0x340c, 0x380c, 0xe40c
@@ -69,6 +69,8 @@ Using this elementary set of commands, described in details below, we believe th
 
 Before you start a new translation of Rufus, you should:
 * Have a look at the [[FAQ#wiki-Do_you_plan_to_localize_Rufus_into_other_languages|these entries from the FAQ]].
+* Spend some time browsing this guide too find what you will be required to do, especially the [[Localization#wiki-Testing_A_Translation|Testing A Translation]] chapter below. Please understand that there is '''there's a lot more involved in translating Rufus than just converting a bunch of strings'''.
+* Have a good look at the '''current''' [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file, as each language section should give you an idea of how much work will be required, as well as the commands you will need to figure out.<br />Don't undertake a translation if you feel like this will just be to too much work, or that you will need a lot of assistance. Of course, I will be here to help where required, but I also expect you to be able to find your way around on your own using this guide.
 * If you haven't done so, please send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
 * Ensure that you have a recent version of [http://www.7-zip.org/ 7-zip] installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM]. In other words, please try to use something a bit better than Windows Notepad...
