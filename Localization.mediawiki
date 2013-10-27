@@ -121,6 +121,8 @@ This tells you that the ID to use with the <code>t</code>, <code>m</code> or <co
 Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can add the line <code>m IDC_ADVANCED +36,0</code> (in the <code>g IDD_DIALOG</code> section, which will move the advanced options button 36 pixels to the right, so that the end result looks something like this:
 [[images/move_example.png|none|frame|Move example]]
 
+'''Note:''' In ResEdit, you will see a "T" button on the main dialog, next to the log button, but you shouldn't worry about it. This is a button that I use during development to test code that is not yet ready for primetime, but that button will '''never''' be shown on a release. As such, you should act as if the "T" button wasn't there.
+
 == Testing a translation ==
 
 The following provides a series of tests I '''strongly''' advise you to run, in that order, to ensure that most of the elements of the UI are tested for a translatation:
