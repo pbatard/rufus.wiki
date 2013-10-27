@@ -97,7 +97,7 @@ Absolutely! Please see the [[Localization|localization guide]].
 
 So far, the only translators I have are for:
 * Brazilian Portuguese
-* Chinese
+* Chinese (Traditional only)
 * Dutch
 * French
 * German
