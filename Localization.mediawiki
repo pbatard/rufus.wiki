@@ -6,6 +6,7 @@ All of this is accomplished through the use of a simple [https://github.com/pbat
 <pre>
 ################################################################################
 l "fr-FR" "French (Français)" 0x040c, 0x080c, 0x0c0c, 0x100c, 0x140c, 0x180c, 0x1c0c, 0x200c, 0x240c, 0x280c, 0x2c0c, 0x300c, 0x340c, 0x380c, 0xe40c
+v 1.0.2
 b "en-US"
 
 g IDD_DIALOG
@@ -195,6 +196,27 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 :* <code>0x0404, 0x0804, 0x0c04, 0x1004, 0x1404</code>:<br/>A set of Microsoft LCIDs to which this translation should apply, '''separated by a comma'''. These numeric values are what Windows uses internally to identify a language and region (in a manner equivalent to an IETF language tag). You can use either the [http://msdn.microsoft.com/en-us/goglobal/bb964664.aspx list on this page] or the [http://download.microsoft.com/download/9/5/E/95EF66AF-9026-4BB0-A41D-A4F81802D92C/%5BMS-LCID%5D.pdf MS-LCID PDF] document above to find out the LCIDs you should use.<br />In this examples, the list indicates that we want the "Chinese Simplified" translation to apply to ''"Chinese - Taiwan"'' (0x0404), ''"Chinese - People's Republic of China"'' (0x0804), ''"Chinese - Hong Kong SAR"'' (0x0c04), ''"Chinese - Singapore"'' (0x1004) and ''"Chinese - Macao SAR"'' (0x1404). A rule of thumb is that most of the LCIDs you want to apply should be separated by 0x0400 in hexadecimal.
 '''Remarks:'''
 : There should be only one <code>l</code> command for each translation.
+|}
+<br />
+
+{| border="1"
+|- 
+| | 
+=== <code>v</code> (version) ===
+|-
+|'''Synopsis:'''
+: The version of this translation
+'''Example:'''
+: <code>v 1.0.2</code>
+'''Parameters:'''<br />
+:* <code>x.y.z</code>: The version number with a major (<code>x</code>), minor (<code>y</code>) and micro (<code>z</code>). These number change as follows:
+:** <code>x</code>, the major, would be incremented when a change in the localization engine breaks existing commands. This number is currently set to 1 and not expected to change.
+:** <code>y</code>, the minor, is incremented when we expect breakage with existing translation outside of an engine change. For instance, if we were to alter the use of an existing UI control to perform a different action, and required a brand new text to describe it, we may increase the minor by 1 if we feel that users of the new UI could end up performing a detrimental action if either the English or old UI control translation was used.
+:** <code>z</code>, the micro, is incremented when UI elements or messages are changed in a manner that won't negatively alter the current behaviour for users (eg. a control or message is reworded to be more explicit, a brand new message is added, etc.). In this case, we expect the translation to catch up eventually, and can afford to wait until it does.
+'''Remarks:'''
+:* The version against which the major, minor and micro are compared is always the one from the native en-US translation.
+:* If you need to update your translation, DbgView will produce a helpful message alerting you to it. Always try to pay attention to DbgView messages.
+:* You can find a list of all the changes that intervened since version x.y.z by checking the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt dedicated localization ChangeLog].
 |}
 <br />
 
