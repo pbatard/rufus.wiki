@@ -350,6 +350,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 
 * If you have a github account, you should be able to edit this guide, since it's a wiki page. If there are elements that you think should be clarified for other translators, just go ahead and and edit this page! Just refer to [http://www.mediawiki.org/wiki/Help:Formatting this guide] for help on how to format text using MediaWiki.
 * Have a look at other translations! You can use the <code>-l</code> option of Rufus to switch languages and, by cross referencing the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>], find if other translators have already solved the same issue you have. Currently, either of the <code>-l fr-FR</code> (French), <code>-l it-IT</code> (Italian) or <code>-l zh-ZH</code> (Chinese - PARTIAL) should work.
+* Remember that a translation is a living project, and you are expected to update it from time to time. Don't forget to check the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt localization ChangeLog] on regular basis to find out if new translations were added, and if so, please look into applying these changes and updating your translation. Your cooperation with this ongoing process is much appreciated!
 
 == Non-translatable elements ==
 
