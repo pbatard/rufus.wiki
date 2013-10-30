@@ -175,6 +175,10 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 * Pay attention to the ''Download'' button, which should change to ''Launch'' after the download is complete.
 * Also pay attention to the various message appearing on the status bar during this operation (remember that you can also open the Log to view them.
 
+=== Other checks ===
+
+* While a Rufus application is already running try to launch it again. You should get a translated message indicating that no 2 Rufus applications can run at the same time.
+
 If you go through all of the above, you should have all the important features of your translation covered.
 
 == Localization commands ==
