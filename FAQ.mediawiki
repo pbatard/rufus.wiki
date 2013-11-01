@@ -59,7 +59,7 @@ Currently, my plan is to embed the translation of what '''I''' (and [http://msdn
 
 Absolutely! Please see the table below for the current list of languages Rufus should support by default, along with their current translation state.
 
-An entry in '''Bold''' is a language that '''nobody has volunteered to translate''' yet so, if you are interested, please check the [[Localization|localization guide]] and drop me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>!
+An entry in '''Bold''' is a language that '''nobody has volunteered to translate''' so, if you are interested, please check the [[Localization|localization guide]] and drop me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>!
 
 Entries that aren't in bold are either being worked on or, if displayed as a link, already integrated.
 
