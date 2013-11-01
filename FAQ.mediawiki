@@ -74,7 +74,7 @@ Entries that aren't in bold are either being worked on or, if displayed as a lin
 | [https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 English]
 | '''Finnish'''
 | [https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]
-| German
+| [https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]
 |-
 | Greek
 | '''Hebrew <sup>(1)</sup>'''
@@ -96,7 +96,7 @@ Entries that aren't in bold are either being worked on or, if displayed as a lin
 |-
 | '''Swedish'''
 | '''Thai'''
-| Turkish
+| [https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]
 |}
 <sup>'''(1)'''</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
 <sup>'''(2)'''</sup>: A partial translation for Simplified Chinese already exists, but it missing a lot of data and I need someone to complete it.
