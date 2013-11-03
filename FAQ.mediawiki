@@ -59,47 +59,47 @@ Currently, my plan is to embed the translation of what '''I''' (and [http://msdn
 
 Absolutely! Please see the table below for the current list of languages Rufus should support by default, along with their current translation state.
 
-An entry in '''Bold''' is a language that '''nobody has volunteered to translate''' so, if you are interested, please check the [[Localization|localization guide]] and drop me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>!
+Entries in '''bold''' are either being worked on or, if displayed as a link (blue), already integrated.
 
-Entries that aren't in bold are either being worked on or, if displayed as a link, already integrated.
+Entries that aren't in bold are languages that <u>nobody has volunteered to translate</u>, so, if you are interested, please check the [[Localization|localization guide]] and drop me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>!
 
 {|
-| '''Arabic <sup>(1)</sup>'''
-| Chinese (Traditional)
-| '''Chinese (Simplified) <sup>(2)</sup>'''
-| '''Czech'''
+| Arabic <sup>(1)</sup>
+| '''Chinese (Traditional)'''
+| Chinese (Simplified) <sup>(2)</sup>
+| Czech
 | '''Danish'''
 |-
-| Dutch
-| [https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 English]
-| '''Finnish'''
-| [https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]
-| [https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]
+| '''Dutch'''
+| '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 English]'''
+| Finnish
+| '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]'''
+| '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
 |-
-| Greek
-| '''Hebrew <sup>(1)</sup>'''
-| [https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]
-| [https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]
-| '''Japanese'''
+| '''Greek'''
+| Hebrew <sup>(1)</sup>
+| '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
+| '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
+| Japanese
 |-
-| '''Korean'''
-| '''Norwegian'''
-| Polish
-| Portuguese (Brazil)
-| '''Portuguese (Portugal)'''
+| Korean
+| Norwegian
+| '''Polish'''
+| '''Portuguese (Brazil)'''
+| Portuguese (Portugal)
 |-
-| Romanian
-| Russian
-| '''Slovak'''
-| '''Slovenian'''
-| Spanish
+| '''Romanian'''
+| '''Russian'''
+| Slovak
+| Slovenian
+| '''Spanish'''
 |-
-| '''Swedish'''
-| '''Thai'''
-| [https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]
+| Swedish
+| Thai
+| '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
 |}
-<sup>'''(1)'''</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
-<sup>'''(2)'''</sup>: A partial translation for Simplified Chinese already exists, but it missing a lot of data and I need someone to complete it.
+<sup>(1)</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
+<sup>(2)</sup>: A partial translation for Simplified Chinese already exists, but it missing a lot of data and I need someone to complete it.
 
 Depending on how much space the above takes, I may add or remove some languages, as this is by no means a definitive list. Of course, if your language is not on the list above and you think it should be, you can <a href="mailto:pete@akeo.ie?subject=Additional Rufus translation">e-mail</a>.
 
