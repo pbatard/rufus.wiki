@@ -69,31 +69,30 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''Chinese (Traditional)'''
 | Czech
 | '''Danish'''
-|-
 | '''Dutch'''
+|-
 | '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 English]'''
 | Finnish
 | '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]'''
 | '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
-|-
 | '''Greek'''
 | Hebrew <sup>(1)</sup>
+|-
 | '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
 | Indonesian
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
-|-
 | Japanese
 | Korean
 | Malay
+|-
 | Norwegian
 | '''Polish'''
-|-
 | '''Portuguese (Brazil)'''
 | Portuguese (Portugal)
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 | '''Russian'''
-| Slovak
 |-
+| Slovak
 | Slovenian
 | '''Spanish'''
 | Swedish
