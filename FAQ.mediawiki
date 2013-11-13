@@ -277,7 +277,7 @@ In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>
 
 = List of software and hardware Rufus isn't compatible with =
 
-If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, by going as far as preventing operations that are 100% legitimate.<br />
+If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, by going as far as preventing operations that are 100% legitimate, such as writing an <code>autorun.inf</code> file.<br />
 If you want to use Rufus, I would '''strongly''' advise to use a different alternative than any of the items below:
 * [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
 * [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
