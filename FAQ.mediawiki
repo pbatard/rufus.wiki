@@ -65,7 +65,7 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 
 {|
 | Arabic <sup>(1)</sup>
-| Chinese (Simplified) <sup>(2)</sup>
+| '''Chinese (Simplified)''' <sup>(2)</sup>
 | '''Chinese (Traditional)'''
 | Czech
 | '''Danish'''
