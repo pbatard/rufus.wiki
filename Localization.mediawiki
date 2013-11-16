@@ -187,21 +187,21 @@ If you go through all of the above, then you should have all the important featu
 
 == But wait, there's more! ==
 
-So you've created your translation, e-mailed me your <code>.loc</code> file, and it was applied to Rufus. Great! Sounds like there's nothing more you need to do, right?
+So you've created your translation, e-mailed me your <code>.loc</code> file, and it was applied to Rufus. Great! 
 
-Wrong!
+Sounds like there's nothing more you need to do, right? Wrong!
 
 As you expect, Rufus is a living application, with messages being added and modified according to new features, or GUI alterations. As such, a translation is also a living thing, that needs to evolve with the application, and while I will do my best to limit the amount of work involved, I may ask you to provide some updates from time to time. So please be mindful that you may be called on updating your translation after you submitted it.
 
 Of course, I want to make the process of updating a translation as easy as possible, so, to facilitate tracking changes that impact existing translation, the <code>v</code> (version) command is being used. If you look at the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>], you can see that each translation has a version listed right after the <code>l</code> command, such as <code>v 1.0.3"</code> or <code>v 1.0.2</code>. This version number, along with the localization [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>], which is updated every time a new message is added or modified, allows you to track any requirement to update your translation.
 
-Basically, with <code>en-US</code> always being the most up to date version (since this is the one I work with), what you want to do is check the version number of your translation, against the <code>en-US</code> one, and, if your version is older, use the https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>] to find out what messages need to be altered.
+Basically, with <code>en-US</code> always being the most up to date version (since this is the one I work with), what you want to do is check the version number of your translation, against the <code>en-US</code> one, and, if your version is older, use the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>] to find out what messages need to be altered.
 
-You should also note that you can always check if your translation is behind the <code>en-US</code> one by using [http://technet.microsoft.com/en-us/sysinternals/bb896647.aspx  DbgView] against the most up to date version of Rufus.
+You should also note that you can always check if your translation is behind the <code>en-US</code> one by using [http://technet.microsoft.com/en-us/sysinternals/bb896647.aspx DbgView] against the most up to date version of Rufus.
 
 While I'll try to send friendly reminders whenever the <code>en-US</code> version is updated, I will also ask you to try monitoring the translation ChangeLog from time to time, to see if an update is needed.
 
-Of course, having a translation that is behind <code>en-US</code> for the micro (the very last number in the version, e.g. '3' in 'v 1.0.3') will not prevent Rufus to run in that language. Users will just get any missing new message in English rather than their own language, as well as see the old translation for messages that haven't been updated.
+Of course, having a translation that is behind <code>en-US</code> for the micro (the very last number in the version, e.g. <code>3</code> in <code>v 1.0.3</code>) will not prevent Rufus to run in that language. Users will just get any missing new message in English rather than their own language, as well as see the old translation for messages that haven't been updated.
 
 == Localization commands ==
 
