@@ -185,7 +185,7 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 
 If you go through all of the above, then you should have all the important features of your translation covered.
 
-== After the translation has been created and why it doesn't stop there ==
+== But wait, there's more! ==
 
 So you've created your translation, e-mailed me your <code>.loc</code> file, and it was applied to Rufus. Great! Sounds like there's nothing more you need to do, right?
 
