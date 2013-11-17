@@ -182,6 +182,7 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 === Other checks ===
 
 * While a Rufus application is already running try to launch it again. You should get a translated message indicating that no 2 Rufus applications can run at the same time.
+* (Optional) If you have a Windows 7 or Windows 8 ISO, start a format operation using it, and then cancel when Rufus starts to write the <code>sources\install.wim</code> file. This will display the warning about blocking operation (<code>MSG_080</code>).
 
 If you go through all of the above, then you should have all the important features of your translation covered.
 
