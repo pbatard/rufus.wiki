@@ -90,11 +90,11 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''Portuguese (Brazil)'''
 | Portuguese (Portugal)
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
-| '''Russian'''
+| '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
 |-
 | Slovak
 | Slovenian
-| '''Spanish'''
+| '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
 | '''Swedish'''
 | Thai
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
