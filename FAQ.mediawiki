@@ -76,7 +76,7 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]'''
 | '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
 | '''Greek'''
-| Hebrew <sup>(1)</sup>
+| '''Hebrew <sup>(1)</sup>'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
 | '''Indonesian'''
