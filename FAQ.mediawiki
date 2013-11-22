@@ -82,7 +82,7 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''Indonesian'''
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
 | Japanese
-| Korean
+| '''Korean'''
 | Malay
 |-
 | Norwegian
