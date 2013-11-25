@@ -83,20 +83,22 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
 | Japanese
 | '''[https://github.com/pbatard/rufus/commit/f49aa8627fa6338146e38012f00507632ce7bcdf Korean]'''
-| Malay
+| '''Lithuanian'''
 |-
+| '''Malay'''
 | Norwegian
 | '''Polish'''
 | '''Portuguese (Brazil)'''
 | Portuguese (Portugal)
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
-| '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
 |-
+| '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
 | Slovak
 | Slovenian
 | '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
 | '''Swedish'''
 | Thai
+|-
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
 |}
 <sup>(1)</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
