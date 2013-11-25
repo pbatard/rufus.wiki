@@ -83,7 +83,7 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
 | Japanese
 | '''[https://github.com/pbatard/rufus/commit/f49aa8627fa6338146e38012f00507632ce7bcdf Korean]'''
-| '''Lithuanian'''
+| '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 |-
 | '''Malay'''
 | Norwegian
