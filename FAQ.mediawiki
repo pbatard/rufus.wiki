@@ -106,6 +106,16 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 
 Depending on how much space the above takes, I may add or remove some languages, as this is by no means a definitive list. Of course, if your language is not on the list above and you think it should be, you can <a href="mailto:pete@akeo.ie?subject=Additional Rufus translation">e-mail</a> me.
 
+=== Will messages from the log also be translated? ===
+
+'''NO.'''
+
+The log's prime purpose is to help '''me''' troubleshoot the application when users encounter an issue. And to be able to do that, I need to be able to understand everything that appears in it. Therefore, I very much want the log to be in English always. Otherwise, I won't be able to help users who don't use Rufus in English, and I very much want to help everyone I can.
+
+Right now, because messages that appear in the status bar can also be duplicated in the log, there may be some lines that are localized, but I am actually planning to change this behaviour in an upcoming version.
+
+If you are an advanced user, you may use the log to find information, but I very much expect you to understand English if you do so.
+
 == Do you plan to add multiboot support? ==
 
 '''No'''.<br />
