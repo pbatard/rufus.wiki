@@ -47,9 +47,9 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 == Do you plan to localize Rufus into other languages? ==
 
-'''Yes!''' The framework for translating Rufus is for the most par completed, and I am now waiting for translators to complete their translations so that they can be included in version 1.4.0 and above.
+'''Yes!''' The framework for translating Rufus is for the most part completed, and I am now waiting for translators to complete their translations so that they can be included in version 1.4.0 and above.
 
-I still need some more translators (see below), so if you are interested, please have a look at the [[Localization|Localization wiki]].
+But I still need some more translators (see below). If you are interested, please have a look at the [[Localization|Localization wiki]].
 
 === Will I have to download a different file for each language? ===
 
