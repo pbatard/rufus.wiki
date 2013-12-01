@@ -66,10 +66,10 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 {|
 | Arabic <sup>(1)</sup>
 | '''Chinese (Simplified)''' <sup>(2)</sup>
-| '''Chinese (Traditional)'''
+| '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
 | Czech
 | '''Danish'''
-| '''Dutch'''
+| '''[https://github.com/pbatard/rufus/commit/28d3423c5c9978c92dcfa94b178f6151f5a4fb5a Dutch]'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 English]'''
 | Finnish
