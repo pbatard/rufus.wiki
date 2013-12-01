@@ -75,7 +75,7 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | Finnish
 | '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]'''
 | '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
-| '''Greek'''
+| '''[https://github.com/pbatard/rufus/commit/acac7504f3affc4d7d388b4b26f084aa43cc7c23 Greek]'''
 | '''Hebrew <sup>(1)</sup>'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
@@ -87,19 +87,21 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 |-
 | '''Malay'''
 | Norwegian
-| '''Polish'''
+| '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | '''Portuguese (Brazil)'''
 | Portuguese (Portugal)
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
+| Serbian
 | Slovak
 | Slovenian
 | '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
 | '''Swedish'''
-| Thai
 |-
+| Thai
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
+| Vietnamese
 |}
 <sup>(1)</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
 <sup>(2)</sup>: A partial translation for Simplified Chinese already exists, but it missing a lot of data and someone needs to complete it.
