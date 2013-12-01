@@ -110,8 +110,7 @@ Depending on how much space the above takes, I may add or remove some languages,
 
 === Will messages from the log also be translated? ===
 
-'''No.'''
-
+'''No.'''<br />
 The log's prime purpose is to help '''me''' troubleshoot the application when users encounter an issue. And to be able to do that, I need to be able to understand everything that appears in it. Therefore, I very much want the log to be in English always. Otherwise, I won't be able to help users who don't use Rufus in English, and I very much want to help everyone I can.
 
 Right now, because messages that appear in the status bar can also be duplicated in the log, there may be some lines that are localized, but I am actually planning to change this behaviour in an upcoming version.
