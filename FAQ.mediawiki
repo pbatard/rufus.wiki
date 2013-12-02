@@ -47,9 +47,7 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 == Do you plan to localize Rufus into other languages? ==
 
-'''Yes!''' The framework for translating Rufus is for the most part completed, and I am now waiting for translators to complete their translations so that they can be included in version 1.4.0 and above.
-
-But I still need some more translators (see below). If you are interested, please have a look at the [[Localization|Localization wiki]].
+'''Yes!''' Since version 1.4.0, Rufus is natively localized in 15 languages, with more to be added (see below). If you are interested in adding a new translation, please have a look at the [[Localization|Localization wiki]].
 
 === Will I have to download a different file for each language? ===
 
@@ -57,7 +55,7 @@ Currently, my plan is to embed the translation of what '''I''' (and [http://msdn
 
 === Will you accept translation for language X? ===
 
-Absolutely! Please see the table below for the current list of languages Rufus should support by default, along with their current translation state.
+Absolutely! Please see the following table for the current list of languages Rufus should support by default, along with their current translation state.
 
 Entries in '''bold''' are either being worked on or, if displayed as a link (blue), already integrated.
 
