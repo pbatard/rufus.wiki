@@ -286,6 +286,8 @@ In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>
 * <code>Alt-S</code> - Disable size limits:<br />By default, Rufus will not copy ISOs that are larger in size than the target USB drive, or allow drives larger than 1 TB to be formatted to FAT32. If this is enabled, the size checks are disabled.<br />
 * <code>Alt-D</code> - Delete the <code>NoDriveTypeAutorun</code> key on exit:<br />This key is used to disable Windows popup messages when an USB drive is plugged in. Rufus does modify it through the use of Local Group Policies. This is only useful if the app crashed and it was enabled.<br />
 
+If you want to get some insight (in the log) about what Rufus does when it is checking for updates, you can also create the following registry key: <code>HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\VerboseUpdateCheck</code> (DWORD), and assign it a value or 1 (verbose) or 2 (even more verbose).
+
 = List of software and hardware Rufus isn't compatible with =
 
 If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, by going as far as preventing operations that are 100% legitimate, such as writing an <code>autorun.inf</code> file.<br />
