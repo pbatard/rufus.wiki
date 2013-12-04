@@ -55,7 +55,9 @@ Currently, my plan is to embed the translation of what '''I''' (and [http://msdn
 
 === Will you accept translation for language X? ===
 
-Absolutely! Please see the following table for the current list of languages Rufus should support by default, along with their current translation state. '''Languages that aren't in this table will be supported by an external <tt>.loc</tt> file''' (once I have figured out exactly how I want to do just that).
+Absolutely! Please see the following table for the current list of languages Rufus should support by default, along with their current translation state.
+
+'''Languages that aren't in this table will be supported by an external file''' (once I have figured out exactly how I want to do just that).
 
 Entries in '''bold''' are either being worked on or, if displayed as a link (blue), already integrated.
 
