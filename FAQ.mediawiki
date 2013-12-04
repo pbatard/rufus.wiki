@@ -93,7 +93,7 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
 | Serbian
 | Slovak
-| Slovenian
+| '''[https://github.com/pbatard/rufus/commit/858f141d563d5dc4720a2167525f700f680ec870 Slovenian]'''
 | '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
 | '''Swedish'''
 |-
