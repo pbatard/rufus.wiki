@@ -86,7 +86,7 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 |-
 | '''Malay'''
-| Norwegian
+| '''Norwegian'''
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | '''Portuguese (Brazil)'''
 | Portuguese (Portugal)
