@@ -30,7 +30,7 @@ Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free So
 
 == I contacted you some time ago, but you never replied - why? ==
 
-I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy, where I'll see your mail, make a mental note to reply to it later, because I have something more pressing going on, and then completely forget about it. I'm only human, I'm afraid...<br />
+I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy, where I'll see your mail, make a mental note to reply to it later, because I have something more pressing going on, and then completely forget about it. I'm only human I'm afraid...<br />
 If you think I have been forgetting about your mail, you can always wait a little and send a gentle reminder... ;)
 
 == Why can't you just add the feature I want? I mean, you're a developer - it shouldn't be that hard! ==
@@ -47,7 +47,7 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 == Do you plan to localize Rufus into other languages? ==
 
-'''Yes!''' Since version 1.4.0, Rufus is natively localized in 15 languages, with more to be added (see below). If you are interested in adding a new translation, please have a look at the [[Localization|Localization wiki]].
+'''Yes!''' Since version 1.4.0, Rufus is natively localized in more than 15 languages, with more to be added (see below). If you are interested in adding a new translation, please have a look at the [[Localization|Localization wiki]].
 
 === Will I have to download a different file for each language? ===
 
@@ -115,7 +115,7 @@ The log's prime purpose is to help '''me''' troubleshoot the application when us
 
 Right now, because messages that appear in the status bar can also be duplicated in the log, there may be some lines that are localized, but I am actually planning to change this behaviour in an upcoming version.
 
-If you are an advanced user, you may use the log to find information, but I much expect you to understand English if you do so.
+If you are an advanced user, you may use the log to find information, but I expect you to understand English if you do so.
 
 == Do you plan to add multiboot support? ==
 
