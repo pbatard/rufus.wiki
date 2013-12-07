@@ -158,25 +158,31 @@ Note however that formatting non flash USB drives, such as USB HDDs, is not offi
 
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
-OK, first of all, you can tell Rufus '''not''' to create an <tt>autorun.inf</tt> by unchecking the ''Create extended label and icon file''.
+OK, first of all, you can tell Rufus '''not''' to create an <tt>autorun.inf</tt> by unchecking the ''Create extended label and icon file'' in the ''Format Options''. So Rufus does not force the creation of an <tt>autorun.inf</tt> file if you don't want one.
 
-Now, as the option above indicates, the reason why Rufus will create an <tt>autorun.inf</tt> file by default is primarily due to file systems limitation. Especially, FAT can only accommodate volume names that are UPPERCASE, less than 11 characters long and containing only English characters. Oh, and it also does not accept characters such as dot (<tt>.</tt>), comma (<tt>,</tt>), plus (<tt>+</tt>) and plenty other.
+Now, as the option above indicates, the reason Rufus tries to create an <tt>autorun.inf</tt> file by default is primarily due to file system limitations. Especially, a file system such as FAT can only accommodate volume names that are UPPERCASE, less than 11 characters long and with English characters only. Oh, and it will also prevent you from using characters such as dot (<tt>.</tt>), comma (<tt>,</tt>), plus (<tt>+</tt>) and others...
 
-So, say, if you create a bootable USB from an ISO image labelled <tt>Linux Mint 13 Xfce 32-bit</tt>, if you don't do anything, the best label you will be able to set will be <tt>LINUX MINT</tt>, and good luck figuring out what version it is or whether it's 32 or 64 bit next time you reuse the USB.
+So, say created a bootable USB from an ISO image labelled <tt>Linux Mint 13 Xfce 32-bit</tt>. If you don't do anything, then the best label you will be able to set for your USB drive will be <tt>LINUX MINT</tt>. If you leave that USB alone and then want to figure out what version it was, or whether it's 32 or 64 bit next time you reuse it, good luck!
 
-And, if English is not your mother tongue, as is the case for an estimated [http://wiki.answers.com/Q/What_percentage_of_the_world%27s_population_speak_English_as_their_first_language#slide2 93% of the world] you can of course usually forget about labelling your drive in your language as well.
+Even worse, if English is not your mother tongue, as is the case for an estimated [http://wiki.answers.com/Q/What_percentage_of_the_world%27s_population_speak_English_as_their_first_language#slide2 93% of the world] you can also forget about labelling your drive in your own language!
 
-All in all, I hope you will agree that not being able to label a drive exactly as you want isn't exactly nice, and why an application like Rufus would want to do something about it...
+All in all, I hope you agree that these limitations with regards to the drive label aren't exactly nice, and that an application like Rufus should try to do something about it if it can...
 
-This is where the <tt>autorun.inf</tt> file comes into play. Windows does make it possible to set a display label that be as long and contain as many exotic characters as you want, through the use of an <tt>autorun.inf</tt> file. When autorun support is enabled, Windows will check any drive for an <tt>autorun.inf</tt> file, and if such a file is found, and it contains a <tt>label = </tt> line, Windows will display the label that comes after the equal sign in explorer. This very useful feature lets you label drives that contain lowercase, extended characters and are more than 11 letters long, and this is why Rufus will create one by default.
+This is where the <tt>autorun.inf</tt> file comes into play. Windows actually make it possible to set a display label that can be as long and contain as many extended characters as you want (Chinese, Russian, Greek and so on), through the use of an <tt>autorun.inf</tt> file. 
 
-The <tt>autorun.inf</tt> can also be used to set the icon that should be displayed for the drive in Windows Explorer, and Rufus also uses that feature to make it easy to recognize a flash drive that was created by Rufus.
+When autorun support is enabled, Windows checks any drive for the presence of an <tt>autorun.inf</tt> file, and, if such a file is found and it contains a <tt>label = </tt> line, rather than use the default label, Windows will display whatever comes after the equal sign as the drive label in explorer.
 
-Unfortunately, some antivirus software (as well as some people) are paranoid about having an <tt>autorun.inf</tt> created anywhere, due to these files also providing the capability to automatically execute an application (hence the name). In the past, this capability was used by some viruses to replicate themselves.
+This very useful feature then, lets you list drives with a label that contain lowercase, extended characters and is more than 11 letters long. And this is why Rufus will make use of it by default.
 
-However, Rufus does not use the <tt>autorun.inf</tt> in this fashion, and only a poorly designed security application, that isn't smart enough to scan the content of the file to find out whether a program attempts to automatically execute, should have a problem with the <tt>autorun.inf</tt> that Rufus creates.
+Also, the <tt>autorun.inf</tt> can also be used to set the icon that should be displayed for the drive in Windows Explorer, and Rufus also uses that feature to make it easy to recognize a flash drive that was created by Rufus.
 
-Finally, if the ISO already contains an <tt>autorun.inf</tt> file, Rufus will of course not overwrite it.
+As to the presence of an <tt>autorun.inf</tt> being dangerous, there does exist antivirus software (as well as some people) that are paranoid about seeing an <tt>autorun.inf</tt> created anywhere, due to these files also providing the capability to automatically execute an application (hence the name). 
+
+While it is true that, in the past, this capability was used by some viruses to replicate themselves,  Rufus does not use the <tt>autorun.inf</tt> in this fashion, and as such, only a poorly designed security application, that isn't smart enough to actually scan the content of the file and find out whether it attempt to automatically execute a program, should '''erroneously''' take objection to the <tt>autorun.inf</tt> that Rufus creates. As such, the <tt>autorun.inf</tt> created by Rufus is 100% safe, and what's more, since Rufus is fully Open Source, it is also very easy to find out if it's doing anything malicious there.
+
+I hope that this explanation is enough to make you understand that, unlike dumb security applications, you need not overreact from the presence of an <tt>autorun.inf</tt> on your USB drive, and what's more, understand that this is really done to help the vast majority of the world, who doesn't speak English and shouldn't have to be limited in how they can label their drive. After all, if you don't speak Chinese, how would you like it if you could only label all your USB drives in Chinese?
+
+Finally, remember that Rufus does provide some tooltips when you mouse over the options, and in this case, the ''Create extended label and icon file'' option will point out that it creates an autorun, and that, if the ISO already contains an <tt>autorun.inf</tt> file, Rufus will of course not overwrite it.
 
 == Why does Rufus need elevated privileges to run? ==
 
