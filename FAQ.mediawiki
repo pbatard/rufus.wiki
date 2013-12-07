@@ -9,7 +9,7 @@ I'm an unaffiliated Software Developer who is also a [http://www.fsf.org/about/w
 == Why isn't Rufus development faster? ==
 
 A few reasons:
-# I have a regular 9 to 5 job (in company other than ''Akeo'') so all of my public software development activities have to occur in my '''limited''' spare time.
+# I have a regular 9 to 5 job (in company other than ''Akeo'') so all of my public software development activities have to occur in my '''limited spare time'''.
 # Rufus is only '''one''' of the [http://libusbx.org many] [http://libwdi.akeo.ie/ Open] [http://code.google.com/p/akeo/ Source] [http://sourceforge.net/apps/trac/cecd/wiki projects] in which I try to participate.
 # See [https://github.com/pbatard/libwdi/wiki/Backlog here].
 
