@@ -51,13 +51,11 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 === Will I have to download a different file for each language? ===
 
-Currently, my plan is to embed the translation of what '''I''' (and [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''others''']) consider the 30 or so most prevalent languages into a single version of Rufus, and then have a separate localization file for additional languages. This means that, if your language is in the table below, you shouldn't have to download anything else but the main version of Rufus. And even if you language is outside the table, you should just have to download a single extra localization file, a process which I'll try to automate into a one click download from the app.
+Currently, my plan is to embed the translation of what '''I''' (and [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''others''']) consider the 30 or so most prevalent languages into a single version of Rufus, and then have a separate localization file for additional languages. This means that, if your language is in the table below, you don't have to download anything else but the main version of Rufus. And even if you language is outside the table, you should just have to download a single extra localization file, a process which I'll try to automate into a one click download from the app.
 
 === Will you accept translation for language X? ===
 
-Absolutely! Please see the following table for the current list of languages Rufus should support by default, along with their current translation state.
-
-'''Languages that aren't in this table will be supported by an external file''' (once I have figured out exactly how I want to do just that).
+Absolutely! Please see the following table for the current list of languages Rufus is going to support by default, along with their current translation state.
 
 Entries in '''bold''' are either being worked on or, if displayed as a link (blue), already integrated.
 
@@ -108,6 +106,14 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 <sup>(2)</sup>: A partial translation for Simplified Chinese already exists, but it missing a lot of data and someone needs to complete it.
 
 Depending on how much space the above takes, I may add or remove some languages, as this is by no means a definitive list. Of course, if your language is not on the list above and you think it should be, you can <a href="mailto:pete@akeo.ie?subject=Additional Rufus translation">e-mail</a> me.
+
+=== What about the languages that aren't listed above? ===
+
+As opposed to being natively included in the standard application, languages that aren't listed in the table above will be supported by an external file.
+
+While I appreciate your interest in seeing Rufus localized in one of these extra languages, it will probably be another few months before support for external localization file(s) is added, and, until then, I will not be ready to accept any translations for languages that aren't in the table above.
+
+So I will ask you to please be patient. Once I am ready to accept extra translations, I will let everybody know!
 
 === Will messages from the log also be translated? ===
 
