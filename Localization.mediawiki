@@ -40,7 +40,6 @@ s IDC_CHECK_NOW +34,0
 t IDCANCEL "Fermer"
 m IDCANCEL 5,0
 
-g IDD_MESSAGES
 t MSG_001 "Autre instance detectée"
 t MSG_002 "Une autre instance de Rufus est en cours d'exécution.\n"
 	"Veuillez fermer la première instance avant d'en lancer une seconde."
@@ -116,7 +115,7 @@ With ResEdit, you can easily find out the ID of any UI control you may want to m
 To identify the ID of a control using ResEdit:
 # If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>).
 # Launch ResEdit, select ''File'' &rarr; ''Open project...'' and open <code>rufus.rc</code>. The resource tab will now be populated on the left hand-side.
-# Reduce the <code>"RCDATA"</code> item by clicking on the black arrow (this won't be needed) and look under the <code>Dialog</code> section. There will be a list of <code>IDD_####</code> entries, and each one of those represent a dialog that contains UI control. Apart from <code>IDD_MESSAGES</code>, these are the same entries you find listed with the group (<code>g</code>) command.
+# Reduce the <code>"RCDATA"</code> item by clicking on the black arrow (this won't be needed) and look under the <code>Dialog</code> section. There will be a list of <code>IDD_####</code> entries, and each one of those represent a dialog that contains UI control. These are the same entries you find listed with the group (<code>g</code>) command.
 # Click on the <code>IDD_####</code> entry of the dialog you are after. For instance, if you want to find the ID of an element belonging to the main Window, you should click on <code>IDD_DIALOG</code>. The template for the dialog will then be displayed.
 # Now you can click on the UI element you are interested in modifying. If you do that, under the ''Properties'' tab appearing on the left, the ID for element will be listed. This is the ID you should pass the to the loc command.
 
@@ -269,11 +268,11 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 === <code>g</code> (group) ===
 |-
 |'''Synopsis:'''
-: The dialog or group the next set of commands should apply to. As soon as a <code>g</code> command is encountered,, and until the next <code>g</code> the translation framework considers all commands, such a <code>t</code>, <code>m</code>, <code>s</code> to apply to elements belonging to this dialog (or to messages if the parameter is <code>IDD_MESSAGES</code>).
+: The dialog or group the next set of commands should apply to. As soon as a <code>g</code> command is encountered,, and until the next <code>g</code> the translation framework considers all commands, such a <code>t</code>, <code>m</code>, <code>s</code> to apply to elements belonging to this dialog.
 '''Example:'''
 : <code>g IDD_ABOUTBOX</code>
 '''Parameters:'''<br />
-:* <code>IDD_ABOUTBOX</code>:<br/>The ID of a dialog (or <code>IDD_MESSAGES</code> for messages). This should always begin with <code>IDD_</code>.
+:* <code>IDD_ABOUTBOX</code>:<br/>The ID of a dialog. This should always begin with <code>IDD_</code>.
 '''Remarks:'''
 : Please look at the [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file for all the <code>IDD_</code> names allowed for the <code>g</code> command.
 |}
