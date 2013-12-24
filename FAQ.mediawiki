@@ -88,7 +88,7 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | '''Persian''' <sup>(1)</sup>
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | '''Portuguese (Brazil)'''
-| Portuguese (Portugal)
+| '''Portuguese (Portugal)'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
