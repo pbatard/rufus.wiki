@@ -173,6 +173,20 @@ Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4
 Alternatively, you can simply hit [[FAQ#wiki-List_of_Rufus_cheat_modes|Alt-F]].<br />
 Note however that formatting non flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
+== Help, Rufus damaged my flash drive! ==
+
+'''No, it didn't.'''
+
+Even intentionally, it's very difficult for software to damage hardware, and if actually understood what really goes on behind the scenes, when an application uses low level access to partition, format or test bad blocs on a drive, you would also understand that software like Rufus does simply not have the ability to damage your USB hardware.
+
+Because it does erase data, you may think that a formatting operation is hazardous, but for the hardware itself, it's '''not any different than writing to a standard file'''. Moreover, very little data is actually read or written on the device during the formatting, and as far as a standard USB drive is concerned, there's no distinction between data written during format or regular data, as either of these will write blocks of data, and as far as the hardware is concerned, any of these data blocks is completely interchangeable (and often, interchanged behind these scenes).
+
+The only possible way Rufus ''could'' damage a drive is if you were to repeatedly run the check for bad blocks test, as flash memory is not everlasting and does wear out after a lot of read and write cycles. But for standard USB flash hardware, the number of R/W cycles before the flash wears out should be more than 10,000, and what's more, any decent flash drive will also have circuitry to minimize the wear and tear. However, Rufus does not run a bad blocks check by default, mostly because this is a very slow process, so the only way it could damage a drive is if a user chose to repeatedly run the bad blocks check for days or weeks on end.
+
+This means, that, unless you have been running bad blocks checks for weeks on end,and I have to be very categoric about this, '''your drive was not damaged by Rufus''', and whatever you think count as damage is either an issue with drive detection, normal wear & tear, bad cabling, OS trouble, or one of the many things that may go wrong when a complex string of elements are expected to work together.
+
+But if the above doesn't convince you, then maybe the following will: as of the end of 2013, I estimate that Rufus has been used at least 3 millions time to format a wide range of USB flash drives. Yet in these 3 millions of more formatting operations, I have yet to have had an issue where it could be even remotely suspected that Rufus damaged a drive. If Rufus really did damage USB drives, there would be a lot of angry reports indicating so.
+
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
 OK, first of all, you can tell Rufus '''not''' to create an <tt>autorun.inf</tt> by unchecking the ''Create extended label and icon file'' in the ''Format Options''. So Rufus does not force the creation of an <tt>autorun.inf</tt> file if you don't want one.
