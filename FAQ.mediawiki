@@ -33,6 +33,16 @@ Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free So
 I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy, where I'll see your mail, make a mental note to reply to it later, because I have something more pressing going on, and then completely forget about it. I'm only human I'm afraid...<br />
 If you think I have been forgetting about your mail, you can always wait a little and send a gentle reminder... ;)
 
+== I contacted you, but all I got was a link to this - why?!? ==
+
+That's because you didn't provide a '''full log''' and without it, I don't have enough information to help you out.
+
+Rufus was designed to be very verbose about reporting issues, through a very prominent Log button. I will kindly request that you use the log facility if you encounter any issue, because, short of sitting in front of your computer, that's really the only way I can figure out what's going on. 
+ 
+To produce a log, please click on the 'Log' button, then perform the problematic operation (e.g. insert your drive if it isn't detected, start a format operation with the ISO that is causing an issue, etc.) and click the 'Save Log' button. Then attach the '''FULL''' log with the report of your issue. Please do not be tempted to simply copy/paste the few lines from the log that seem relevant to you, as you are likely to remove information that I need, such as which version of the OS you are running, what type of ISO was used, and so on.
+
+Unless you provide a log that is comprehensive enough for me to help you out, I will just point you to this FAQ entry, without any other form of explanation.
+
 == Why can't you just add the feature I want? I mean, you're a developer - it shouldn't be that hard! ==
 
 Well, there's no good way to answer that question without sounding like a condescending #"£$%, so I'll be brutally honest:
