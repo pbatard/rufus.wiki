@@ -69,11 +69,11 @@ Absolutely! Please see the following table for the current list of languages Ruf
 
 Entries in '''bold''' are either being worked on or, if displayed as a link (blue), already integrated.
 
-Entries that aren't in bold are languages that <u>nobody has volunteered to translate</u>, so, if you are interested, please check the [[Localization|localization guide]] and drop me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>!
+Entries that '''aren't''' in bold are languages that <u>nobody has volunteered to translate</u>, so, if you are interested, please check the [[Localization|localization guide]] and drop me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>!
 
 {|
 | Arabic <sup>(1)</sup>
-| '''Chinese (Simplified)''' <sup>(2)</sup>
+| '''Chinese (Simplified)'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
 | Czech
 | '''Danish'''
@@ -113,7 +113,6 @@ Entries that aren't in bold are languages that <u>nobody has volunteered to tran
 | Vietnamese
 |}
 <sup>(1)</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
-<sup>(2)</sup>: A partial translation for Simplified Chinese already exists, but it missing a lot of data and someone needs to complete it.
 
 Depending on how much space the above takes, I may add or remove some languages, as this is by no means a definitive list. Of course, if your language is not on the list above and you think it should be, you can <a href="mailto:pete@akeo.ie?subject=Additional Rufus translation">e-mail</a> me.
 
