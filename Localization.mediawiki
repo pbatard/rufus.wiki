@@ -1,6 +1,6 @@
 == Introduction ==
 
-The release version of Rufus is intended to natively support about 25 languages (i.e. a single executable will support '''ALL''' 25 languages at once), as well as add the possibility to support additional languages through the use of an external localization file.
+The release version of Rufus is intended to natively support about 30 languages (meaning that the standard executable you can download from the site will support '''ALL''' 30 languages at once), as well as add the possibility to support additional languages through the use of an external localization file.
 
 All of this is accomplished through the use of a simple [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file, containing elementary commands that look something like this (the following is an excerpt for the French translation):
 <pre>
@@ -58,8 +58,7 @@ t MSG_012 "%s\nUn rapport plus détaillé peut être obtenu à:\n%s"</pre>
 
 These elementary commands can:
 * Change the text being displayed on a UI element (including dialog titles)
-* Change the font and font size to be used for the text display ('''not implemented in v1.4.0''')
-* Change the orientation of text back and forth between left-to-right and right-to-left ('''not implemented in v1.4.0''')
+* Change the orientation of text back and forth between left-to-right and right-to-left ('''not implemented yet''')
 * Change the size of an UI element (including dialog windows)
 * Change the position of an UI element in its dialog window
 
@@ -91,8 +90,10 @@ Once you have done all of the above, ResEdit should be properly configured to vi
 
 == Creating a translation ==
 
-# Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here] start it and check the log for a line starting with <code>LCID</code> (e.g. if running Rufus on an ''English (Ireland)'' system, you will see <code>LCID 0x1809</code>).
-# Download the [https://github.com/pbatard/rufus/raw/master/res/localization/rufus.loc <code>rufus.loc</code>] file (click on the link) and save it in the same directory where you have the Rufus executable.<br />'''IMPORTANT:''' Your browser may save the file in UNIX mode (line breaks using LF) so you will have to first convert the file into DOS mode (CRLF), as the current translation framework does not support .loc files in UNIX mode. I'll try to fix that in a future version (but this is low priority for now).
+# Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here], start it and check the log for a line starting with <code>LCID</code> (e.g. if running Rufus on an ''English'' system, you may see a line such as <code>LCID 0x0809</code>).
+# Download the [https://github.com/pbatard/rufus/raw/master/res/localization/rufus.loc <code>rufus.loc</code>] file (click on the link) and save it in the same directory where you have the Rufus executable.<br />'''IMPORTANT:''' Your browser may save the file in UNIX mode (line breaks using LF) so you will have to first convert the file into DOS mode (CRLF). You can do this conversion using the free text editor [http://notepad-plus-plus.org/download/ Notepad++] and make sure the following are enabled:
+## In the ''Encoding'' menu, make sure ''Encode to UTF-8 without BOM'' is selected.
+## In the ''Edit'' menu, under ''EOL Conversion'' make sure ''Windows Format'' is selected.
 # Copy the lines between <code>### TRANSLATOR START COPY ###</code> and <code>### TRANSLATOR END COPY ###</code> and paste them at the end of the file. 
 # Edit the <code>l</code> line in the section you copied and set the language tag and other parameters according to your language. Please refer to the documentation for the <code>l</code> command below. Basically you should:
 ## replace the <code>"en-US"</code> IETF language tag for your language, eg: <code>"fr-FR"</code>, <code>"zh-CN"</code>.
