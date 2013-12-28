@@ -75,7 +75,7 @@ Entries that '''aren't''' in bold are languages that <u>nobody has volunteered t
 | Arabic <sup>(1)</sup>
 | '''Chinese (Simplified)'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
-| Czech
+| '''Czech'''
 | '''Danish'''
 | '''[https://github.com/pbatard/rufus/commit/28d3423c5c9978c92dcfa94b178f6151f5a4fb5a Dutch]'''
 |-
