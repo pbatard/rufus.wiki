@@ -72,7 +72,7 @@ Entries in '''bold''' are either being worked on or, if displayed as a link (blu
 Entries that '''aren't''' in bold are languages that <u>nobody has volunteered to translate</u>, so, if you are interested, please check the [[Localization|localization guide]] and drop me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>!
 
 {|
-| Arabic <sup>(1)</sup>
+| '''Arabic''' <sup>(1)</sup>
 | '''Chinese (Simplified)'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
 | '''Czech'''
