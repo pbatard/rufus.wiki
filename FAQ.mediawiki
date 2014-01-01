@@ -306,7 +306,16 @@ Still, with Rufus being 100% Open Source, if you or someone else want to spend t
 
 Finally, you may also want to try one of the other tools that can perform XP installation, but use a different method, such as [http://www.rmprepusb.com RMPrepUSB], [http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3 Universal USB Installer] or [http://unetbootin.sourceforge.net UNetbootin].
 
+=== The C: drive is assigned to USB and not available for XP installation ===
+If you try to install XP on a blank or unpartitioned drive, you may find that the USB drive you booted from is listed as ''C:'' and therefore prevents you from using ''C:'' for the partition you want Windows to be installed on:<br/>[[images/xp_c_drive_1.png|none|frame|C: drive is used by USB]]
+
+To work around this:
+# Select ''Create Partition'' by typing <tt>C</tt> and then press the <tt>Enter</tt> key to create a new partition. You should end up with something similar to the following, where ''C:'' is still assigned to the USB drive:<br/>[[images/xp_c_drive_2.png|none|frame|New D: partition, with C: used by USB]]
+# Type <tt>D</tt> then <tt>L</tt> to delete the partition you just created. You will now end up with the following:<br/>[[images/xp_c_drive_3.png|none|frame|no partition, no letter assigned to USB]]
+# Proceed with the standard XP installation. The installer will now be able to use ''C:'' as the target drive. 
+
 === openSUSE installation issues ===
+
 When Starting the installation of openSUSE, you may get the error:
 <pre>
 Unable to create repository from URL 'hd:/?device=/dev/disk/by-id/usb-Your_USB_Brand_AABBCCDDEEFF1234567890-0:0-part1'.
