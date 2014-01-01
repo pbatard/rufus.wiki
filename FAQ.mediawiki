@@ -57,19 +57,21 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 == Do you plan to localize Rufus into other languages? ==
 
-'''Yes!''' Since version 1.4.0, Rufus is natively localized in more than 15 languages, with more to be added (see below). If you are interested in adding a new translation, please have a look at the [[Localization|Localization wiki]].
+'''Yes!''' Since version 1.4.0, Rufus is natively localized in more than 15 languages, with more to be added (see below).
 
 === Will I have to download a different file for each language? ===
 
-Currently, my plan is to embed the translation of what '''I''' (and [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''others''']) consider the 30 or so most prevalent languages into a single version of Rufus, and then have a separate localization file for additional languages. This means that, if your language is in the table below, you don't have to download anything else but the main version of Rufus. And even if you language is outside the table, you should just have to download a single extra localization file, a process which I'll try to automate into a one click download from the app.
+Currently, my plan is to embed the translation of what '''I''' (and [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''others''']) consider the 35 or so most prevalent languages into a single version of Rufus, and then have a separate localization file for additional languages. This means that, if your language is in the table below, you won't have to download anything else but the main version of Rufus. And even if you language is outside the table, you should just have to download a single extra localization file, a process which I'll try to automate into a one click download from the app.
+
+For reference, the localization guide is available [[Localization|here]].
 
 === Will you accept translation for language X? ===
 
-Absolutely! Please see the following table for the current list of languages Rufus is going to support by default, along with their current translation state.
+The table below lists all the languages that will be natively supported by Rufus.
 
-Entries in '''bold''' are either being worked on or, if displayed as a link (blue), already integrated.
+Depending on how much space the above takes, I may of course add or remove some languages, as this is by no means a definitive list, but for the time being, all the languages I'd like to see natively supported by Rufus have either already been integrated (blue) or are being worked on, so I won't be to accepting any more translations for a while. See the next paragraph for more info.
 
-Entries that '''aren't''' in bold are languages that <u>nobody has volunteered to translate</u>, so, if you are interested, please check the [[Localization|localization guide]] and drop me an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a>!
+I'd also like to express my sincere thanks to all the people who volunteered - your help is much appreciated!
 
 {|
 | '''Arabic''' <sup>(1)</sup>
@@ -110,11 +112,9 @@ Entries that '''aren't''' in bold are languages that <u>nobody has volunteered t
 | '''Swedish'''
 | '''Thai'''
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
-| Vietnamese
+| '''Vietnamese'''
 |}
 <sup>(1)</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
-
-Depending on how much space the above takes, I may add or remove some languages, as this is by no means a definitive list. Of course, if your language is not on the list above and you think it should be, you can <a href="mailto:pete@akeo.ie?subject=Additional Rufus translation">e-mail</a> me.
 
 === What about the languages that aren't listed above? ===
 
