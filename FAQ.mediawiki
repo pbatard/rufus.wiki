@@ -366,7 +366,7 @@ This mode also gives you the ability to install a '''blank''' Syslinux v4 or v5,
 * <code>Alt-S</code> - Disable size limits:<br />By default, Rufus will not copy ISOs that are larger in size than the target USB drive, or allow drives larger than 1 TB to be formatted to FAT32. If this is enabled, the size checks are disabled.<br />
 * <code>Alt-D</code> - Delete the <code>NoDriveTypeAutorun</code> key on exit:<br />This key is used to disable Windows popup messages when an USB drive is plugged in. Rufus does modify it through the use of Local Group Policies. This is only useful if the app crashed and it was enabled.<br />
 
-== Extra registry settings ==
+== Registry settings ==
 
 If you want some more insight about what Rufus does when it checks for updates, you can create the following registry key: <tt>HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\VerboseUpdateCheck</tt> as a  <tt>DWORD</tt>, and assign it a value or <tt>1</tt> (verbose) or <tt>2</tt> (even more verbose). You will then extended information about the update check in the log.
 
