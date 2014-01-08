@@ -75,7 +75,7 @@ I'd also like to express my sincere thanks to all the people who volunteered - y
 
 {|
 | '''Arabic''' <sup>(1)</sup>
-| '''Chinese (Simplified)'''
+| '''[https://github.com/pbatard/rufus/commit/642d797ff14ad1ce8efdca25f70d9d820beedc4e Chinese (Simplified)]'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
 | '''Czech'''
 | '''Danish'''
