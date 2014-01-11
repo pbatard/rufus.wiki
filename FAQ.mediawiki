@@ -345,6 +345,16 @@ Now, there may be some cases where you still want to disable that prompt, and en
 # Click on the arrow to display the advanced options.
 # Uncheck the checkbox for "Use Rufus MBR with BIOS ID:", which should have been checked by default.
 
+== Can Rufus create an USB that can be booted both in UEFI and BIOS-legacy mode? ==
+
+Unless you are using a Linux ISO that has both EFI+Isolinux, then the answer is no.
+
+Especially, Windows 8 installation ISOs, that support both EFI and BIOS boot, will be converted to either one or the other mode by Rufus, depending on the option you selected under ''Partition scheme and target type'': If you select the first option (''MBR partition scheme for BIOS or UEFI computer''), the USB will be bootable in BIOS-mode only (even on UEFI systems), and if you select any of the other options, the USB will be bootable in EFI mode only (and not bootable on a BIOS system at all).
+
+This is done to avoid confusion, as it can be difficult for non expert users to know whether they actually booted in EFI or BIOS mode, when an USB Flash Drive can be booted in both modes. You probably don't want to go through a full Windows installation, only to realize that it was installed in BIOS mode, when you really wanted it installed in EFI mode.
+
+By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode that was used for installation.
+
 == I used an EFI bootable ISO based on grub, but all I get is the grub prompt ==
 
 This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
