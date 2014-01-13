@@ -397,4 +397,4 @@ To translate the Rufus Homepage ([http://rufus.akeo.ie]):
 * Select the <tt>index.pot</tt> you just downloaded.
 * Select your language (using the primary location for your region, eg. for French, you would use <tt>fr_FR</tt>).
 * Translate the strings, making sure to preserve the various HTML markup (eg: <tt>&lt;a %s&gt;</tt>, <tt>&lt;b&gt;</tt>, etc.).
-* Save the file using the default name, and send me the generated <tt>.mo</tt>.
+* Save the file under the name ''index'', and send me '''both''' the generated <tt>index.po</tt> and <tt>index.mo</tt>.
