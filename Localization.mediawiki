@@ -394,7 +394,7 @@ To translate the Rufus Homepage ([http://rufus.akeo.ie]):
 * Download the Rufus Homepage POT file <tt>[http://rufus.akeo.ie/locale/index.pot index.pot]</tt>.
 * Launch Poedit.
 * Click on the button: ''Create new translation &mdash; Take an existing PO file or POT template and create a new translation from it.''.
-* Select the <tt>index.pot</tt> you just downloaded.
+* When prompted, select the <tt>index.pot</tt> you just downloaded.
 * Select your language (using the primary location for your region, eg. for French, you would use <tt>fr_FR</tt>).
 * Translate the strings, making sure to preserve the various HTML markup (eg: <tt>&lt;a %s&gt;</tt>, <tt>&lt;b&gt;</tt>, <tt>&amp;ndash;</tt>, etc.). Please make sure NOT to add extra spaces, especially on the closing tags (for instance it's <tt>&lt;\a&gt;</tt>, NOT <tt>&lt;\ a&gt;</tt>).
 * Save the file under the name ''index'', and send me '''both''' the generated <tt>index.po</tt> and <tt>index.mo</tt>.
