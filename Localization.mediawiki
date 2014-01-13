@@ -386,3 +386,15 @@ Unfortunately, this effort would only be geared towards helping translators, and
 === When will right to left languages be supported? ===
 
 I honestly don't know. I still have so much to do in and out of Rufus that it will probably be a few months before I can look into it. But I am definitely not forgetting about you, Arabic and Hebrew speaking people!
+
+== Translating the Rufus Homepage ==
+
+To translate the Rufus Homepage (http://rufus.akeo.ie):
+* Download and install the latest version of [http://www.poedit.net/download.php Poedit].
+* Download the Rufus Homepage POT file <tt>[http://rufus.akeo.ie/locale/index.pot index.pot]</tt>.
+* Launch Poedit.
+* Click on the ''Create new translation (Take an existing PO file or POT template and create a new translation from it.)''.
+* Select the <tt>index.pot</tt> you just downloaded.
+* Select your language (using the primary location for your region, eg. for French, you would use <tt>fr_FR</tt>).
+* Translate the strings, making sure to preserve the various HTML markup (eg: <tt>&lt;a %s&gt;</tt>, <tt>&lt;b&gt;</tt>, etc.).
+* Save the file using the default name, and send me the generated <tt>.mo</tt>.
