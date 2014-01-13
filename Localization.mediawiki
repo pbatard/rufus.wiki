@@ -398,3 +398,11 @@ To translate the Rufus Homepage ([http://rufus.akeo.ie]):
 * Select your language (using the primary location for your region, eg. for French, you would use <tt>fr_FR</tt>).
 * Translate the strings, making sure to preserve the various HTML markup (eg: <tt>&lt;a %s&gt;</tt>, <tt>&lt;b&gt;</tt>, etc.).
 * Save the file under the name ''index'', and send me '''both''' the generated <tt>index.po</tt> and <tt>index.mo</tt>.
+
+=== Additional notes ===
+
+Please make sure you pay attention to the "Notes for translators" as they may provide additional information.
+
+You can always find the latest copy of your <tt>index.po</tt> and <tt>index.mo</tt> will always be available on the site, by navigating the [http://rufus.akeo.ie/locale/] directory. For instance, the <tt>index.po</tt> for French can be found under [http://rufus.akeo.ie/locale/fr/LC_MESSAGES/].
+
+As I may update the web page with new content, the translation may need to be updated, but this is very easy. You just need to open your current <tt>index.po</tt>, then download the latest <tt>[http://rufus.akeo.ie/locale/index.pot index.pot]</tt> and then go to ''Catalog''&rarr;''Update from POT file'' and select the updated <tt>index.pot</tt>. Poedit will then let you know which strings need to be edited. I will of course alert you when a translation needs to be edited.
