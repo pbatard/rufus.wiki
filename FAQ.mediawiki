@@ -190,15 +190,15 @@ Detection issues are actually fairly common: if Rufus wasn't able to complete it
 
 If the above still isn't enough to convince you, then maybe the following will: at the end of 2013, my estimate is that Rufus has been used at least 3 millions times, to format a very wide range of USB flash drives. Yet I have had extremely few reports of issues where it can even remotely be suspected that Rufus damaged a drive (and reports of issues with Rufus are [https://github.com/pbatard/rufus/issues?state=closed very public], so it's not like I could try to hide these reports if I wanted to!). This should be a good indication that Rufus '''is''' safe and does not actually damage hardware.
 
-== Does Rufus delete all partitions from the same drive? ==
+== Will Rufus delete all partitions/volumes when it formats a drive? ==
 
-'''Of course it does!'''
+'''Of course it will!'''
 
-If you are assuming that Rufus will preserve partitions and only format the first one it sees on the '''drive''' then you are assuming wrong. Rufus will always delete ALL partitions from your drive as it will overwrite the bootloader and Master Boot record.
+If you are assuming that Rufus will preserve partitions and only format the first one, then you are not reading the warning message properly. Rufus always delete ALL partitions when formatting, as it needs to overwrite the bootloader and Master Boot record.
 
-Also, please be mindful that the LARGE WARNING before the formatting operation starts says that all data on the '''DRIVE''' will be deleted, and a drive always encompasses ALL the volumes/partitions.
+The LARGE WARNING that appears before the formatting operation starts does states that all data on the '''DRIVE''' will be deleted. And a drive always encompasses ALL the volumes/partitions.
 
-I will try to make things even clearer with regards to multiple partitions being deleted in a future version of Rufus, but if you do happen to lose data because you '''assumed''' that only one partition on your drive would be formatted, then you didn't read the warning properly.
+I will try to make things even clearer in a future version of Rufus, but if you happen to lose data because you '''assume''' that a drive meant a single volume or partition, then you didn't read the warning properly.
 
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
