@@ -385,7 +385,11 @@ In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>
 
 You can display advanced options by clicking on the white arrow near ''Format Options''.
 
-This mode also gives you the ability to install a '''blank''' Syslinux v4 or v5, or a '''blank''' ReactOS (<code>freeldr</code> boot records only), by selecting the relevant option in the ''Create a bootable disk'' dropdown. Of course, since it's an empty Syslinux, you will have to manually provide the relevant configuration files.
+Then by, selecting the relevant option in the ''Create a bootable disk'' dropdown, this mode also gives you the ability to install:
+* a '''blank''' Syslinux v4 or v5
+* a '''blank''' ReactOS (<code>freeldr</code>)
+
+Of course, since all of the above does is install the boot records, you will still have to manually provide the relevant configuration files and additional binaries.
 
 == Power keys ==
 * <code>Alt-F</code> - Enable fixed disk detection (v1.3.4 or earlier)/Enable USB HDD detection (V1.4.0 or later):<br />This is the same as enabling <tt>List fixed (non flash) or unpartitioned USB disks</tt> (v1.3.4 or earlier) or <tt>List USB Hard Drives</tt> (v1.4.0 or later) in the advanced options. This '''UNSUPPORTED''' mode will let Rufus detect and format USB drives such as USB HDDs, which it doesn't do by default. The reason is that we consider that this is a risky operation as Rufus is also meant to be used by non technical-savvy people. For instance, someone may keep an USB HDD as a backup drive, and may inadvertently format it and would be prone to lose their data if USB HDD was enabled by default. Thus, if you use Rufus with fixed disk detection enabled, '''you are on your own!'''<br />
