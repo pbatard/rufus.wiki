@@ -149,10 +149,10 @@ What's more, unless your USB Flash Drive is set by the manufacturer to behave as
 
 == Do you plan to add NTFS compression support? ==
 
-'''No'''<br />
-Very few people actually need this feature, and it would make figuring out if the target drive has a chance to fit all the content from the ISO a massive headache. Plus, now that Rufus support EFI boot from NTFS partitions (for platforms that support it), you have to remember that most UEFI NTFS drivers are fairly basic and don't support compression.
+'''Not officially'''<br />
+The truth is, very few people actually need this feature, and adding it would make figuring out if the target drive has a chance to fit all the content from the ISO a massive headache and '''me''' having to explain to users, who might not be as tech-savvy as the few people who have requested the feature, what NTFS compression means and why it isn't a silver bullet when it comes to trying to cram more content on a flash drive. Plus, now that Rufus support EFI boot from NTFS partitions (for platforms that support it), you have to be mindful that most UEFI NTFS drivers are fairly basic and don't support compression.
 
-As explained [[FAQ#wiki-Why_cant_you_just_add_the_feature_I_want_I_mean_youre_a_developer__it_shouldnt_be_that_hard|above]] there's a lot more to adding a feature such as NTFS compression support than just flipping a flag, so my advice to you si, if you think you need compression, please buy a bigger drive.
+When I have nothing better to do ([https://github.com/pbatard/libwdi/wiki/Backlog fat chance!])I may add it as a cheat mode, but as explained [[FAQ#wiki-Why_cant_you_just_add_the_feature_I_want_I_mean_youre_a_developer__it_shouldnt_be_that_hard|above]] there's a lot more to adding a feature such as NTFS compression support than just flipping a flag, so my current advice to you would be, if you think you need NTFS compression you should probably be looking into purchasing a larger drive.
 
 == Do you plan to add Linux persistent data support (e.g. for Ubuntu)? ==
 
