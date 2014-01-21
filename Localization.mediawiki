@@ -390,7 +390,7 @@ I honestly don't know. I still have so much to do in and out of Rufus that it wi
 == Translating the Rufus Homepage ==
 
 To translate the Rufus Homepage ([http://rufus.akeo.ie]):
-* '''Before''' you begin, please send an <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">e-mail</a> indicating the language you are interested in translating so that I can tell you if somebody else already volunteered a translation for the same language. I really don't want you to waste your time if somebody else is already working on it.
+* '''Before''' you begin, please send an <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">e-mail</a> indicating the language you are interested in translating so that I can tell you if somebody else already volunteered a translation for the same language. I'd rather not have you waste your time if somebody else is already working on it.
 * Download and install the latest version of [http://www.poedit.net/download.php Poedit].
 * Download the Rufus Homepage POT file <tt>[http://rufus.akeo.ie/locale/index.pot index.pot]</tt>.
 * Launch Poedit.
