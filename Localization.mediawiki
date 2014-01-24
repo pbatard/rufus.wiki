@@ -140,7 +140,6 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 
 * Select FAT32 as the file system, select FreeDOS for the boot type and click Start. 
 ** Pay attention to the Warning that says that all data will be erased. Ensure that it is properly translated.
-** Once the operation is completed, click the Log button and check the log for any message in your language (they will be interspersed with untranslated English messages, which is normal). The messages in your language are the lines that also appeared on the status bar during the formatting. Please ensure that they look correct.
 * Run the same test as above, but check the ''Bad blocks'' checkbox. Let the bad blocks check run for a while and check that the message on the status bar is correct. Then click Cancel, and confirm that you get an ''Operation Cancelled'' message in your language.<br />'''Important Note:''' After you interrupt the bad blocks check, your device will not be listed. This is addressed with the next step.
 * Click on the white arrow besides ''Format Option''. The advanced options will be displayed. Confirm that they look OK, and then click on the first checkbox. Your USB flash drive should be listed again.
 * If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/localization/menu_c32_test.iso <code>menu_c32_test.iso</code>] (Don't worry - it's only 120 KB). Make sure you uncheck the bad blocks checkbox and click on the ISO icon to select that <code>menu_c32_test.iso</code> file. You should get the ''Obsolete menu.c32'' dialog. Confirm that your translation is correct and select ''Yes'' to download the file. Then click Start to format your USB.
@@ -152,21 +151,22 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 
 === Log dialog ===
 
-* Click the ''Log'' button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. As indicated above, the only lines from the log that are going to be translated are the ones that also appear in the Status bar. All the other lines will be in English.
+* Click the ''Log'' button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. The log content itself will always be in English, regardless of your language.
 * Make sure the title is translated if needed (<code>t IDD_LOG "Some translation"</code>)
+* '''Note:''' For a ''right-to-left'' translation, you will find that the content of the log will still be displayed as a ''left-to-right'' control (i.e. left aligned text, scrollbar on the right). This is intentional as the content of the log is meant to be 100% in English.
 
 === About dialog ===
 
 * Click the ''About'' button from the Main dialog
 * Besides all the other elements, make sure a line such as ''English translation: John Smith'' is being displayed (<code>MSG_176</code>) under ''Copyright © 2011-2013 Pete Batard / Akeo''. I '''insist''' on giving you credit for your work!!
-* The text in the ''Additional Copyrights'' is not translatable. This is intentional.
+* The text in the ''Additional Copyrights'' is not translatable, and for a ''right-to-left'' translation, you will also find that the content is displayed in full ''left-to-right'' mode. This is intentional.
 * Make sure the title is translated.
 
 === License ===
 
 * From the ''About'' dialog, click the ''License'' button.
 * Make sure the title and the ''Close'' button are translated
-* The GPLv3 license is not translatable. This is intentional.
+* The GPLv3 license is not translatable, and is always displayed ''left-to-right'' mode. This is intentional.
 
 === Update Check ===
 
