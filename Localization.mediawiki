@@ -341,7 +341,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-=== <code>a</code> (attributes) ===
+=== <code>a</code> (translation attributes) ===
 |-
 |'''Synopsis:'''
 : Sets translation attributes, such as ''right-to-left'', numerals, etc.
@@ -350,8 +350,8 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 '''Parameters:'''<br />
 :* <code>"ra"</code>: a quoted string containing a set of one character attributes, in any order. The current list of attributes are:
 :** <code>r</code>: use ''right-to-left'' mode
-:** <code>a</code>: use east-Arabic numerals (١,٢,٣,٤) instead of standard ones [NOT IMPLEMENTED]
-:** <code>j</code>: use Japanese numerals instead of regular ones (一,二,三,四) instead of standard ones [NOT IMPLEMENTED]
+:** <code>a</code>: use east-Arabic numerals (١,٢,٣,٤) instead of standard ones [NOT&nbsp;IMPLEMENTED&nbsp;YET]
+:** <code>j</code>: use Japanese numerals instead of regular ones (一,二,三,四) instead of standard ones [NOT&nbsp;IMPLEMENTED&nbsp;YET]
 '''Remarks:'''
 : Applies to version 1.4.4 or later.
 : When using the ''right-to-left'' attribute, elements that are voluntarily meant to be kept untranslated (currently: the log control, the additional copyrights and the license) will be displayed in full ''left-to-right'' mode, meaning that the text will be left aligned and the scrollbar will be on the right. For everything else, the ''right-to-left'' order will be applied, even if it contains English.
