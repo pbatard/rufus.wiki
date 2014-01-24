@@ -341,17 +341,21 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-=== <code>d</code> (direction) NOT IMPLEMENTED YET ===
+=== <code>a</code> (attributes) ===
 |-
 |'''Synopsis:'''
-: Switch between left-to-right or right-to-left direction
+: Sets translation attributes, such as ''right-to-left'', numerals, etc.
 '''Example:'''
-: <code>d 1</code>
+: <code>a "ra"</code>
 '''Parameters:'''<br />
-:* <code>1</code>: use right-to-left orientation, <code>0</code>: use left-to-right orientation.
+:* <code>"ra"</code>: a quoted string containing a set of one character attributes, in any order. The current list of attributes are:
+:** <code>r</code>: use ''right-to-left'' mode
+:** <code>a</code>: use east-Arabic numerals (١,٢,٣,٤) instead of standard ones [NOT IMPLEMENTED]
+:** <code>j</code>: use Japanese numerals instead of regular ones (一,二,三,四) instead of standard ones
 '''Remarks:'''
-: The text orientation will apply until either a new <code>d</code> or a new <code>l</code> command is encountered.
-: '''THIS COMMAND IS NOT IMPLEMENTED YET'''
+: Applies to version 1.4.4 or later.
+: When using the ''right-to-left'' attribute, elements that are voluntarily meant to be kept untranslated (currently: the log control, the additional copyrights and the license) will be displayed in full ''left-to-right'' mode, meaning that the text will be left aligned and the scrollbar will be on the right. For everything else, the ''right-to-left'' order will be applied, even if it contains English.
+: This is why, for instance, the title of the application will change from <code>Rufus 1.2.3</code> to <code>1.2.3 Rufus</code> or the Copyright elements in the About dialog will be fully reversed.
 |}
 
 == Useful tips ==
