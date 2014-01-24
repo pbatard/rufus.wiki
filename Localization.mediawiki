@@ -107,6 +107,7 @@ Once you have done all of the above, ResEdit should be properly configured to vi
 # Once you are all done, please e-mail me your <code>.loc</code> file, so that I create a commit for it. The commit will use the name and e-mail you provided for <code>MSG_176</code>, so that you are credited for your hard work in the Rufus source!
 
 The Rufus GUI tries to follow the default Windows format dialog (see below), so you are encouraged to take a look at the one from your locale, to ensure that you use the same translation and design where possible:
+
 [[images/windows_format_dialog.png|none|frame|Default Windows format dialog]]
 
 Finally, please make sure you have a look at the documentation for the localization commands 
