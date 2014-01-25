@@ -344,7 +344,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 {| border="1"
 |- 
 | | 
-=== <code>a</code> (translation attributes) ===
+=== <code>a</code> (attributes) ===
 |-
 |'''Synopsis:'''
 : Sets translation attributes, such as ''right-to-left'', numerals, etc.
