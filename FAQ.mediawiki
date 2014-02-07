@@ -147,12 +147,12 @@ I briefly toyed with the idea, but I don't think it's worth it, especially as it
 
 What's more, unless your USB Flash Drive is set by the manufacturer to behave as a fixed drive (99% aren't), Windows will not let you see more than a single partition on it. So that makes the idea of using multiple partition a bit moot, when only one of them can be seen at any one time by Windows.
 
-== Do you plan to add NTFS compression support? ==
+== Does Rufus support NTFS compression? ==
 
 '''Not officially'''<br />
 The truth is, very few people actually need this feature, and adding it would make figuring out if the target drive has a chance to fit all the content from the ISO a massive headache and '''me''' having to explain to users, who might not be as tech-savvy as the few people who have requested the feature, what NTFS compression means and why it isn't a silver bullet when it comes to trying to cram more content on a flash drive. Plus, now that Rufus support EFI boot from NTFS partitions (for platforms that support it), you have to be mindful that most UEFI NTFS drivers are fairly basic and don't support compression. And of course, if you add compression for NTFS, you can bet that people will ask on regular basis why this can't be done for FAT32.
 
-When I have nothing better to do ([https://github.com/pbatard/libwdi/wiki/Backlog fat chance!]) I may add it as a [[FAQ#wiki-Power_keys|cheat mode]], but as explained [[FAQ#wiki-Why_cant_you_just_add_the_feature_I_want_I_mean_youre_a_developer__it_shouldnt_be_that_hard|above]] there's a lot more to adding a feature such as NTFS compression support than just flipping a flag, so my current advice, if you think you need NTFS compression, would be to please be looking into purchasing a larger drive.
+In version 1.4.4, NTFS compression will be added as a [[FAQ#wiki-Power_keys|cheat mode]], but it will remain 100% unsupported, which means that if you run into '''any''' issue using it, or request any improvement to the feature, I will just ignore you (or point to this entry).
 
 == Do you plan to add Linux persistent data support (e.g. for Ubuntu)? ==
 
