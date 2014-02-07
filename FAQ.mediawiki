@@ -136,9 +136,11 @@ If you are an advanced user, you may use the log to find information, but I expe
 == Do you plan to add multiboot support? ==
 
 '''No'''.<br />
-If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then what you really want is perform '''custom''' sysadmin operations, and this rapidly becomes a pain to automate properly because no two people ever want the same thing from such automation. Thus, if you want to use your flash drive in a sysadmin manner, I would advise you to first acquire the sysadmin skills you need, so that you don't need an automated tool to be able to add multiboot exactly as you want it. If, on the other hand, you do need a tool for that, you're probably better off keeping away from sysadmin stuff, and sticking with a single boot USB drive, switch/recreating the drive when needed.
+If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then what you really want is perform '''custom''' sysadmin operations, and this rapidly becomes a pain to automate properly because no two people ever want the same thing from such automation. Thus, if you want to use your flash drive in a sysadmin manner, I would advise you to first acquire the sysadmin skills you need, so that you don't need an automated tool to be able to setup a multiboot driver exactly as you want it.
 
-Now, if you really insist on using Rufus as as base for multiboot, you might be interested in [http://www.rmprepusb.com/tutorials/rufus this tutorial from our friends at RMPrepUSB]... or you might as well switch to using [http://www.rmprepusb.com/home/what-you-can-do-with-rmprepusb RMPrepUSB] altogether, as it's probably what you're really looking for.
+If, on the other hand, you think you need a utility to setup multiboot for you, then I would have to say that you're probably better off keeping away from sysadmin stuff, and stick to a single boot USB drive instead, while switching/recreating the drive when needed.
+
+Now, if you really insist on using Rufus as as base for multiboot, you might be interested in [http://www.rmprepusb.com/tutorials/rufus this tutorial from our friends at RMPrepUSB]... or you might as well use [http://www.rmprepusb.com/home/what-you-can-do-with-rmprepusb RMPrepUSB] altogether, as it's probably what you're really looking for.
 
 == Do you plan to add multiple partition support? ==
 
