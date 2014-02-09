@@ -411,4 +411,4 @@ If you want to use Rufus, I would '''strongly''' advise to use a different alter
 * [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
 * [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
 * [http://www.eset.ie/ie/home/products/smart-security/ ESET Smart Security]
-* Some versions of Trend Anti Virus.
+* Some versions of Trend Anti Virus such as [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan].
