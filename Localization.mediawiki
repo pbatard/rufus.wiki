@@ -112,6 +112,18 @@ The Rufus GUI tries to follow the default Windows format dialog (see below), so 
 
 Finally, please make sure you have a look at the documentation for the localization commands 
 
+== Editing a translation ==
+
+This applies if you created a translation, which is already part of <code>rufus.loc</code>, and the version from your translation is older than the version from the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>]
+
+# Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here]. If there is an ALPHA or BETA version, this is the one you should use.
+# '''ALWAYS''' download the latest [https://github.com/pbatard/rufus/raw/master/res/localization/rufus.loc <code>rufus.loc</code>] (click on the link), even if you already have a copy, and save it in the same directory where you have the Rufus executable. The reason you should always download it and not use your latest local copy is changes may have been applied to your translation after it was submitted.<br />'''IMPORTANT:''' Your browser may save the file in UNIX mode (line breaks using LF) so you will have to first convert the file into DOS mode (CRLF). You can do this conversion using the free text editor [http://notepad-plus-plus.org/download/ Notepad++] and make sure the following are enabled:
+## In the ''Encoding'' menu, make sure ''Encode to UTF-8 without BOM'' is selected.
+## In the ''Edit'' menu, under ''EOL Conversion'' make sure ''Windows Format'' is selected.
+# Look at the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>] and find all the elements that need to be modified.
+# '''IMPORTANT:''' For each element that needs to be updated, look at its content in the English section of the <code>rufus.loc</code>. This is because a message may have multiple lines, but '''only''' the first one will appear in <code>ChangeLog.txt</code>. If you only use <code>ChangeLog.txt</code>, you will usually miss data!
+# Once you are satisfied with your translation, send me your full <code>rufus.loc</code> by e-mail.
+
 == Finding a control ID with ResEdit ==
 
 With ResEdit, you can easily find out the ID of any UI control you may want to move or resize, as not all controls are listed by default in the <code>rufus.loc</code> file. You can also use it to confirm that the ID you used for a localization command is associated with the right control.
