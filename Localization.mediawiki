@@ -122,7 +122,7 @@ This applies if you created a translation, which is already part of <code>rufus.
 ## In the ''Edit'' menu, under ''EOL Conversion'' make sure ''Windows Format'' is selected.
 # Look at the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>] and find all the elements that need to be modified.
 # '''IMPORTANT:''' For each element that needs to be updated, look at its content in the English section of the <code>rufus.loc</code>. This is because a message may have multiple lines, but '''only''' the first one will appear in <code>ChangeLog.txt</code>. If you only use <code>ChangeLog.txt</code>, you will usually miss data!
-# Once you are satisfied with your translation, send me your full <code>rufus.loc</code> by e-mail.
+# Once you are satisfied with your translation, send me your '''full''' <code>rufus.loc</code> by e-mail (no need to isolate your section, just send me the whole thing).<br/>Please do '''NOT''' try to create a merge request in github, as this creates problem. Just always e-mail me your full <code>rufus.loc</code>, OK?
 
 == Finding a control ID with ResEdit ==
 
