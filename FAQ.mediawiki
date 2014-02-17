@@ -67,11 +67,17 @@ For reference, the localization guide is available [[Localization|here]].
 
 === Will you accept translation for language X? ===
 
-The table below lists all the languages that will be natively supported by Rufus.
+The table below lists all the languages that should natively be supported by Rufus.
 
-Depending on how much space the above takes, I may of course add or remove some languages, as this is by no means a definitive list, but for the time being, all the languages I'd like to see natively supported by Rufus have either already been integrated (blue) or are being worked on, so I won't be to accepting any more translations for a while. See the next paragraph for more info.
+Entries in bold are languages that somebody volunteered to translated an that (hopefully) are being worked on (though it does happen that translators who volunteered a translation find out that they can't do it after all). 
 
-I'd also like to express my sincere thanks to all the people who volunteered - your help is much appreciated!
+Entries in bold & blue have either already been integrated.
+
+Entries that are languages that either nobody volunteered to translate or that a previous volunteer decided to drop.
+
+Depending on how much space the above takes, I may of course add or remove some languages, as this is by no means a definitive list. See the next paragraph for more info.
+
+I'd like to express my sincere thanks to all the people who volunteered so far - your help is much appreciated!
 
 {|
 | '''Arabic''' <sup>(1)</sup>
@@ -99,7 +105,7 @@ I'd also like to express my sincere thanks to all the people who volunteered - y
 | '''Norwegian'''
 | '''Persian''' <sup>(1)</sup>
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
-| '''Portuguese (Brazil)'''
+| Portuguese (Brazil)
 | '''[https://github.com/pbatard/rufus/commit/bac13ad9456e5376ba73b47f691e30580b269f9f Portuguese (Portugal)]'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
