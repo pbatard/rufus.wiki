@@ -91,7 +91,7 @@ I'd also like to express my sincere thanks to all the people who volunteered - y
 | '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
 | '''[https://github.com/pbatard/rufus/commit/dea4d4e7cd618106dcaf87588cec4c458712b9c5 Indonesian]'''
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
-| '''Japanese'''
+| Japanese
 | '''[https://github.com/pbatard/rufus/commit/f49aa8627fa6338146e38012f00507632ce7bcdf Korean]'''
 | '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 |-
