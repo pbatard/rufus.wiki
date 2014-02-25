@@ -122,7 +122,7 @@ Depending on how much space all of these translation takes, as well as whether v
 | '''Thai'''
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
 |-
-| Ulrainian
+| Ukrainian
 | '''Vietnamese'''
 |}
 <sup>(1)</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
