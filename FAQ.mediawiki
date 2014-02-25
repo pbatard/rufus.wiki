@@ -80,7 +80,7 @@ Entries that are languages that either nobody volunteered to translate or that a
 Depending on how much space all of these translation takes, as well as whether volunteers are to be found, I may of course add or remove some languages from this list. But for now, I'd like to express my sincere thanks to all the people who volunteered so far - your help is much appreciated!
 
 {|
-| '''Arabic''' <sup>(1)</sup>
+| '''Arabic'''
 | Bulgarian
 | '''[https://github.com/pbatard/rufus/commit/642d797ff14ad1ce8efdca25f70d9d820beedc4e Chinese (Simplified)]'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
@@ -95,7 +95,7 @@ Depending on how much space all of these translation takes, as well as whether v
 | '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/acac7504f3affc4d7d388b4b26f084aa43cc7c23 Greek]'''
-| '''Hebrew''' <sup>(1)</sup>
+| '''Hebrew'''
 | '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
 | '''[https://github.com/pbatard/rufus/commit/dea4d4e7cd618106dcaf87588cec4c458712b9c5 Indonesian]'''
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
@@ -106,7 +106,7 @@ Depending on how much space all of these translation takes, as well as whether v
 | '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 | '''[https://github.com/pbatard/rufus/commit/1f5fc8ab332925562b69e1cec19efc00475b9542 Malay]'''
 | '''Norwegian'''
-| '''Persian''' <sup>(1)</sup>
+| '''Persian'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | Portuguese (Brazil)
@@ -125,7 +125,6 @@ Depending on how much space all of these translation takes, as well as whether v
 | Ukrainian
 | '''Vietnamese'''
 |}
-<sup>(1)</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
 
 === What about the languages that aren't listed above? ===
 
