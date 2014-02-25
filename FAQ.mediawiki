@@ -61,63 +61,68 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 === Will I have to download a different file for each language? ===
 
-Currently, my plan is to embed the translation of what '''I''' (and [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''others''']) consider the 35 or so most prevalent languages into a single version of Rufus, and then have a separate localization file for additional languages. This means that, if your language is in the table below, you won't have to download anything else but the main version of Rufus. And even if you language is outside the table, you should just have to download a single extra localization file, a process which I'll try to automate into a one click download from the app.
+Currently, my plan is to embed the translation of what '''I''' (and [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''others''']) consider the 35 or so most prevalent languages into a single version of Rufus, and then have a separate localization file for additional languages. Those are basically the languages from the extra language packs users of Windows 7 Ultimate can install.
+
+This means that, if your language is in the table below, you shouldn't have to download anything else but the main version of Rufus. And for languages not in the table, you should just have to download a single extra localization file, a process which I'll try to automate into a one click download from the app.
 
 For reference, the localization guide is available [[Localization|here]].
 
 === Will you accept translation for language X? ===
 
-The table below lists all the languages that should natively be supported by Rufus.
+The table below lists the languages that are planned to be natively supported by Rufus.
 
-Entries in bold are languages that somebody volunteered to translated an that (hopefully) are being worked on (though it does happen that translators who volunteered a translation find out that they can't do it after all). 
+Entries in bold are languages that somebody volunteered to translated an that (hopefully) are being worked on.
 
-Entries in bold & blue have either already been integrated.
+Entries in bold & blue have already been integrated.
 
-Entries that are languages that either nobody volunteered to translate or that a previous volunteer decided to drop.
+Entries that are languages that either nobody volunteered to translate or that a previous volunteer decided to drop (unfortunately, it does happen that translators who volunteered a translation eventually find out that they can't do it after all, and have to pass the torch).
 
-Depending on how much space the above takes, I may of course add or remove some languages, as this is by no means a definitive list. See the next paragraph for more info.
-
-I'd like to express my sincere thanks to all the people who volunteered so far - your help is much appreciated!
+Depending on how much space all of these translation takes, as well as whether volunteers are to be found, I may of course add or remove some languages from this list. But for now, I'd like to express my sincere thanks to all the people who volunteered so far - your help is much appreciated!
 
 {|
 | '''Arabic''' <sup>(1)</sup>
+| Bulgarian
 | '''[https://github.com/pbatard/rufus/commit/642d797ff14ad1ce8efdca25f70d9d820beedc4e Chinese (Simplified)]'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
+| Croatian
 | '''Czech'''
+|-
 | '''Danish'''
 | '''[https://github.com/pbatard/rufus/commit/28d3423c5c9978c92dcfa94b178f6151f5a4fb5a Dutch]'''
-|-
-| '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 English]'''
+| Estonian
 | '''[https://github.com/pbatard/rufus/commit/7f26aa38365821f6943b42d12933ada167dbe6d5 Finnish]'''
 | '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]'''
 | '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
+|-
 | '''[https://github.com/pbatard/rufus/commit/acac7504f3affc4d7d388b4b26f084aa43cc7c23 Greek]'''
 | '''Hebrew''' <sup>(1)</sup>
-|-
 | '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
 | '''[https://github.com/pbatard/rufus/commit/dea4d4e7cd618106dcaf87588cec4c458712b9c5 Indonesian]'''
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
 | Japanese
-| '''[https://github.com/pbatard/rufus/commit/f49aa8627fa6338146e38012f00507632ce7bcdf Korean]'''
-| '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 |-
+| '''[https://github.com/pbatard/rufus/commit/f49aa8627fa6338146e38012f00507632ce7bcdf Korean]'''
+| Latvian
+| '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 | '''[https://github.com/pbatard/rufus/commit/1f5fc8ab332925562b69e1cec19efc00475b9542 Malay]'''
 | '''Norwegian'''
 | '''Persian''' <sup>(1)</sup>
+|-
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | Portuguese (Brazil)
 | '''[https://github.com/pbatard/rufus/commit/bac13ad9456e5376ba73b47f691e30580b269f9f Portuguese (Portugal)]'''
-|-
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
-| '''Serbo-Croatian'''
-| '''Slovak'''
-| '''[https://github.com/pbatard/rufus/commit/858f141d563d5dc4720a2167525f700f680ec870 Slovenian]'''
-| '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
+| '''Serbian (Latin)'''
 |-
+| '''Slovak'''
+| '''[https://github.com/pbatard/rufus/commit/858f141d563d5dc4720a2167525f700f680ec870 Slovene]'''
+| '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
 | '''Swedish'''
 | '''Thai'''
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
+|-
+| Ulrainian
 | '''Vietnamese'''
 |}
 <sup>(1)</sup>: These languages require right-to-left support, which is currently not implemented in the Rufus Localisation Framework. Right-to-left support will be available in a next release.<br />
