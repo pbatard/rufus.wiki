@@ -202,11 +202,11 @@ If the above still isn't enough to convince you, then maybe the following will: 
 
 '''Of course it will!'''
 
-If you are assuming that Rufus will preserve partitions and only format the first one, then you are not reading the warning message properly. Rufus will always delete ALL partitions when formatting, as it needs to overwrite the bootloader and Master Boot record.
+If you are assuming that Rufus will preserve partitions and only format the first one, then you are not reading the warning message properly. Rufus always deletes ALL partitions when formatting, as it needs to overwrite the bootloader and MBR/GPT table, which is the section of the disk that contains the partitioning information.
 
 The LARGE WARNING that appears before the formatting operation starts does states that all data on the '''DRIVE''' will be deleted. A drive encompasses ALL the volumes/partitions.
 
-I will try to make things even clearer in a future version of Rufus, but if you happened to lose data because you '''assumed''' that a drive meant a single volume or partition, then you didn't read the warning properly.
+In version 1.4.4, Rufus tries to produce an extra warning to let you know the partitions that will be destroyed, but if you happened to lose data because you '''assumed''' that a drive meant only a single volume or partition, then you didn't read the warning properly.
 
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
@@ -294,7 +294,7 @@ This error has been reported by a handful of people when using various ISOs and 
 
 The reason is that USB 3.0 is '''''fast''''' and therefore very prone to cross-talk and interferences if the connection to the device is of poor quality, due to a bad cable/connector. When that happens, a temporary disconnection of the flash drive may occur, and because Rufus is usually faster to transfer data than the other tools, it will be less forgiving.
 
-If many people seem to experience this issue, I may add code that attempts to retry the writing of the file if that happens, but the issue, really, is that your USB 3.0 flash drive is probably not using a solid connection, and you should try to take measures to avoid that.
+Since version 1.4.2, code has been added that attempts to retry the writing of the file if that happens to try to mitigate the problem, but the issue, really, is that your USB 3.0 flash drive is probably not using a solid connection, and you should try to take measures to avoid that.
 
 == I've used iso X, but after it boots, I'm encountering problem Y ==
 
