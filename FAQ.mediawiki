@@ -55,7 +55,7 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 = Existing Features =
 
-=== What languages are natively supported by Rufus? ===
+== What languages are natively supported by Rufus? ==
 
 The table below lists the languages that are intended to be natively supported by Rufus.
 
@@ -116,19 +116,26 @@ Depending on how much space all of these translation takes (each one adds about 
 | '''Vietnamese'''
 |}
 
-=== What about the languages that aren't listed above? ===
+== What about the languages that aren't listed above? ==
 
 As opposed to being natively included in the standard application, languages that aren't listed in the table above will be supported by an external file. But I haven't added that feature to Rufus yet, and it will probably be another few months before support for external localization file(s) is added. Until then, while I appreciate the interest, I cannot accept translations for languages that aren't in the table above.
 
 So I will ask you to please be patient. Once I am ready to accept extra translations, I will let everybody know!
 
-=== Why aren't log messages translated? ===
+== Why aren't log messages translated? ==
 
 The log's prime purpose is to help '''me''', the developer, troubleshoot the application when users encounter an issue. And to be able to do that, I need to be able to understand what appears in it.
 
 Therefore, I very much want all of the log messages to be in English always. Otherwise, I won't be able to help users who don't use Rufus in English!
 
 If you are an advanced user, you can of course use the log to find additional information with regards to what Rufus is doing, but, because this is not targeted at regular users, this data is not meant to be localized and you will be expected to understand English if you want to use the log.
+
+== Does Rufus support NTFS compression? ==
+
+'''Yes''' (but not officially)<br />
+The truth is, very few people actually need this feature, and figuring out if the target drive has a chance to fit all the content from an ISO is a massive headache. Also having to explain to users, who might not be as tech-savvy as the few people who have requested the feature what NTFS compression means and why it isn't a silver bullet when it comes to trying to cram more content on a flash drive would take away time from the development of other features. Moreover, with Rufus supporting EFI boot from NTFS partitions (for platforms that support it), and UEFI NTFS drivers unlikely to support compression, I would also have to explain why this can't be used. 
+
+With millions of users of Rufus, even if only a small percentage inquire about it, this is something I would rather avoid. This is why, while NTFS compression was added as a [[FAQ#wiki-Power_keys|cheat mode]] in version 1.4.4, it is 100% '''unsupported''', which means that if you run into any issue while using it, or have questions, or request any improvement to the feature, I will just ignore you (and point you to this entry).
 
 = Planned Features =
 
