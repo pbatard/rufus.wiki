@@ -194,7 +194,7 @@ What this all means is that, the only possible way Rufus ''could'' damage a driv
 
 So, unless you have been running bad blocks checks for days on end then, I have to be very categoric that your drive was '''not''' damaged by Rufus. Whatever damage you think was incurred is either a detection issue, or a standard hardware failure due to wear and tear, that just happened to coincide when Rufus was accessing your drive. When you use something, there's always a risk it will independently choose that moment to fail.
 
-Detection issues are actually fairly common: if Rufus wasn't able to complete its operation, the drive may be left unproperly partitioned, or dismounted, and Windows will not show it in explorer. This can usually be solved by going to ''Computer Management'' &rarr; ''Disk Management'' in the Windows administrative tools. Also, because Rufus tends to be faster than other tools, it may make issues with sub-par cabling (due to using poor USB 3.0 extension cables for instance) more prominent compared to other tools, which may cause Windows to report a hardware failure or disconnected device. Or it may also be that Rufus uses an OS operation, that other applications don't use, to access your device, which your specific OS configuration has trouble with.
+Detection issues are actually fairly common: if Rufus wasn't able to complete its operation, the drive may be left unproperly partitioned, or dismounted, and Windows will not show it in explorer. This can usually be solved by going to ''Computer Management'' &rarr; ''Disk Management'' in the Windows administrative tools. Also, because Rufus tends to be faster than other tools, it may make issues with sub-par cabling (due to using poor USB 3.0 extension cables for instance) more prominent, which may cause Windows to report a hardware failure or disconnected device. Or it may also be that Rufus uses an OS operation, that other applications don't use, to access your device, which your specific OS configuration has trouble with.
 
 If the above still isn't enough to convince you, then maybe the following will: At the start of 2014, my estimate is that Rufus has been used at least 3 millions times, to format a very wide range of USB flash drives. Yet I have had extremely few reports of issues from people believing that Rufus damaged their drive (and reports of issues with Rufus are [https://github.com/pbatard/rufus/issues?state=closed very public], so it's not like I could try to hide them if I wanted to!). This should be a good indication that Rufus '''is''' safe to use.
 
@@ -214,15 +214,15 @@ OK, first of all, you can tell Rufus '''not''' to create an <tt>autorun.inf</tt>
 
 Now, as the option above indicates, the reason Rufus tries to create an <tt>autorun.inf</tt> file by default is primarily due to file system limitations. Especially, a file system such as FAT can only accommodate volume names that are UPPERCASE, less than 11 characters long and with English characters only. Oh, and it will also prevent you from using characters such as dot (<tt>.</tt>), comma (<tt>,</tt>), plus (<tt>+</tt>) and others...
 
-So, say created a bootable USB from an ISO image labelled <tt>Linux Mint 13 Xfce 32-bit</tt>. If you don't do anything, then the best label you will be able to set for your USB drive will be <tt>LINUX MINT</tt>. If you leave that USB alone and then want to figure out what version it was, or whether it's 32 or 64 bit next time you reuse it, good luck!
+Say you created a bootable USB from an ISO image labelled <tt>Linux Mint 13 Xfce 32-bit</tt>. If you don't do anything, then the best label you will be able to set for your USB drive will be <tt>LINUX MINT</tt>. If you leave that USB alone and then want to figure out what version it was, or whether it's 32 or 64 bit next time you reuse it, good luck!
 
 Even worse, if English is not your mother tongue, as is the case for an estimated [http://wiki.answers.com/Q/What_percentage_of_the_world%27s_population_speak_English_as_their_first_language#slide2 93% of the world] you can also forget about labelling your drive in your own language!
 
 All in all, I hope you agree that these limitations with regards to the drive label aren't exactly nice, and that an application like Rufus should try to do something about it if it can...
 
-This is where the <tt>autorun.inf</tt> file comes into play. Windows actually make it possible to set a display label that can be as long and contain as many extended characters as you want (Chinese, Russian, Greek and so on), through the use of an <tt>autorun.inf</tt> file. 
+This is where the <tt>autorun.inf</tt> file comes into play. Windows actually makes it possible to set a display label that can be as long and contain as many extended characters as you want (Chinese, Russian, Greek and so on), through the use of an <tt>autorun.inf</tt> file. 
 
-When autorun support is enabled, Windows checks any drive for the presence of an <tt>autorun.inf</tt> file, and, if such a file is found and it contains a <tt>label = </tt> line, rather than use the default label, Windows will display whatever comes after the equal sign as the drive label in explorer.
+When autorun support is enabled, Windows checks any drive for the presence of an <tt>autorun.inf</tt> file, and, if such a file is found and it contains a <tt>label = </tt> line, then rather than use the default label, Windows will display whatever comes after the equal sign as the drive label in explorer.
 
 This very useful feature then, lets you list drives with a label that contain lowercase, extended characters and is more than 11 letters long. And this is why Rufus will make use of it by default.
 
@@ -232,7 +232,7 @@ As to the presence of an <tt>autorun.inf</tt> being dangerous, there does exist 
 
 While it is true that, in the past, this capability was used by some viruses to replicate themselves,  Rufus does not use the <tt>autorun.inf</tt> in this fashion, and as such, only a poorly designed security application, that isn't smart enough to actually scan the content of the file and find out whether it attempt to automatically execute a program, should '''erroneously''' take objection to the <tt>autorun.inf</tt> that Rufus creates.
 
-I hope that this explanation is enough to make you understand that, unlike dumb security applications, you need not overreact when you see an <tt>autorun.inf</tt> on your USB drive and, what's more, understand that this is really done to help the vast majority of the world, have the ability to label their drive as they wish. After all, provided you don't speak Chinese, how would you like it if you could only label all your USB drives in Chinese?
+I hope that this explanation is enough to make you understand that, unlike dumb security applications, you need not overreact when you see an <tt>autorun.inf</tt> on your USB drive and, what's more, understand that this is really done to help the vast majority of the world have the ability to label their drive as they see fit. After all, provided you don't speak Chinese, how would you like it if you could only label all your USB drives in Chinese?
 
 Finally, remember that Rufus does provide some tooltips when you mouse over the options, and in this case, the ''Create extended label and icon file'' option indicates that it will create an <tt>autorun.inf</tt>. And of course, if an ISO already contains an <tt>autorun.inf</tt> file, Rufus will not overwrite it.
 
@@ -354,7 +354,7 @@ First of all, a little reminder as to why this prompt is here in the first place
 
 By default, the Windows installation process is a two step one. The first step is to boot from USB and copy the installation files to the hard drive, and the second step (after reboot), is to boot from the hard drive and continue the installation.
 
-Obviously, if Rufus creates an USB that will always boot, regardless of the step being executed, unattended installations of Windows would be impossible, as someone would need to be in front of the computer to remove the USB or change the BIOS option after the first step is completed to ensure the computer boots from the HDD.
+Obviously, if Rufus creates an USB that always boot, regardless of the step being executed, unattended installations of Windows would be impossible, as someone would need to be in front of the computer to remove the USB or change the BIOS option after the first step is completed to ensure the computer boots from the HDD.
 
 By installing an MBR that prompts the user and will default to boot from the HDD if no action is taken (and it is bootable - if not the USB is always booted), Rufus does let users perform unattended installation of Windows, which is a very desirable feature. As a matter of fact, the "Press any key to boot from USB" prompt mimics the "Press any key to boot from CD" prompt you get when installing Windows from optical media, so in that respect, Rufus tries to be as close as possible to the behaviour one would get when installing from the CD or DVD.
 
@@ -387,8 +387,8 @@ In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>
 You can display advanced options by clicking on the white arrow near ''Format Options''.
 
 Then by, selecting the relevant option in the ''Create a bootable disk'' dropdown, this mode also gives you the ability to install:
-* a '''blank''' Syslinux v4 or v5
-* a '''blank''' ReactOS (<code>freeldr</code>)
+* a '''blank''' Syslinux v4 or v5 bootloader
+* a '''blank''' ReactOS bootloader (<code>freeldr</code>)
 
 Of course, since all of the above does is install the boot records, you will still have to manually provide the relevant configuration files and additional binaries.
 
