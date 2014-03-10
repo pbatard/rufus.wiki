@@ -71,7 +71,7 @@ Depending on how much space all of these translation takes (each one adds about 
 
 {|
 | '''Arabic'''
-| Bulgarian
+| '''[https://github.com/pbatard/rufus/commit/91315fa64b20557cfe7f40b398753621459582fa Bulgarian]'''
 | '''[https://github.com/pbatard/rufus/commit/642d797ff14ad1ce8efdca25f70d9d820beedc4e Chinese (Simplified)]'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
 | Croatian
