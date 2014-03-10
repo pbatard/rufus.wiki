@@ -1,0 +1,84 @@
+This page lists the current translation status for the main languages. Entries in '''bold''' are entries that require action.
+
+{|
+! Language !! Current Version !! Comments
+|-
+| English || 1.0.10 || current base
+|-
+| '''Arabic''' || '''N/A''' || '''In progress?'''
+|-
+| Bulgarian || 1.0.10 || Up to date
+|-
+| Chinese (Simplified) || 1.0.10 || Up to date
+|-
+| Chinese (Traditional) || 1.0.10 || Up to date
+|-
+| '''Croatian''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| '''Czech''' || '''N/A''' || '''NO REPLY FROM TRANSLATOR'''
+|-
+| '''Danish''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| '''Dutch''' || '''1.0.7''' || '''NEEDS UPDATE'''
+|-
+| '''Estonian''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| Finnish || 1.0.10 || Up to date
+|-
+| French || 1.0.10 || Up to date
+|-
+| German || 1.0.10 || Up to date
+|-
+| Greek || 1.0.10 || Up to date
+|-
+| '''Hebrew''' || '''N/A''' || '''In progress?'''
+|-
+| '''Hungarian''' || '''1.0.7''' || '''NEEDS UPDATE'''
+|-
+| '''Indonesian''' || '''1.0.7''' || '''NEEDS UPDATE'''
+|-
+| Italian || 1.0.10 || Up to date
+|-
+| '''Japanese''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| Korean || 1.0.10 || Up to date
+|-
+| '''Latvian''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| '''Lithuanian''' || '''1.0.7''' || '''NEEDS UPDATE'''
+|-
+| '''Malay''' || '''1.0.7''' || '''NEEDS UPDATE'''
+|-
+| '''Norwegian''' || '''N/A''' || '''In progress?'''
+|-
+| '''Persian''' || '''N/A''' || '''In progress?'''
+|-
+| Polish || 1.0.10 || Up to date
+|-
+| '''Portuguese (Brazil)''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| '''Portuguese (Portugal)''' || '''1.0.7''' || '''NEEDS UPDATE'''
+|-
+| '''Romanian''' || '''1.0.9''' || '''NEEDS UPDATE'''
+|-
+| Russian || 1.0.10 || Up to date
+|-
+| '''Serbian (Latin)''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| '''Slovak''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| Slovene || 1.0.10 || Up to date
+|-
+| '''Spanish''' || '''1.0.7''' || '''NEEDS UPDATE'''
+|-
+| '''Swedish''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| '''Thai''' || '''N/A''' || '''In progress?'''
+|-
+| '''Turkish''' || '''1.0.8''' || '''NEEDS UPDATE'''
+|-
+| '''Ukrainian''' || '''N/A''' || '''NO TRANSLATOR'''
+|-
+| '''Vietnamese''' || '''N/A''' || '''In progress?'''
+|}
+
