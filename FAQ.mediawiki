@@ -108,7 +108,7 @@ Depending on how much space all of these translation takes (each one adds about 
 | '''Slovak'''
 | '''[https://github.com/pbatard/rufus/commit/858f141d563d5dc4720a2167525f700f680ec870 Slovene]'''
 | '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
-| Swedish
+| '''Swedish'''
 | '''Thai'''
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
 |-
