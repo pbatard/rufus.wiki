@@ -142,7 +142,7 @@ With millions of users of Rufus, even if only a small percentage inquire about i
 == Do you plan to add multiboot support? ==
 
 '''No'''.<br />
-If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then what you really want is perform '''custom''' sysadmin operations, and this rapidly becomes a pain to automate properly because no two people ever want the same thing from such automation. Thus, if you want to use your flash drive in a sysadmin manner, I would advise you to first acquire the sysadmin skills you need, so that you don't need an automated tool to be able to setup a multiboot driver exactly as you want it.
+If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then what you really want is to perform '''custom''' sysadmin operations, and this rapidly becomes a pain to automate properly because no two people ever want the same thing from such automation. Thus, if you want to use your flash drive in a sysadmin manner, I would advise you to first acquire the sysadmin skills you need, so that you don't need an automated tool to be able to setup a multiboot driver exactly as you want it.
 
 If, on the other hand, you think you need a utility to setup multiboot for you, then I would have to say that you're probably better off keeping away from sysadmin stuff, and stick to a single boot USB drive instead, while switching/recreating the drive when needed.
 
