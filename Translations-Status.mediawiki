@@ -3,57 +3,57 @@ This page lists the current translation status for the main languages. Entries i
 {|
 ! Language !! Current Version !! Comments !! Homepage?
 |-
-| '''English''' || '''1.0.10''' || '''Up to date (Base)''' || '''Y'''
+| '''English''' || '''1.0.11''' || '''BASE''' || '''BASE'''
 |-
 | Arabic || N/A || In progress? || In progress
 |-
-| '''Bulgarian''' || '''1.0.10''' || '''Up to date''' || N
+| '''Bulgarian''' || '''1.0.11''' || '''Up to date''' || N
 |-
-| '''Chinese (Simplified)''' || '''1.0.10''' || '''Up to date''' || N
+| '''Chinese (Simplified)''' || '''1.0.11''' || '''Up to date''' || N
 |-
-| '''Chinese (Traditional)''' || '''1.0.10''' || '''Up to date''' || N
+| '''Chinese (Traditional)''' || '''1.0.11''' || '''Up to date''' || N
 |-
 | Croatian || N/A || NO TRANSLATOR! || N
 |-
-| Czech || N/A || NO REPLY FROM TRANSLATOR || N
+| Czech || N/A || NO TRANSLATOR! || N
 |-
 | Danish || N/A || NO TRANSLATOR! || N
 |-
 | Dutch || 1.0.7 || NEEDS UPDATE || '''Y'''
 |-
-| Estonian || N/A || NO TRANSLATOR || N
+| Estonian || N/A || NO TRANSLATOR! || N
 |-
-| '''Finnish''' || '''1.0.10''' || '''Up to date''' || N
+| '''Finnish''' || '''1.0.11''' || '''Up to date''' || N
 |-
-| '''French''' || '''1.0.10''' || '''Up to date''' || '''Y'''
+| '''French''' || '''1.0.11''' || '''Up to date''' || '''Y'''
 |-
-| '''German''' || '''1.0.10''' || '''Up to date''' || In progress?
+| '''German''' || '''1.0.11''' || '''Up to date''' || In progress?
 |-
-| '''Greek''' || '''1.0.10''' || '''Up to date''' || In progress?
+| '''Greek''' || '''1.0.11''' || '''Up to date''' || In progress?
 |-
-| Hebrew || N/A || In progress? || N
+| Hebrew || N/A || NO TRANSLATOR! || N
 |-
 | Hungarian || 1.0.7 || In progress || In progress
 |-
 | Indonesian || 1.0.7 || NEEDS UPDATE || N
 |-
-| '''Italian''' || '''1.0.10''' || '''Up to date''' || '''Y'''
+| '''Italian''' || '''1.0.11''' || '''Up to date''' || '''Y'''
 |-
 | Japanese || N/A || NO TRANSLATOR! || N
 |-
-| '''Korean''' || '''1.0.10''' || '''Up to date''' || N
+| '''Korean''' || '''1.0.11''' || '''Up to date''' || N
 |-
 | Latvian || N/A || NO TRANSLATOR! || N
 |-
-| '''Lithuanian''' || '''1.0.10''' || '''Up to date''' || N
+| '''Lithuanian''' || '''1.0.11''' || '''Up to date''' || N
 |-
-| '''Malay''' || '''1.0.10''' || '''Up to date''' || N
+| '''Malay''' || '''1.0.11''' || '''Up to date''' || N
 |-
 | Norwegian || N/A || In progress? || N
 |-
 | Persian || N/A || In progress? || N
 |-
-| '''Polish''' || '''1.0.10''' || '''Up to date''' || In progress
+| '''Polish''' || '''1.0.11''' || '''Up to date''' || In progress
 |-
 | Portuguese (Brazil) || N/A || In progress? || In progress
 |-
@@ -61,13 +61,13 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Romanian || 1.0.9 || NEEDS UPDATE || '''Y'''
 |-
-| '''Russian''' || '''1.0.10''' || '''Up to date''' || '''Y'''
+| '''Russian''' || '''1.0.11''' || '''Up to date''' || '''Y'''
 |-
-| Serbian (Latin) || N/A || NO TRANSLATOR || N
+| Serbian (Latin) || N/A || NO TRANSLATOR! || N
 |-
-| Slovak || N/A || NO TRANSLATOR || N
+| Slovak || N/A || NO TRANSLATOR! || N
 |-
-| '''Slovene''' || '''1.0.10''' || '''Up to date''' || N
+| '''Slovene''' || '''1.0.11''' || '''Up to date''' || N
 |-
 | Spanish || 1.0.7 || NEEDS UPDATE || In progress?
 |-
