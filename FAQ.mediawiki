@@ -206,7 +206,7 @@ If you are assuming that Rufus will preserve partitions and only format the firs
 
 The LARGE WARNING that appears before the formatting operation starts does states that all data on the '''DRIVE''' will be deleted. A drive encompasses ALL the volumes/partitions.
 
-In version 1.4.4, Rufus tries to produce an extra warning to let you know the partitions that will be destroyed, but if you happened to lose data because you '''assumed''' that a drive meant only a single volume or partition, then you didn't read the warning properly.
+All versions of Rufus above 1.4.4 will also produce a very '''clear''' extra warning that lets you know that all partitions will be destroyed. So if you happen to lose data because you '''assumed''' that a drive meant only a single volume or partition, it's because you didn't pay enough attention what Rufus was telling you.
 
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
