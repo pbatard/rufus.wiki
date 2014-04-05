@@ -349,6 +349,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 :* it is possible to use negative values to decrease the control's width or height.
 :* If the UI has been scaled (e.g. for high DPI display), the resize will be adjusted to the scaling factor.
 :* Unlike the move command, the resize command can be used to resize dialog windows.
+:* '''However''', if you want to resize a dialog window, your <code>s</code> command should be placed right after the <code>g</code> command.
 :* If you want to resize a control that is not already listed <code>rufus.loc</code>, you should use ResEdit to lookup its ID (see [[Localization#wiki-Finding_a_control_ID_with_ResEdit|above]]).
 |}
 <br />
