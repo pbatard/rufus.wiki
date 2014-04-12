@@ -5,7 +5,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | '''English''' || '''1.0.11''' || '''BASE''' || '''BASE'''
 |-
-| Arabic || N/A || In progress? || In progress
+| Arabic || N/A || In progress || In progress
 |-
 | '''Bulgarian''' || '''1.0.11''' || '''Up to date''' || N
 |-
@@ -31,7 +31,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | '''Greek''' || '''1.0.11''' || '''Up to date''' || In progress?
 |-
-| Hebrew || N/A || NO TRANSLATOR! || N
+| Hebrew || N/A || In progress || N
 |-
 | Hungarian || 1.0.7 || In progress || In progress
 |-
@@ -71,7 +71,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Spanish || 1.0.7 || NEEDS UPDATE || In progress?
 |-
-| Swedish || N/A || In progress || ?
+| '''Swedish''' || '''1.0.11''' || '''Up to date''' || '''Y'''
 |-
 | Thai || N/A || In progress? || N
 |-
