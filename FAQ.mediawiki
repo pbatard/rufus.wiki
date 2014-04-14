@@ -77,7 +77,7 @@ Depending on how much space all of these translation takes (each one adds about 
 | Croatian
 | Czech
 |-
-| Danish
+| '''Danish'''
 | '''[https://github.com/pbatard/rufus/commit/28d3423c5c9978c92dcfa94b178f6151f5a4fb5a Dutch]'''
 | Estonian
 | '''[https://github.com/pbatard/rufus/commit/7f26aa38365821f6943b42d12933ada167dbe6d5 Finnish]'''
