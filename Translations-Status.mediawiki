@@ -17,7 +17,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Czech || N/A || NO TRANSLATOR! || N
 |-
-| Danish || N/A || NO TRANSLATOR! || N
+| Danish || N/A || In progress || ?
 |-
 | Dutch || 1.0.7 || NEEDS UPDATE || '''Y'''
 |-
