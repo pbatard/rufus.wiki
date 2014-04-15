@@ -43,7 +43,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | '''Korean''' || '''1.0.11''' || '''Up to date''' || N
 |-
-| Latvian || N/A || NO TRANSLATOR! || N
+| Latvian || N/A || In progress || N
 |-
 | '''Lithuanian''' || '''1.0.11''' || '''Up to date''' || N
 |-
@@ -77,7 +77,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Turkish || 1.0.8 || NEEDS UPDATE || '''Y'''
 |-
-| Ukrainian || N/A || NO TRANSLATOR || N
+| Ukrainian || N/A || In progress || N
 |-
 | Vietnamese || N/A || In progress? || N
 |}
