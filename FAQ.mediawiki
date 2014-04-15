@@ -92,7 +92,7 @@ Depending on how much space all of these translation takes (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/e501c0d56b4d2c65cd9e6bdc25dc91c29d9e52b8 Japanese]'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/f49aa8627fa6338146e38012f00507632ce7bcdf Korean]'''
-| Latvian
+| '''Latvian'''
 | '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 | '''[https://github.com/pbatard/rufus/commit/1f5fc8ab332925562b69e1cec19efc00475b9542 Malay]'''
 | '''Norwegian'''
