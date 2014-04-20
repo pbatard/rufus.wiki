@@ -15,7 +15,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Croatian || N/A || NO TRANSLATOR! || N
 |-
-| Czech || N/A || NO TRANSLATOR! || N
+| Czech || N/A || In progress || N
 |-
 | Danish || N/A || In progress || ?
 |-
@@ -63,7 +63,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | '''Russian''' || '''1.0.11''' || '''Up to date''' || '''Y'''
 |-
-| Serbian (Latin) || N/A || NO TRANSLATOR! || N
+| Serbian (Latin) || N/A || In progress || N
 |-
 | '''Slovak''' || '''1.0.11''' || '''Up to date''' || N
 |-
