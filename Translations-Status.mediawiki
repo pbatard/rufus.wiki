@@ -11,7 +11,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | '''Chinese (Simplified)''' || '''1.0.11''' || '''Up to date''' || N
 |-
-| '''Chinese (Traditional)''' || '''1.0.11''' || '''Up to date''' || N
+| '''Chinese (Traditional)''' || '''1.0.11''' || '''Up to date''' || In progress
 |-
 | Croatian || N/A || NO TRANSLATOR! || N
 |-
