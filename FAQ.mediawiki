@@ -198,9 +198,9 @@ Detection issues are actually fairly common: if Rufus wasn't able to complete it
 
 If the above still isn't enough to convince you, then maybe the following will: At the start of 2014, my estimate is that Rufus has been used at least 3 millions times, to format a very wide range of USB flash drives. Yet I have had extremely few reports of issues from people believing that Rufus damaged their drive (and reports of issues with Rufus are [https://github.com/pbatard/rufus/issues?state=closed very public], so it's not like I could try to hide them if I wanted to!). This should be a good indication that Rufus '''is''' safe to use.
 
-== Will Rufus delete all partitions/volumes when it formats a drive? ==
+== Does Rufus delete all partitions/volumes when it formats a drive? ==
 
-'''Of course it will!'''
+'''Of course it does!'''
 
 If you are assuming that Rufus will preserve partitions and only format the first one, then you are not reading the warning message properly. Rufus always deletes ALL partitions when formatting, as it needs to overwrite the bootloader and MBR/GPT table, which is the section of the disk that contains the partitioning information.
 
@@ -260,6 +260,12 @@ On the other hand, if you launch <code>rufus_v#.#.#.exe</code> (or any version o
 If by any chance you downloaded <code>rufus.exe</code> (or accepted the prompt without realizing it), and want to disable the update check you can one of the following:
 # Go to ''About'' &rarr; ''Updates'' and set the ''Check for updates:'' dropdown to disabled
 # Press <code>Alt-R</code> in Rufus: You should get a message that states <code>Application registry keys successfully deleted</code> (since we need to write some information in the registry for the update check as well). Then if you exit Rufus and launch it again (as long as you are not launching <code>rufus.exe</code> but <code>rufus#something.exe</code>), you will see the initial opt-in prompt and have an opportunity to refuse. 
+
+== There was a new release of Rufus, but the update check didn't pick it up. Why? ==
+
+This is because I tend to wait between a few hours to a full day, between the time I publish a new release on the web site and the time I make it available for auto-updates.
+
+The reason I do that is that, if there is an obvious problem with a release, I expect people who download from the website to let me know right away, and this gives me a chance to fix it while avoiding auto-update subscribers to download a version that may have an issue. 
 
 == Does Rufus create/modify registry keys? ==
 
