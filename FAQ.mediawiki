@@ -265,7 +265,7 @@ If by any chance you downloaded <code>rufus.exe</code> (or accepted the prompt w
 
 This is because I tend to wait between a few hours to a full day, between the time I publish a new release on the web site and the time I make it available for auto-updates.
 
-The reason I do that is that, if there is an obvious problem with a release, I expect people who download from the website to let me know right away, and this gives me a chance to fix it while avoiding auto-update subscribers to download a version that may have an issue. 
+The reason I do that is that, if there is an obvious problem with a release, I expect people who download from the website to let me know right away, and this gives me a chance to fix it while ensuring that auto-update subscribers always fetch a version that has been tried and tested as much as possible. 
 
 == Does Rufus create/modify registry keys? ==
 
