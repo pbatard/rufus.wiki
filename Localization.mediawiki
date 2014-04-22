@@ -83,8 +83,7 @@ ResEdit is required to find out the IDs you should use with some of the commands
 * Download the [https://github.com/pbatard/rufus/raw/master/res/localization/include.7z MinGW includes] and save the file in <code>C:\ResEdit\</code>.
 * Navigate to <code>C:\ResEdit\</code>, then right click on the <code>include.7z</code> you just downloaded and select "Extract Here":<br/>[[images/resedit_install_1.png|none|frame|ResEdit Install #1]]
 * After the extraction is complete, a new include directory should appear:<br />[[images/resedit_install_2.png|none|frame|ResEdit Install #2]]
-* Launch ResEdit. If you see the following dialog, click '''Cancel'''. 
-[[images/resedit-wizard.png|none|frame|ResEdit Wizard]]
+* Launch ResEdit. If you see the following dialog, click '''Cancel'''.<br />[[images/resedit-wizard.png|none|frame|ResEdit Wizard]]
 * You should now see the following:<br />[[images/resedit_install_3.png|none|frame|ResEdit Install #3]]Select '''Yes'''.
 * Navigate to the directory you extracted the include files or just type <code>C:\ResEdit\include</code>:<br />[[images/resedit_install_4.png|none|frame|ResEdit Install #4]]
 
