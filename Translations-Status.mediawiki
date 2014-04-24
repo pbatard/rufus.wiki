@@ -13,7 +13,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | '''Chinese (Traditional)''' || '''1.0.11''' || '''Up to date''' || In progress
 |-
-| Croatian || N/A || NO TRANSLATOR! || N
+| Croatian || N/A || In progress || N
 |-
 | Czech || N/A || In progress || N
 |-
@@ -21,7 +21,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Dutch || 1.0.7 || NEEDS UPDATE || '''Y'''
 |-
-| Estonian || N/A || NO TRANSLATOR! || N
+| Estonian || N/A || In progress || N
 |-
 | '''Finnish''' || '''1.0.11''' || '''Up to date''' || N
 |-
