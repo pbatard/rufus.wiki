@@ -67,7 +67,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | '''Slovak''' || '''1.0.11''' || '''Up to date''' || N
 |-
-| '''Slovene''' || '''1.0.11''' || '''Up to date''' || N
+| '''Slovene''' || '''1.0.11''' || '''Up to date''' || '''Y'''
 |-
 | Spanish || 1.0.7 || NEEDS UPDATE || In progress
 |-
