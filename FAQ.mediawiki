@@ -79,7 +79,7 @@ Depending on how much space all of these translation takes (each one adds about 
 |-
 | '''Danish'''
 | '''[https://github.com/pbatard/rufus/commit/28d3423c5c9978c92dcfa94b178f6151f5a4fb5a Dutch]'''
-| Estonian
+| '''Estonian'''
 | '''[https://github.com/pbatard/rufus/commit/7f26aa38365821f6943b42d12933ada167dbe6d5 Finnish]'''
 | '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]'''
 | '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
