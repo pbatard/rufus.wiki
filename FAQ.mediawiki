@@ -139,7 +139,7 @@ With millions of users of Rufus, even if only a small percentage inquire about i
 
 == How do I create a VHD drive to use with Rufus? ==
 
-Since version 1.4.7, Rufus can be used with Microsoft Virtual Hard Drives (VHD or VHDX). What you do with a VHD is really up to you (I am '''not''' going to provide any advice on that), but, since I sometime ask people encountering an issue to also test with a VHD, here is how you can create one to use with Rufus, if you are using Windows 7 or later:
+Since version 1.4.7, Rufus can be used with Microsoft Virtual Hard Drives (VHD or VHDX). What you do with a VHD is really up to you (I am '''not''' going to provide any advice on that), but, since I sometime ask people encountering an issue to also test with a VHD, here is how you can create one to use with Rufus, provided that you are using Windows 7 or later:
 
 * Open ''Computer Management'', by going to ''Control Panel'' &rarr; ''Administrative Tools''. Note that if you don't see ''Administrative Tools'' in ''Control Panel'', you may first have to click on the ''System and Security'' category.
 * In ''Computer Management'', click on ''Disk Management'' in the left column (under ''Storage''), and wait for Windows to populate information about the disks.
