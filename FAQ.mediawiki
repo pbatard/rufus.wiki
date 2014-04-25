@@ -137,6 +137,27 @@ The truth is, very few people actually need this feature, and figuring out if th
 
 With millions of users of Rufus, even if only a small percentage inquire about it, this is something I would rather avoid. This is why, while NTFS compression was added as a [[FAQ#wiki-Power_keys|cheat mode]] in version 1.4.4, it is 100% '''unsupported''', which means that if you run into any issue while using it, or have questions, or request any improvement to the feature, I will just ignore you (and point you to this entry).
 
+== How do I create a VHD drive to use with Rufus? ==
+
+Since version 1.4.7, Rufus can be used with Microsoft Virtual Hard Drives (VHD or VHDX). What you do with a VHD is really up to you (I am '''not''' going to provide any advice on that), but, since I sometime ask people encountering an issue to also test with a VHD, here is how you can create one to use with Rufus, if you are using Windows 7 or later:
+
+* Open ''Computer Management'', by going to ''Control Panel'' &rarr; ''Administrative Tools''. Note that if you don't see ''Administrative Tools'' in ''Control Panel'', you may first have to click on the ''System and Security'' category.
+* In ''Computer Management'', click on ''Disk Management'' in the left column (under ''Storage''), and wait for Windows to populate information about the disks.
+* Click on a disk (1) and then right click on ''Disk Management'' (2). You should now be able to select ''Create VHD'' in the menu. Note that until you select a disk on the right hand side, you will not see the ''Create VHD'' option.
+::[[images/vhd_1.png|none|frame|Creating a VHD in Disk Manager]]
+* Create the VHD by:
+::# Typing the path for the location where you want Windows to '''create''' the VHD file. Or you can use the ''Browse'' button. The file does not need to exist - it will be created by Windows.
+::# Selecting the size of the virtual disk you want Windows to create
+::# (Optional) Telling Windows to expand the size dynamically. Or you can use a fixed size, but in this case, Windows will need to allocate the size you specified on step 2 right away, meaning that if you chose to create a 8 GB VHD, Windows will allocate 8 GB of disk space for it, even if there isn't any data in the VHD.
+::[[images/vhd_2.png|none|frame|Creating a VHD in Disk Manager]]
+* Once you have completed the above, Windows will display the VHD as if it was a real disk, in ''Disk Manager''.
+::[[images/vhd_3.png|none|frame|VHD displayed in Disk Manager]]
+* The VHD will also now be available in Rufus.
+::[[images/vhd_4.png|none|frame|VHD available in Rufus]]
+
+Note that a VHD will not be unmounted on reboot. If you want to remount it after a reboot, you can follow the same steps as above, making sure to point to your existing <code>.vhd</code> file.
+Also, if you want unmount a VHD without having to reboot, you should right click on the VHD disk in ''Disk Manager'', and select ''Detach VHD''.
+
 = Planned Features =
 
 == Do you plan to add multiboot support? ==
