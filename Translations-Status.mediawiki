@@ -53,7 +53,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Persian || N/A || In progress? || N
 |-
-| '''Polish''' || '''1.0.11''' || '''Up to date''' || In progress
+| '''Polish''' || '''1.0.11''' || '''Up to date''' || '''Y'''
 |-
 | Portuguese (Brazil) || N/A || In progress? || '''Y'''
 |-
