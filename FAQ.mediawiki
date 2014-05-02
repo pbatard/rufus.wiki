@@ -315,6 +315,18 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 = Flash drive creation and boot behaviour =
 
+== How can I use Rufus to boot FreeNAS? ==
+
+You need to go through an uncompressed image and use <code>DD</code> mode, as *BSD and derivatives ISOs are [https://github.com/pbatard/rufus/issues/244 less than friendly to boot from USB, compared to Linux].
+
+For instance, for FreeNAS 9.1.1, the procedure is as follows:
+* Download the ISO
+* Open it in a program like 7-zip
+* Extract the file <code>FreeNAS-x86.img.xz</code> from the ISO
+* Open the extracted <code>.img.xz</code> with 7-zip
+* Extract <code>FreeNAS-x86.img</code>
+* Set Rufus to use DD mode, and point it to that file 
+
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
 Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO format Rufus doesn't support are very custom and not used very much.
