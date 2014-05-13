@@ -43,7 +43,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | '''Korean''' || '''1.0.11''' || '''Up to date''' || N
 |-
-| Latvian || N/A || In progress || N
+| '''Latvian''' || '''1.0.11''' || '''Up to date''' || N
 |-
 | '''Lithuanian''' || '''1.0.11''' || '''Up to date''' || '''Y'''
 |-
