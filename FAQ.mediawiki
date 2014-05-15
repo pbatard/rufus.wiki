@@ -70,7 +70,7 @@ Entries that are not in bold are languages that either nobody volunteered to tra
 Depending on how much space all of these translation takes (each one adds about 5 KB to the executable), as well as translator availability, I may add or remove some languages from this list. But for now, this is the current line up, and I will express my sincere thanks to all the people who volunteered so far!
 
 {|
-| '''Arabic'''
+| '''[https://github.com/pbatard/rufus/commit/4b352fd8a4839ba421bae5be27c3fd7f2690aeee Arabic]'''
 | '''[https://github.com/pbatard/rufus/commit/91315fa64b20557cfe7f40b398753621459582fa Bulgarian]'''
 | '''[https://github.com/pbatard/rufus/commit/642d797ff14ad1ce8efdca25f70d9d820beedc4e Chinese (Simplified)]'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
