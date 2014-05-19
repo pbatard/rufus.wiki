@@ -1,4 +1,4 @@
-This page lists the current translation status for the main languages. Entries in '''bold''' are entries that require action.
+This page lists the current translation status for the main languages. Entries that AREN'T in '''bold''' are entries that require action.
 
 {|
 ! Language !! Current Version !! Comments !! Homepage?
