@@ -27,7 +27,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''French''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| German || 1.0.11 || NEEDS UPDATE || In progress?
+| '''German''' || '''1.0.12''' || '''Up to date''' || In progress?
 |-
 | Greek || 1.0.11 || NEEDS UPDATE || In progress?
 |-
@@ -37,13 +37,13 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Indonesian || 1.0.7 || NEEDS UPDATE || In progress
 |-
-| '''Italian''' || '''1.0.12''' || '''UP TO DATE''' || '''Y'''
+| '''Italian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Japanese || 1.0.11 || NEEDS UPDATE || N
+| '''Japanese''' || '''1.0.12''' || '''Up to date''' || N
 |-
 | Korean || 1.0.11 || NEEDS UPDATE || N
 |-
-| Latvian || 1.0.11 || NEEDS UPDATE || N
+| '''Latvian''' || '''1.0.12''' || '''Up to date''' || N
 |-
 | Lithuanian || 1.0.11 || NEEDS UPDATE || '''Y'''
 |-
@@ -59,15 +59,15 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Portuguese (Portugal) || 1.0.7 || NEEDS UPDATE || N
 |-
-| '''Romanian''' || '''1.0.12''' || '''UP TO DATE''' || '''Y'''
+| '''Romanian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Russian || 1.0.11 || NEEDS UPDATE || '''Y'''
+| '''Russian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | Serbian || N/A || In progress || N
 |-
 | Slovak || 1.0.11 || NEEDS UPDATE || N
 |-
-| Slovene || 1.0.11 || NEEDS UPDATE || '''Y'''
+| '''Slovene''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | Spanish || 1.0.7 || NEEDS UPDATE || In progress
 |-
