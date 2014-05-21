@@ -183,8 +183,10 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 
 === Update Check ===
 
+* If you haven't done so, go back to the main dialog and press Alt-C to force the update check to succeed, then go back to the ''About'' dialog.
 * From the ''About'' dialog, click the ''Updates'' button.
 * Make sure you check each dropdown as well as the title.
+* Click ''Check Now''. The update check should succeed and the ''New Version'' dialog will be displayed.
 
 === New Rufus Version ===
 
