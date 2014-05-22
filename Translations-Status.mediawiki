@@ -17,7 +17,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Czech || N/A || In progress || N
 |-
-| Danish || N/A || In progress || ?
+| Danish || N/A || To be integrated || In progress
 |-
 | Dutch || 1.0.11 || NEEDS UPDATE || '''Y'''
 |-
@@ -53,7 +53,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Persian || N/A || In progress? || N
 |-
-| Polish || 1.0.11 || NEEDS UPDATE || '''Y'''
+| '''Polish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | Portuguese (Brazil) || N/A || In progress? || '''Y'''
 |-
