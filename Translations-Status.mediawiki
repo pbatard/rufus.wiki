@@ -17,7 +17,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Czech || N/A || In progress || N
 |-
-| Danish || N/A || To be integrated || In progress
+| '''Danish''' || '''1.0.12''' || '''Up to date''' || In progress
 |-
 | Dutch || 1.0.11 || NEEDS UPDATE || '''Y'''
 |-
