@@ -7,13 +7,13 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Arabic || 1.0.11 || NEEDS UPDATE || '''Y'''
 |-
-| Bulgarian || 1.0.11 || NEEDS UPDATE || N
+| Bulgarian || '''1.0.12''' || '''Up to date''' || N
 |-
-| Chinese (Simplified) || 1.0.11 || NEEDS UPDATE || N
+| '''Chinese (Simplified)''' || '''1.0.12''' || '''Up to date''' || N
 |-
-| Chinese (Traditional) || 1.0.11 || NEEDS UPDATE || In progress
+| '''Chinese (Traditional)''' || '''1.0.12''' || '''Up to date''' || In progress
 |-
-| Croatian || 1.0.11 || NEEDS UPDATE || N
+| Croatian || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | Czech || N/A || In progress || N
 |-
@@ -23,7 +23,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Estonian || N/A || ? || '''Y'''
 |-
-| Finnish || 1.0.11 || NEEDS UPDATE || N
+| '''Finnish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | '''French''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
