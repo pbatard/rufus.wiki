@@ -7,7 +7,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Arabic || 1.0.11 || NEEDS UPDATE || '''Y'''
 |-
-| Bulgarian || '''1.0.12''' || '''Up to date''' || N
+| '''Bulgarian''' || '''1.0.12''' || '''Up to date''' || N
 |-
 | '''Chinese (Simplified)''' || '''1.0.12''' || '''Up to date''' || N
 |-
