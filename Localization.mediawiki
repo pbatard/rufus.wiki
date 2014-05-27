@@ -435,8 +435,8 @@ Finally, as the web page gets updated with new content, the translation may need
 
 If you want to edit an existing homepage translation:
 * Download and install the latest version of [http://www.poedit.net/download.php Poedit].
-* Navigate to http://rufus.akeo.ie and select the language you want to edit in the menu (even if the page was already displayed in the language you want). The URL will change to something like <tt>http://rufus.akeo.ie/?locale=xy_XY</tt>
-* Remember the <tt>xy</tt> part and now navigate to http://rufus.akeo.ie/locale/. You will see a bunch of directories, including an <tt>xy</tt> one.
+* Navigate to [http://rufus.akeo.ie] and select the language you want to edit in the menu (even if the page was already displayed in the language you want). The URL will change to something like <tt>http://rufus.akeo.ie/?locale=xy_XY</tt>
+* Remember the <tt>xy</tt> part and now navigate to [http://rufus.akeo.ie/locale/]. You will see a bunch of directories, including an <tt>xy</tt> one.
 * Now navigate down to this directory until you find the files <tt>index.po</tt> and <tt>index.mo</tt>. Download both these files to your computer.
 * Launch Poedit, select ''Edit a Translation'' and open the <tt>index.po</tt> file you just downloaded (or if you set Poedit to automatically open <tt>.po</tt> files, double click on it.
 * Edit the translation and save it, then sen <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the updated <tt>index.po</tt> and <tt>index.mo</tt>.
