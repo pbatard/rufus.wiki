@@ -430,3 +430,13 @@ Please make sure you pay attention to the "Notes for translators" as they may pr
 Once you have provided me with a translation, and I have applied it to the site, it is always a '''good idea''' to copy/paste the whole content of the translated webpage into a text editor (Word, etc.) and use the spell check to check for typos. Also note that one the translation has been applied, you will always find the most up to date copy of your <tt>index.po</tt> and <tt>index.mo</tt> in the [http://rufus.akeo.ie/locale/] directory from the site. For instance, the <tt>index.po</tt> for French can be found under [http://rufus.akeo.ie/locale/fr/LC_MESSAGES/].
 
 Finally, as the web page gets updated with new content, the translation may need to be updated as well. This is very easy to do however:  Just open the latest <tt>index.po</tt>, then download the current <tt>[http://rufus.akeo.ie/locale/index.pot index.pot]</tt> and then go to ''Catalog'' &rarr; ''Update from POT file'' and select the updated <tt>index.pot</tt>. Poedit will then let you know the strings that need to be edited. I will of course alert you when an update may be required.
+
+=== Editing an existing homepage translation ===
+
+If you want to edit an existing homepage translation:
+* Download and install the latest version of [http://www.poedit.net/download.php Poedit].
+* Navigate to http://rufus.akeo.ie and select the language you want to edit in the menu (even if the page was already displayed in the language you want). The URL will change to something like <tt>http://rufus.akeo.ie/?locale=xy_XY</tt>
+* Remember the <tt>xy</tt> part and now navigate to http://rufus.akeo.ie/locale/. You will see a bunch of directories, including an <tt>xy</tt> one.
+* Now navigate down to this directory until you find the files <tt>index.po</tt> and <tt>index.mo</tt>. Download both these files to your computer.
+* Launch Poedit, select ''Edit a Translation'' and open the <tt>index.po</tt> file you just downloaded (or if you set Poedit to automatically open <tt>.po</tt> files, double click on it.
+* Edit the translation and save it, then sen <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the updated <tt>index.po</tt> and <tt>index.mo</tt>.
