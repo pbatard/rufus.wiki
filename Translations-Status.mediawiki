@@ -43,9 +43,9 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Korean || 1.0.11 || NEEDS UPDATE || N
 |-
-| '''Latvian''' || '''1.0.12''' || '''Up to date''' || N
+| '''Latvian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Lithuanian || 1.0.11 || NEEDS UPDATE || '''Y'''
+| '''Lithuanian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | Malay || 1.0.11 || NEEDS UPDATE || In progress
 |-
