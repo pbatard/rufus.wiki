@@ -189,8 +189,8 @@ It's in [https://github.com/pbatard/rufus/issues/111 progress], but don't expect
 == Do you plan to port Rufus to Linux/OS X/Some other OS? ==
 
 '''No'''.<br />
-I wish I could, because this sounds like a nice challenge, but I simply don't have enough time for that. Also, Rufus was designed to work very closely with the Windows APIs, so porting it to another OS would take a lot of effort. Moreover, most of these platforms already have the tools to help you achieve the same as what Rufus does (though perhaps not in as convenient a package). As a matter of fact, Rufus does rely on non Windows tools such as [http://www.syslinux.org Syslinux], [http://ms-sys.sourceforge.net ms-sys] or the bad blocks check feature from [http://e2fsprogs.sourceforge.net e2fsprogs], at least these capabilities should be accessible obtained on other platforms.<br />
-Then again, Rufus is Free Software, so if anybody wants to try to port it to another platform, they should have everything they need to do so.
+I certainly wish I could, because it sounds like a nice challenge, but I just don't have enough time for that. Also, Rufus was designed to work very closely with the Windows APIs, so porting it to another OS would take a lot of effort. Moreover, most of these platforms already have the tools need to help you achieve what Rufus does (though perhaps not in as convenient a package). As a matter of fact, Rufus relies on tools that were originally designed and run on other platform than Windows such as [http://www.syslinux.org Syslinux], [http://ms-sys.sourceforge.net ms-sys] or the bad blocks check feature from [http://e2fsprogs.sourceforge.net e2fsprogs], so at least these capabilities can be obtained on other platforms.<br />
+Then again, Rufus is Free Software, so if anybody wants to try to port it to another platform, they have everything they need to do so!
 
 == Do you plan to provide an English-only version of Rufus, besides the single version that includes many languages? ==
 
