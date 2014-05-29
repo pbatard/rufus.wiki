@@ -65,7 +65,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Serbian || N/A || In progress || N
 |-
-| Slovak || 1.0.11 || NEEDS UPDATE || N
+| '''Slovak''' || '''1.0.12''' || '''Up to date''' || N
 |-
 | '''Slovene''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
