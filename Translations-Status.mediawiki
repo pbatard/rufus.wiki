@@ -71,7 +71,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Spanish || 1.0.7 || NEEDS UPDATE || In progress
 |-
-| Swedish || 1.0.11 || NEEDS UPDATE || '''Y'''
+| '''Swedish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | Thai || N/A || In progress? || N
 |-
