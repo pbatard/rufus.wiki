@@ -9,9 +9,9 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Bulgarian''' || '''1.0.12''' || '''Up to date''' || N
 |-
-| '''Chinese (Simplified)''' || '''1.0.12''' || '''Up to date''' || N
+| '''Chinese (Simplified)''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| '''Chinese (Traditional)''' || '''1.0.12''' || '''Up to date''' || In progress
+| '''Chinese (Traditional)''' || '''1.0.12''' || '''Up to date''' || In progress?
 |-
 | '''Croatian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
