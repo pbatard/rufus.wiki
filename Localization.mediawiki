@@ -421,7 +421,7 @@ To translate the Rufus Homepage ([http://rufus.akeo.ie]):
 * When prompted, select the <tt>index.pot</tt> you just downloaded.
 * Select your language (using the primary location for your region, eg. for French, you would use <tt>fr_FR</tt>).
 * Translate the strings, making sure to preserve the various HTML markup (eg: <tt>&lt;a %s&gt;</tt>, <tt>&lt;b&gt;</tt>, <tt>&amp;ndash;</tt>, etc.). Please make sure NOT to add extra spaces, especially on the closing tags (for instance it's <tt>&lt;\a&gt;</tt>, NOT <tt>&lt;\ a&gt;</tt>).
-* Save the file under the name ''index'', and <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the generated <tt>index.po</tt> and <tt>index.mo</tt>.
+* Save the file under the name ''index'', and <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the generated <tt>index.po</tt> and <tt>index.mo</tt>.<br />'''IMPORTANT:''' Please make sure you send me the <code>.po</code> '''NOT''' the <code>.pot</code> as the <code>.pot</code> is useless and it is impossible to update an existing translation without the <code>.po</code>!
 
 === Additional notes ===
 
