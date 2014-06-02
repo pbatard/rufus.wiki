@@ -47,7 +47,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Lithuanian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Malay || 1.0.11 || NEEDS UPDATE || In progress
+| '''Malay''' || '''1.0.12''' || '''Up to date''' || In progress
 |-
 | Norwegian || N/A || In progress? || N
 |-
