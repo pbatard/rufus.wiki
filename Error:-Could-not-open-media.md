@@ -1,1 +1,0 @@
-When I try to format my flash drive it gives me the an error that says; "Error: Could not open media. It may be in use by another process. Please re-plug the media and try again." I have done everything I can think of, but it never works. Please help me. Thank you.
