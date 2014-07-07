@@ -474,10 +474,9 @@ If you want some more insight about what Rufus does when it checks for updates, 
 
 = List of software and hardware Rufus isn't compatible with =
 
-If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, by, for instance, preventing operations that are 100% legitimate, such as writing an <code>autorun.inf</code> file.<br />
-If you want to use Rufus, I would '''strongly''' advise to use a different alternative than any of the items below:
+If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, for instance, by preventing operations that are 100% legitimate, such as writing an <code>autorun.inf</code> file.<br />
+If you want to use Rufus, I would advise using an alternative from the items listed below:
 * [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
 * [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
-* [http://www.eset.ie/ie/home/products/smart-security/ ESET Smart Security]
 * Some versions of Trend Anti Virus such as [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan].
 * [http://www.genie9.com/business/genie_timeline_pro/overview.aspx Genie Timeline Backup Pro]
