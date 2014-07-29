@@ -11,11 +11,11 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Chinese (Simplified)''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| '''Chinese (Traditional)''' || '''1.0.12''' || '''Up to date''' || N
+| '''Chinese (Traditional)''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | '''Croatian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Czech || N/A || In progress || N
+| Czech || N/A || In progress? || N
 |-
 | '''Danish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
@@ -31,11 +31,11 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Greek''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Hebrew || N/A || In progress || N
+| Hebrew || N/A || In progress? || N
 |-
 | Hungarian || 1.0.7 || NEEDS UPDATE || '''Y'''
 |-
-| Indonesian || 1.0.7 || NEEDS UPDATE || In progress
+| Indonesian || 1.0.7 || NEEDS UPDATE || In progress?
 |-
 | '''Italian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
@@ -77,7 +77,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Turkish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Ukrainian || N/A || In progress || N
+| Ukrainian || N/A || In progress? || N
 |-
 | Vietnamese || N/A || In progress? || N
 |}
