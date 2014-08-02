@@ -479,5 +479,6 @@ If you want to use Rufus, I would advise using an alternative from the items lis
 * [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
 * [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
 * Some versions of Trend Anti Virus such as [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan].
-* Some versions of Bitdefender Internet Security such as Bitdefender Internet Security 2015.
+* Some versions of Bitdefender Internet Security such as [http://www.bitdefender.com/solutions/internet-security.html Bitdefender Internet Security 2015].
 * [http://www.genie9.com/business/genie_timeline_pro/overview.aspx Genie Timeline Backup Pro]
+* [http://www.real.com/resources/category/realplayer-cloud/ RealPlayer Cloud] (Apparently if a web browser is open when a USB drive is plugged in, it will latch onto the drive and won't let go until all browsers are closed).
