@@ -15,13 +15,13 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Croatian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Czech || N/A || In progress? || N
+| Czech || N/A || NO TRANSLATOR || N
 |-
 | '''Danish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | '''Dutch''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Estonian || N/A || ? || '''Y'''
+| Estonian || N/A || NO TRANSLATOR || '''Y'''
 |-
 | '''Finnish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
@@ -31,11 +31,11 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Greek''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Hebrew || N/A || In progress? || N
+| Hebrew || N/A || NO TRANSLATOR || N
 |-
 | Hungarian || 1.0.7 || NEEDS UPDATE || '''Y'''
 |-
-| Indonesian || 1.0.7 || NEEDS UPDATE || In progress?
+| Indonesian || 1.0.7 || NEEDS UPDATE || In progress
 |-
 | '''Italian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
@@ -47,11 +47,13 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Lithuanian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
+| Macedonian || N/A || '''In progress''' || ?
+|-
 | '''Malay''' || '''1.0.12''' || '''Up to date''' || In progress?
 |-
-| Norwegian || N/A || In progress? || N
+| Norwegian || N/A || NO TRANSLATOR || N
 |-
-| Persian || N/A || In progress? || '''Y'''
+| Persian || N/A || NO TRANSLATOR || '''Y'''
 |-
 | '''Polish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
@@ -63,9 +65,9 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Russian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Serbian || N/A || In progress? || N
+| Serbian || N/A || NO TRANSLATOR || N
 |-
-| '''Slovak''' || '''1.0.12''' || '''Up to date''' || N
+| '''Slovak''' || '''1.0.12''' || '''Up to date''' || In progress
 |-
 | '''Slovene''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
@@ -73,7 +75,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Swedish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| Thai || N/A || In progress? || N
+| Thai || N/A || NO TRANSLATOR || N
 |-
 | '''Turkish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
