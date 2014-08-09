@@ -85,7 +85,7 @@ Depending on how much space all of these translation takes (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/acac7504f3affc4d7d388b4b26f084aa43cc7c23 Greek]'''
-| '''Hebrew'''
+| Hebrew
 | '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
 | '''[https://github.com/pbatard/rufus/commit/dea4d4e7cd618106dcaf87588cec4c458712b9c5 Indonesian]'''
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
@@ -94,26 +94,27 @@ Depending on how much space all of these translation takes (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/f49aa8627fa6338146e38012f00507632ce7bcdf Korean]'''
 | '''[https://github.com/pbatard/rufus/commit/ffc9a4e80a407daa5a7a63903d0695d11648e64b Latvian]'''
 | '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
+| '''Macedonian'''
 | '''[https://github.com/pbatard/rufus/commit/1f5fc8ab332925562b69e1cec19efc00475b9542 Malay]'''
-| '''Norwegian'''
-| '''Persian'''
+| Norwegian
 |-
+| Persian
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | '''[https://github.com/pbatard/rufus/commit/8202977066a76325b0833206d6684e421c5f2615 Portuguese (Brazil)]'''
 | '''[https://github.com/pbatard/rufus/commit/bac13ad9456e5376ba73b47f691e30580b269f9f Portuguese (Portugal)]'''
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
-| '''Serbian (Latin)'''
 |-
+| Serbian (Latin)
 | '''[https://github.com/pbatard/rufus/commit/4f513e85fd65e726452c85b0223b29723d0eb589 Slovak]'''
 | '''[https://github.com/pbatard/rufus/commit/858f141d563d5dc4720a2167525f700f680ec870 Slovene]'''
 | '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
 | '''[https://github.com/pbatard/rufus/commit/1c8f57a4e7555117fe5f22850695b2788f0592a2 Swedish]'''
-| '''Thai'''
-| '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
+| Thai
 |-
-| '''Ukrainian'''
-| '''Vietnamese'''
+| '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
+| Ukrainian
+| Vietnamese
 |}
 
 == What about the languages that aren't listed above? ==
