@@ -222,7 +222,7 @@ My priority with Rufus is and remains to avoid any possibility of data loss, eve
 
 Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4 or earlier)/'''List USB Hard Drives''' (v1.4.0 or later) option in the advanced options panel. To display the advanced options panel, just click on the white triangle next to Format Options.<br />
 [[images/list_fixed_drive.png|none|frame|List fixed drives]]<br />
-Alternatively, you can simply hit [[FAQ#wiki-List_of_Rufus_cheat_modes|Alt-F]].<br />
+Alternatively, you can simply hit [[FAQ#wiki-Power_keysCheat_modes|Alt-F]].<br />
 Note however that formatting non flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
 == Help, Rufus damaged my flash drive! ==
