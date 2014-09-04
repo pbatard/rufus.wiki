@@ -136,7 +136,7 @@ If you are an advanced user, you can of course use the log to find additional in
 '''Yes''' (but not officially)<br />
 The truth is, very few people actually need this feature, and figuring out if the target drive has a chance to fit all the content from an ISO is a massive headache. Also having to explain to users, who might not be as tech-savvy as the few people who have requested the feature what NTFS compression means and why it isn't a silver bullet when it comes to trying to cram more content on a flash drive would take away time from the development of other features. Moreover, with Rufus supporting EFI boot from NTFS partitions (for platforms that support it), and UEFI NTFS drivers unlikely to support compression, I would also have to explain why this can't be used. 
 
-With millions of users of Rufus, even if only a small percentage inquire about it, this is something I would rather avoid. This is why, while NTFS compression was added as a [[FAQ#wiki-Power_keys|cheat mode]] in version 1.4.4, it is 100% '''unsupported''', which means that if you run into any issue while using it, or have questions, or request any improvement to the feature, I will just ignore you (and point you to this entry).
+With millions of users of Rufus, even if only a small percentage inquire about it, this is something I would rather avoid. This is why, while NTFS compression was added as a [[FAQ#Power_keysCheat_modes|cheat mode]] in version 1.4.4, it is 100% '''unsupported''', which means that if you run into any issue while using it, or have questions, or request any improvement to the feature, I will just ignore you (and point you to this entry).
 
 == How do I create a VHD drive to use with Rufus? ==
 
