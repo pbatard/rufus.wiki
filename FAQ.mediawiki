@@ -28,6 +28,14 @@ Even if I could try to cash in on the success of Rufus, I see it better to try t
 
 Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free Software] (which is a very deliberate choice as Rufus would not be as good as it is if it was closed source, due to its ability to [http://www.ridgecrop.demon.co.uk/index.htm?fat32format.htm leverage] [http://e2fsprogs.sourceforge.net the] [http://www.freedos.org/ great] [http://www.syslinux.org/wiki/index.php/The_Syslinux_Project work] [http://ms-sys.sourceforge.net/ of] [http://www.gnu.org/software/libcdio/ others]!), anybody could recompile and distribute the same version free of charge. So I don't see much of any other choice, really, than providing it for free.
 
+== How many people use Rufus? ==
+
+As of 2014.10 (and regardless of new releases) Rufus gets downloaded about 750,000 times per month. To put that in perspective, that's about 25,000 downloads per day... or 3 times more downloads than [https://minecraft.net/stats Minecraft] ;). 
+
+And these are just the downloads from the official site.
+
+All in all then, I would estimate that ever since it was launched in 2012, between 4 to 6 million people are using Rufus.
+
 == I contacted you some time ago, but you never replied - why? ==
 
 I try to answer almost all of the mail I receive about Rufus, but there are days when I'm really really busy, where I'll see your mail, make a mental note to reply to it later, because I have something more pressing going on, and then completely forget about it. I'm only human I'm afraid...<br />
