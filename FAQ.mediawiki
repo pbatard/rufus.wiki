@@ -30,7 +30,7 @@ Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free So
 
 == How many people use Rufus? ==
 
-As of 2014.10 (and regardless of new releases) Rufus gets downloaded about 750,000 times per month. To put that in perspective, that's about 25,000 downloads per day... or 3 times more downloads than [https://minecraft.net/stats Minecraft] ;). 
+As of 2014.10 (and regardless of new releases) Rufus gets downloaded about 750,000 times per month. To put that in perspective, that's about 25,000 downloads per day... or 3 times more daily downloads than [https://minecraft.net/stats Minecraft] ;). 
 
 And these are just the downloads from the official site.
 
