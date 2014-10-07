@@ -370,6 +370,8 @@ Once the application has booted, you should really take it with the developers o
 
 === Windows XP installation issues ===
 
+'''IMPORTANT''' Ever since Microsoft retired Windows XP in April 2014, all request to help with XP installation will be left unanswered (outside of a link to this entry). Also please note that XP 64 bit is '''NOT''' supported by Rufus.
+
 Unfortunately, and unlike what is the case for later versions of Windows, the XP installation process was never designed by Microsoft to be USB compatible. This means that one of the first things an "XP-from-USB" installer application does, including Rufus, is to try to apply some kind of workaround to the XP installation process. For instance, some XP USB installers use a virtual optical drive emulation layer, others will try to modify the installation files, etc.
 
 Of course, any time you introduce a workaround, especially if you don't have the testing resources of Microsoft, you introduce a risk that a specific environment you can't test against will break things. This may be due to some form of BIOS incompatibility, hardware configuration, and so on.
