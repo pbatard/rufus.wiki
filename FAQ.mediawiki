@@ -34,7 +34,7 @@ As of 2014.10 (and regardless of new releases) Rufus gets downloaded about 750,0
 
 And these are just the downloads from the official site.
 
-All in all then, I would estimate that ever since it was launched in 2012, between 4 to 6 million people are using Rufus.
+All in all then, I would estimate that ever since it was launched in 2012, between 4 to 6 million people, or more, have been using Rufus.
 
 == I contacted you some time ago, but you never replied - why? ==
 
