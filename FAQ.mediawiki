@@ -121,7 +121,7 @@ Depending on how much space all of these translation takes (each one adds about 
 | Thai
 |-
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
-| '''Ukrainian'''
+| '''[https://github.com/pbatard/rufus/commit/93ab04455bd5d5c8f7f0ee98b5e1240b653fbd17 Ukrainian]'''
 | Vietnamese
 |}
 
