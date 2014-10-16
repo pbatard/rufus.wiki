@@ -79,7 +79,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Turkish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
-| '''Ukrainian''' || '''1.0.12''' || Needs to be integrated || '''Y'''
+| '''Ukrainian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
 |-
 | Vietnamese || N/A || In progress? || N
 |}
