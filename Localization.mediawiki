@@ -58,7 +58,7 @@ t MSG_012 "%s\nUn rapport plus détaillé peut être obtenu à:\n%s"</pre>
 
 These elementary commands can:
 * Change the text being displayed on a UI element (including dialog titles)
-* Change the orientation of text back and forth between left-to-right and right-to-left ('''not implemented yet''')
+* Change the orientation of text back and forth between left-to-right and right-to-left
 * Change the size of an UI element (including dialog windows)
 * Change the position of an UI element in its dialog window
 
