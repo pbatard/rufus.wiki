@@ -83,7 +83,7 @@ Depending on how much space all of these translation takes (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/642d797ff14ad1ce8efdca25f70d9d820beedc4e Chinese (Simplified)]'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
 | '''[https://github.com/pbatard/rufus/commit/a5f7e3177b266fd6b7a287d07a1b7c62827113c2 Croatian]'''
-| Czech
+| '''[https://github.com/pbatard/rufus/commit/087987a657065603ee9b102d8f5057d7c6d62388 Czech]'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/abae44f198883f47f6aabf3511ecae5f750f1906 Danish]'''
 | '''[https://github.com/pbatard/rufus/commit/28d3423c5c9978c92dcfa94b178f6151f5a4fb5a Dutch]'''
