@@ -361,7 +361,8 @@ The steps then are as follows:
 
 == Error: [0x00000015] The device is not ready ==
 
-This error can happen early on in the formatting process if you happen to have disabled automounting (which is a different feature from autorun). If that is the case, you should do the following:
+This error can happen early on in the formatting process if you happen to have disabled automounting (which is a different feature from autorun) and if you are using a ''Fixed'' USB drive.
+If that is the case, you should do the following:
 # Open an elevated command prompt (type <code>cmd</code> in the Windows menu search box, then right click on <code>cmd.exe</code> and select ''Run as Administrator'').
 # Type <code>diskpart</code>.
 # In the diskpart prompt type the following:
