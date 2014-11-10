@@ -368,6 +368,7 @@ If that is the case, you should do the following:
 # In the diskpart prompt type the following:
 <pre>automount enable
 exit</pre>
+For more on this, have a look at issue [https://github.com/pbatard/rufus/issues/386 #386].
 
 It may also happen later on during the ISO file extraction process, in which case this isn't the result of the automount settings, but more likely a problem due to a flaky USB connection. For instance it may happen if you try to connect an ''USB 3.0'' flash drive through an extension cable.
 
