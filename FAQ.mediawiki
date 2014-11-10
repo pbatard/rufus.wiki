@@ -359,13 +359,20 @@ The steps then are as follows:
 # In this case, the content of the root drive doesn't seem to contain the DOS files. However the <tt>SeaTools.ima</tt> file looks interesting, as it appears to be a virtual disk image. Let's open it with 7-zip (just double click on the file):<br/>[[images/seatools_2.png|none|frame|SeaTools.ima content]]
 # That's more like it! These are DOS files, so you can try extracting them to the root of the bootable USB you created with Rufus (overwriting existing files if needed) and see how it goes...
 
-== Error writing file: [0x00000015] The device is not ready ==
+== Error: [0x00000015] The device is not ready ==
 
-This error has been reported by a handful of people when using various ISOs and trying to create a bootable ''USB 3.0'' flash drive. It appears to be due to connecting an USB 3.0 device through an extension cable, or using devices with flaky connection and is not an issue with Rufus (yes, even if other bootable USB creation tools don't seem to have that issue!).
+This error can happen early on in the formatting process if you happen to have disabled automounting (which is a different feature from autorun). If that is the case, you should do the following:
+# Open an elevated command prompt (type <code>cmd</code> in the Windows menu search box, then right click on <code>cmd.exe</code> and select ''Run as Administrator'').
+# Type <code>diskpart</code>.
+# In the diskpart prompt type the following:
+<pre>automount enable
+exit</pre>
 
-The reason is that USB 3.0 is '''''fast''''' and therefore very prone to cross-talk and interferences if the connection to the device is of poor quality, due to a bad cable/connector. When that happens, a temporary disconnection of the flash drive may occur, and because Rufus is usually faster to transfer data than the other tools, it will be less forgiving.
+It may also happen later on during the ISO file extraction, in which case this isn't the result of the automount settings, but more likely a problem due to a flaky USB connection. For instance it may happen if you try to connect an ''USB 3.0'' flash drive through an extension cable.
 
-Since version 1.4.2, code has been added that attempts to retry the writing of the file if that happens to try to mitigate the problem, but the issue, really, is that your USB 3.0 flash drive is probably not using a solid connection, and you should try to take measures to avoid that.
+The reason is that USB 3.0 is '''''fast''''' and therefore very prone to cross-talk and interferences if the connection to the device is of poor quality, due to a bad cable/connector. When that happens, a temporary disconnection of the flash drive may occur, and because Rufus is usually faster to transfer data than the other tools, it will detect a problem.
+
+Since version 1.4.2, code has been added that attempts to retry the writing of the file if that happens to try to mitigate the problem, but if your USB 3.0 flash drive is not using a solid connection, you should try to take measures to avoid that.
 
 == I've used iso X, but after it boots, I'm encountering problem Y ==
 
