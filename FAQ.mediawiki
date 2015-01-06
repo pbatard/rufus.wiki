@@ -251,6 +251,16 @@ Detection issues are actually fairly common: if Rufus isn't able to complete a f
 
 If the above still isn't enough to convince you, then maybe the following will: My current estimate is that Rufus has been used at least 5 millions times, to format a very wide range of USB flash drives. Yet I have had extremely few reports from people believing that Rufus damaged their drive (and reports of such issues can be [https://github.com/pbatard/rufus/issues?state=closed very public], so it's not like I could really hide them even if I wanted to!). This should be a good indication that Rufus '''is''' safe to use.
 
+== Rufus can't detect/format my drive and reports that it contains no media ==
+
+I'm afraid your device is most likely dead.
+
+The way an USB drive dies is usually that the flash memory gives out (because it has a '''limited''' number of rewrites before it's going to fail), and when that happens, the USB controller from the device, which is usually a generic microchip that is either the same or similar to the microchips that you would find on USB card readers, will detect that it is no longer able to access the memory, and, just like a card reader, report that it is no longer able to detect a memory media.
+
+In the Rufus log, this will usually produce the message: ''Device eliminated because it appears to contain no media''.
+
+If you see that message, it probably time to purchase a new USB flash drive, because it is very unlikely that you will be able to use this one again. And, no, Rufus did not have anything to do with destroying your drive. Flash memory does have a very limited life, and things with a limited life tend to fail as you use them. See also the previous entry.
+
 == Does Rufus delete all partitions/volumes when it formats a drive? ==
 
 '''Of course it does!'''
