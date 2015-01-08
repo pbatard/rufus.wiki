@@ -502,12 +502,13 @@ If you want some more insight about what Rufus does when it checks for updates, 
 
 = List of software and hardware Rufus isn't compatible with =
 
-If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, for instance, by preventing operations that are 100% legitimate, such as writing an <code>autorun.inf</code> file.<br />
-If you want to use Rufus, I would advise using an alternative from the items listed below:
-* [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
-* [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
-* Some versions of Trend Anti Virus such as [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan].
-* Some versions of Bitdefender Internet Security such as [http://www.bitdefender.com/solutions/internet-security.html Bitdefender Internet Security 2015].
-* [http://www.genie9.com/business/genie_timeline_pro/overview.aspx Genie Timeline Backup Pro]
-* [http://www.real.com/resources/category/realplayer-cloud/ RealPlayer Cloud] (Apparently if a web browser is open when a USB drive is plugged in, it will latch onto the drive and won't let go until all browsers are closed).
+If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, for instance, by preventing operations that are 100% legitimate, such as writing an <code>autorun.inf</code> file or by latching onto an USB drive and preventing the exclusive access that Rufus requires for partitioning and formatting.<br />
+Thus, if you want to use Rufus, I would advise using an alternative from the items listed below:
+* [http://www.bitdefender.com/solutions/internet-security.html Bitdefender Internet Security 2015] and possibly some other versions that product.
 * [https://www.piriform.com/defraggler Defraggler]
+* [http://www.genie9.com/business/genie_timeline_pro/overview.aspx Genie Timeline Backup Pro]
+* [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
+* [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
+* [http://www.real.com/resources/category/realplayer-cloud/ RealPlayer Cloud]
+* [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan] and some other versions of Trend Anti Virus.
+* [http://www.uwe-sieber.de/usbdlm_e.html USB Drive Letter Manager] (USBLDM)
