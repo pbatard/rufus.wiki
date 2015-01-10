@@ -77,7 +77,9 @@ Before you start a new translation of Rufus, you should:
 
 === Installing ResEdit ===
 
-ResEdit is required to find out the IDs you should use with some of the commands below, as not all of them are listed in the <code>rufus.loc</code> file. It allows you to visually identify an ID by looking at UI template used by Rufus. To setup ResEdit:
+'''IMPORTANT: According to [https://www.malwarebytes.org/mwb-download/ MalwareBytes Anti-Malware], the resedit executable contains unwanted AdWare, so you are advised NOT to download it. Unfortunately, the only alternative, besides looking at the <code>.rc</code> with a text editor is to download Visual Studio 2013, which is FREE, but which will send you back 4-8 GB...'''
+
+ResEdit, or a <code>.rc</code> editor, is required if you want to find out the IDs you should use with some of the commands below, in case you cannot deduce them from the ones that are already listed in the <code>rufus.loc</code> file (not all of them may be listed there). It allows you to visually identify an ID by looking at UI template used by Rufus. To setup ResEdit:
 
 * Download ResEdit from http://www.resedit.net/ and extract it to <code>C:\ResEdit\</code>. Make sure to download the 32 or 64 bit version according to your platform. Note that, unlike what is specified on the ResEdit download page, you do '''NOT''' need to install the Windows 7 SDK, as we take care of this in the next step.
 * Download the [https://github.com/pbatard/rufus/raw/master/res/localization/include.7z MinGW includes] and save the file in <code>C:\ResEdit\</code>.
