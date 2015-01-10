@@ -77,7 +77,7 @@ Before you start a new translation of Rufus, you should:
 
 === Installing ResEdit ===
 
-'''IMPORTANT: According to [https://www.malwarebytes.org/mwb-download/ MalwareBytes Anti-Malware], the resedit executable contains unwanted AdWare, so you are advised NOT to download it. Unfortunately, the only alternative, besides looking at the <code>.rc</code> with a text editor is to download Visual Studio 2013, which is FREE, but which will send you back 4-8 GB...'''
+'''IMPORTANT: According to [https://www.malwarebytes.org/mwb-download/ MalwareBytes Anti-Malware], the resedit executable contains unwanted AdWare, so you are advised NOT to download it. Unfortunately, the only alternative, besides looking at the <code>.rc</code> with a text editor is to download Visual Studio 2013, which is FREE, but which will send you back 4-8 GB... If you want to install Visual Studio 2013, please see [http://pete.akeo.ie/2014/11/visual-studio-2013-has-now-become.html here] and ignore the paragraphs below.'''
 
 ResEdit, or a <code>.rc</code> editor, is required if you want to find out the IDs you should use with some of the commands below, in case you cannot deduce them from the ones that are already listed in the <code>rufus.loc</code> file (not all of them may be listed there). It allows you to visually identify an ID by looking at UI template used by Rufus. To setup ResEdit:
 
