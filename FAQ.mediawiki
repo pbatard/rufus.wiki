@@ -104,7 +104,7 @@ Depending on how much space all of these translation takes (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 | Macedonian
 | '''[https://github.com/pbatard/rufus/commit/1f5fc8ab332925562b69e1cec19efc00475b9542 Malay]'''
-| Norwegian
+| '''[https://github.com/pbatard/rufus/commit/0440e1fb3d88c218ed50df02727b6a89715910bf Norwegian]'''
 |-
 | Persian
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
