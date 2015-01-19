@@ -495,6 +495,8 @@ Of course, since all of the above does is install the boot records, you will sti
 * <code>Alt-R</code> (v1.3.0 or later) - Erase registry keys:<br />Remove all registry keys that were created by Rufus.<br/>
 * <code>Alt-S</code> - Disable size limits:<br />By default, Rufus will not copy ISOs that are larger in size than the target USB drive. If this is enabled, the size checks are disabled.<br/>
 * <code>Alt-U</code> (v1.4.7 or later) - Use '''PROPER''' units when displaying sizes, instead of the whole Kibi/Gibi nonsense.<br/>
+* <code>Alt-W</code> (v2.0 or later) - Enable VMWare disk detection.<br/>
+* <code>Alt-X</code> (v2.0 or later) - Delete the <code>rufus_files</code> subdirectory.<br/>
 
 == Registry settings ==
 
