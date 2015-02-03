@@ -1,8 +1,10 @@
 == Introduction ==
 
-The release version of Rufus is intended to natively support about 30 languages (meaning that the standard executable you can download from the site will support '''ALL''' 30 languages at once), as well as add the possibility to support additional languages through the use of an external localization file.
+Rufus is meant to natively support more than 30 main languages (meaning that a single executable will support '''ALL''' these languages at once), as well as add the possibility to support additional languages, through the use of an external localization file (Note: this last feature has not been implemented yet).
 
-All of this is accomplished through the use of a simple [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file, containing elementary commands that look something like this (the following is an excerpt for the French translation):
+Besides simple text string conversion, the Rufus translation framework also allows you to reposition UI elements, resize dialogs or apply specific attributes.
+
+All of this is accomplished through the use of a simple [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file, containing elementary commands that can look something like this (the following is an excerpt for the French translation):
 <pre>
 ################################################################################
 l "fr-FR" "French (Français)" 0x040c, 0x080c, 0x0c0c, 0x100c, 0x140c, 0x180c, 0x1c0c, 0x200c, 0x240c, 0x280c, 0x2c0c, 0x300c, 0x340c, 0x380c, 0xe40c
@@ -73,23 +75,8 @@ Before you start a new translation of Rufus, you should:
 * If you haven't done so, please send an <a href="mailto:pete@akeo.ie?subject=Rufus translation">e-mail</a> indicating the language you are interested in translating, to find out if anyone already volunteered a translation. The last thing I want is to tell you you wasted your time because somebody else is already working on a translation for that language.
 * Ensure that you have a recent version of [http://www.7-zip.org/ 7-zip] installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM], and where you can set the line endings to CR/LF if needed (the loc file '''MUST''' use CR/LF, i.e. DOS mode for line endings. If you save the file using LF, i.e. UNIX mode, you will run into issues!). In other words, please try to use something a bit better than Windows Notepad...
-* Have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file. See [[Localization#wiki-Installing_ResEdit|below]] for how to setup ResEdit.
 
-=== Installing ResEdit ===
-
-'''IMPORTANT: According to [https://www.malwarebytes.org/mwb-download/ MalwareBytes Anti-Malware], the resedit executable contains unwanted AdWare, so you are advised NOT to download it. Unfortunately, the only alternative, besides looking at the <code>.rc</code> with a text editor is to download Visual Studio 2013, which is FREE, but which will send you back 4-8 GB... If you want to install Visual Studio 2013, please see [http://pete.akeo.ie/2014/11/visual-studio-2013-has-now-become.html here] and ignore the paragraphs below.'''
-
-ResEdit, or a <code>.rc</code> editor, is required if you want to find out the IDs you should use with some of the commands below, in case you cannot deduce them from the ones that are already listed in the <code>rufus.loc</code> file (not all of them may be listed there). It allows you to visually identify an ID by looking at UI template used by Rufus. To setup ResEdit:
-
-* Download ResEdit from http://www.resedit.net/ and extract it to <code>C:\ResEdit\</code>. Make sure to download the 32 or 64 bit version according to your platform. Note that, unlike what is specified on the ResEdit download page, you do '''NOT''' need to install the Windows 7 SDK, as we take care of this in the next step.
-* Download the [https://github.com/pbatard/rufus/raw/master/res/localization/include.7z MinGW includes] and save the file in <code>C:\ResEdit\</code>.
-* Navigate to <code>C:\ResEdit\</code>, then right click on the <code>include.7z</code> you just downloaded and select "Extract Here":<br/>[[images/resedit_install_1.png|none|frame|ResEdit Install #1]]
-* After the extraction is complete, a new include directory should appear:<br />[[images/resedit_install_2.png|none|frame|ResEdit Install #2]]
-* Launch ResEdit. If you see the following dialog, click '''Cancel'''.<br />[[images/resedit-wizard.png|none|frame|ResEdit Wizard]]
-* You should now see the following:<br />[[images/resedit_install_3.png|none|frame|ResEdit Install #3]]Select '''Yes'''.
-* Navigate to the directory you extracted the include files or just type <code>C:\ResEdit\include</code>:<br />[[images/resedit_install_4.png|none|frame|ResEdit Install #4]]
-
-Once you have done all of the above, ResEdit should be properly configured to view RC files.
+'''Optionally''', you may want to have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file, but this is only required if you are looking for a specific control and can't find its name from the English or other translation. See [[Localization#wiki-Installing_ResEdit|below]] for how to setup ResEdit.
 
 == Creating a translation ==
 
@@ -115,9 +102,11 @@ The Rufus GUI tries to follow the default Windows format dialog (see below), so 
 
 Finally, please make sure you have a look at the documentation for the localization commands 
 
-== Editing a translation ==
+== Editing an existing translation ==
 
-This applies if you created a translation, which is already part of <code>rufus.loc</code>, and the version from your translation is older than the version from the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>]
+As with creating a new translation for Rufus, updating an existing translation for Rufus
+
+This applies if you want to update a translation, which is already part of <code>rufus.loc</code>, and the version from your translation is older than the version from the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>]
 
 # Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here]. If there is an ALPHA or BETA version, this is the one you should use.
 # '''ALWAYS''' download the latest [https://github.com/pbatard/rufus/raw/master/res/localization/rufus.loc <code>rufus.loc</code>] (click on the link), even if you already have a copy, and save it in the same directory where you have the Rufus executable. The reason you should always download it and not use your latest local copy is changes may have been applied to your translation after it was submitted.<br />'''IMPORTANT:''' Your browser may save the file in UNIX mode (line breaks using LF) so you will have to first convert the file into DOS mode (CRLF). You can do this conversion using the free text editor [http://notepad-plus-plus.org/download/ Notepad++] and make sure the following are enabled:
@@ -445,3 +434,19 @@ If you want to edit an existing homepage translation:
 ** Downloading the very latest <tt>[http://rufus.akeo.ie/locale/index.pot index.pot]</tt> (just click this link and select ''Save As'' in your browser
 ** Going to ''Catalog'' &rarr; ''Update from POT file'' and select the <tt>index.pot</tt> you just saved
 * Edit the translation and save it, then sen <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the updated <tt>index.po</tt> and <tt>index.mo</tt>.
+
+=== (Optional) Installing ResEdit ===
+
+'''IMPORTANT: According to [https://www.malwarebytes.org/mwb-download/ MalwareBytes Anti-Malware], the resedit executable contains unwanted AdWare, so you are advised NOT to download it. Unfortunately, the only alternative, besides looking at the <code>.rc</code> with a text editor is to download Visual Studio 2013, which is FREE, but which will send you back between 4 to 8 GB... If you want to install Visual Studio 2013, please see [http://pete.akeo.ie/2014/11/visual-studio-2013-has-now-become.html here] and ignore the paragraphs below.'''
+
+ResEdit, or a <code>.rc</code> editor, is required if you want to find out the IDs you should use with some of the commands below, in case you cannot deduce them from the ones that are already listed in the <code>rufus.loc</code> file (not all of them may be listed there). It allows you to visually identify an ID by looking at UI template used by Rufus. To setup ResEdit:
+
+* Download ResEdit from http://www.resedit.net/ and extract it to <code>C:\ResEdit\</code>. Make sure to download the 32 or 64 bit version according to your platform. Note that, unlike what is specified on the ResEdit download page, you do '''NOT''' need to install the Windows 7 SDK, as we take care of this in the next step.
+* Download the [https://github.com/pbatard/rufus/raw/master/res/localization/include.7z MinGW includes] and save the file in <code>C:\ResEdit\</code>.
+* Navigate to <code>C:\ResEdit\</code>, then right click on the <code>include.7z</code> you just downloaded and select "Extract Here":<br/>[[images/resedit_install_1.png|none|frame|ResEdit Install #1]]
+* After the extraction is complete, a new include directory should appear:<br />[[images/resedit_install_2.png|none|frame|ResEdit Install #2]]
+* Launch ResEdit. If you see the following dialog, click '''Cancel'''.<br />[[images/resedit-wizard.png|none|frame|ResEdit Wizard]]
+* You should now see the following:<br />[[images/resedit_install_3.png|none|frame|ResEdit Install #3]]Select '''Yes'''.
+* Navigate to the directory you extracted the include files or just type <code>C:\ResEdit\include</code>:<br />[[images/resedit_install_4.png|none|frame|ResEdit Install #4]]
+
+Once you have done all of the above, ResEdit should be properly configured to view RC files.
