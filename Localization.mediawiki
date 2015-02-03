@@ -76,7 +76,7 @@ Before you start a new translation of Rufus, you should:
 * Ensure that you have a recent version of [http://www.7-zip.org/ 7-zip] installed on your computer.
 * Ensure that you have a text editor that can edit and save text files in UTF-8 mode without adding a [http://en.wikipedia.org/wiki/Byte_order_mark#UTF-8 BOM], and where you can set the line endings to CR/LF if needed (the loc file '''MUST''' use CR/LF, i.e. DOS mode for line endings. If you save the file using LF, i.e. UNIX mode, you will run into issues!). In other words, please try to use something a bit better than Windows Notepad...
 
-'''Optionally''', you may want to have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file, but this is only required if you are looking for a specific control and can't find its name from the English or other translation. See [[Localization#wiki-Installing_ResEdit|below]] for how to setup ResEdit.
+'''Optionally''', you may want to have [http://resedit.net ResEdit] installed and properly set to open the <code>rufus.rc</code> file, but this is only required if you are looking for a specific control and can't find its name from the English or other translation. See [[Localization#wiki-Optional_Installing_ResEdit|below]] for how to setup ResEdit.
 
 == Creating a translation ==
 
