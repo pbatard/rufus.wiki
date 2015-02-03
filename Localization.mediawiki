@@ -116,26 +116,6 @@ This applies if you want to update a translation, which is already part of <code
 # '''IMPORTANT:''' For each element that needs to be updated, look at its content in the English section of the <code>rufus.loc</code>. This is because a message may have multiple lines, but '''only''' the first one will appear in <code>ChangeLog.txt</code>. If you only use <code>ChangeLog.txt</code>, you will usually miss data!
 # Once you are satisfied with your translation, send me your '''full''' <code>rufus.loc</code> by e-mail (no need to isolate your section, just send me the whole thing).<br/>Please do '''NOT''' try to create a merge request in github, as this creates problems. Just always e-mail me your full <code>rufus.loc</code>, OK?
 
-== Finding a control ID with ResEdit ==
-
-With ResEdit, you can easily find out the ID of any UI control you may want to move or resize, as not all controls are listed by default in the <code>rufus.loc</code> file. You can also use it to confirm that the ID you used for a localization command is associated with the right control.
-
-To identify the ID of a control using ResEdit:
-# If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>).
-# Launch ResEdit, select ''File'' &rarr; ''Open project...'' and open <code>rufus.rc</code>. The resource tab will now be populated on the left hand-side.
-# Reduce the <code>"RCDATA"</code> item by clicking on the black arrow (this won't be needed) and look under the <code>Dialog</code> section. There will be a list of <code>IDD_####</code> entries, and each one of those represent a dialog that contains UI control. These are the same entries you find listed with the group (<code>g</code>) command.
-# Click on the <code>IDD_####</code> entry of the dialog you are after. For instance, if you want to find the ID of an element belonging to the main Window, you should click on <code>IDD_DIALOG</code>. The template for the dialog will then be displayed.
-# Now you can click on the UI element you are interested in modifying. If you do that, under the ''Properties'' tab appearing on the left, the ID for element will be listed. This is the ID you should pass the to the loc command.
-
-For instance, if you want to move the Advanced Options button (white arrow), you should click on the button to have it highlighted, and then lookup at the ID property on the left (red circle):
-[[images/resedit.png|none|frame|ResEdit]]
-This tells you that the ID to use with the <code>t</code>, <code>m</code> or <code>s</code> commands is <code>IDC_ADVANCED</code>.
-
-Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can add the line <code>m IDC_ADVANCED +36,0</code> (in the <code>g IDD_DIALOG</code> section, which will move the advanced options button 36 pixels to the right, so that the end result looks something like this:
-[[images/move_example.png|none|frame|Move example]]
-
-'''Note:''' In ResEdit, you will see a "T" button on the main dialog, next to the log button, but you shouldn't worry about it. This is a button that I use during development to test code that is not yet ready for primetime, but that button will '''never''' be shown on a release. As such, you should act as if the "T" button wasn't there.
-
 == Testing a translation ==
 
 The following provides a series of tests I '''strongly''' advise you to run, in that order, to ensure that most of the elements of the UI are tested for a translatation:
@@ -450,3 +430,23 @@ ResEdit, or a <code>.rc</code> editor, is required if you want to find out the I
 * Navigate to the directory you extracted the include files or just type <code>C:\ResEdit\include</code>:<br />[[images/resedit_install_4.png|none|frame|ResEdit Install #4]]
 
 Once you have done all of the above, ResEdit should be properly configured to view RC files.
+
+== (Optional) Finding a control ID with ResEdit ==
+
+With ResEdit, you can easily find out the ID of any UI control you may want to move or resize, as not all controls are listed by default in the <code>rufus.loc</code> file. You can also use it to confirm that the ID you used for a localization command is associated with the right control.
+
+To identify the ID of a control using ResEdit:
+# If you haven't done so already, download [https://github.com/pbatard/rufus/raw/master/src/rufus.rc <code>rufus.rc</code>] and [https://github.com/pbatard/rufus/raw/master/src/resource.h <code>resource.h</code>] by clicking these links, and save them in the same directory (e.g. <code>C:\ResEdit</code>).
+# Launch ResEdit, select ''File'' &rarr; ''Open project...'' and open <code>rufus.rc</code>. The resource tab will now be populated on the left hand-side.
+# Reduce the <code>"RCDATA"</code> item by clicking on the black arrow (this won't be needed) and look under the <code>Dialog</code> section. There will be a list of <code>IDD_####</code> entries, and each one of those represent a dialog that contains UI control. These are the same entries you find listed with the group (<code>g</code>) command.
+# Click on the <code>IDD_####</code> entry of the dialog you are after. For instance, if you want to find the ID of an element belonging to the main Window, you should click on <code>IDD_DIALOG</code>. The template for the dialog will then be displayed.
+# Now you can click on the UI element you are interested in modifying. If you do that, under the ''Properties'' tab appearing on the left, the ID for element will be listed. This is the ID you should pass the to the loc command.
+
+For instance, if you want to move the Advanced Options button (white arrow), you should click on the button to have it highlighted, and then lookup at the ID property on the left (red circle):
+[[images/resedit.png|none|frame|ResEdit]]
+This tells you that the ID to use with the <code>t</code>, <code>m</code> or <code>s</code> commands is <code>IDC_ADVANCED</code>.
+
+Using this information, if you want to accommodate for the translation of the text ''Format Options'' being longer than the English version, you can add the line <code>m IDC_ADVANCED +36,0</code> (in the <code>g IDD_DIALOG</code> section, which will move the advanced options button 36 pixels to the right, so that the end result looks something like this:
+[[images/move_example.png|none|frame|Move example]]
+
+'''Note:''' In ResEdit, you will see a "T" button on the main dialog, next to the log button, but you shouldn't worry about it. This is a button that I use during development to test code that is not yet ready for primetime, but that button will '''never''' be shown on a release. As such, you should act as if the "T" button wasn't there.
