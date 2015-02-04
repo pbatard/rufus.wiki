@@ -104,7 +104,7 @@ Finally, please make sure you have a look at the documentation for the localizat
 
 == Editing an existing translation ==
 
-As with creating a new translation for Rufus, Editing an existing translation for Rufus is done through the <code>rufus.loc</code> file. If you haven't done so already, you are invited to read both the [[Localization#wiki-Introduction|Introduction]] and [[Localization#wiki-Before_you_start|Before you start]] paragraph to get a better idea of what is required.
+As with creating a new translation for Rufus, editing an existing translation for Rufus is done through the <code>rufus.loc</code> file. If you haven't done so already, you are invited to read both the [[Localization#wiki-Introduction|Introduction]] and [[Localization#wiki-Before_you_start|Before you start]] paragraph to get a better idea of what is required.
 
 You basically want to edit an existing translation when a translation, which is already part of <code>rufus.loc</code>, has a version (<code>v x.y.z</code> line) that is older than the version from the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>].
 
@@ -112,11 +112,13 @@ You basically want to edit an existing translation when a translation, which is 
 # '''ALWAYS''' download the latest [https://github.com/pbatard/rufus/raw/master/res/localization/rufus.loc <code>rufus.loc</code>] (click on the link), even if you already have a copy, and save it in the same directory where you have the Rufus executable. The reason you should always download it and not use your latest local copy is changes may have been applied to your translation after it was submitted.<br />'''IMPORTANT:''' Your browser may save the file in UNIX mode (line breaks using LF) so you will have to first convert the file into DOS mode (CRLF). You can do this conversion using the free text editor [http://notepad-plus-plus.org/download/ Notepad++] and make sure the following are enabled:
 ## In the ''Encoding'' menu, make sure ''Encode to UTF-8 without BOM'' is selected.
 ## In the ''Edit'' menu, under ''EOL Conversion'' make sure ''Windows Format'' is selected.
-# Look at the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>] and find all the elements that need to be modified.
+# Make sure you download the very latest version of Rufus available and place it in the same directory where you downloaded <code>rufus.loc</code>. This ensures that any changes you apply to the <code>rufus.loc</code> will be used by the application.
+# Look at the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>].
 # '''IMPORTANT:''' For each element that needs to be updated, look at its content in the English section of the <code>rufus.loc</code>. Be aware that a message may have multiple lines, but '''only''' the first one will appear in <code>ChangeLog.txt</code>, so if you only refer to <code>ChangeLog.txt</code>, you will miss data to translate!
-# Once you are satisfied with your translation, send me your '''full''' <code>rufus.loc</code> by e-mail (no need to isolate your section, just send me the whole thing).<br/>Please do '''NOT''' try to create a merge request in github, as this creates problems. Just always e-mail me your full <code>rufus.loc</code>, OK?
+# Edit your copy of <code>rufus.loc</code> for all the elements that need to be modified. Remember that you can launch Rufus at any time to see your changes applied.
+# Once you are satisfied with your translation, send me your '''full''' <code>rufus.loc</code> by e-mail (no need to isolate your section, just send the whole file).<br/>Please do '''NOT''' try to create a merge request in github, as this creates problems. Just always e-mail me your full <code>rufus.loc</code>, OK?
 
-Before doing sending an updated translation, you are of course invited to test your translation by performing the steps detailed in the next paragraph.
+Before sending an updated translation, you are of course invited to test your translation by performing the steps detailed in the following paragraph.
 
 == Testing a translation ==
 
