@@ -3,84 +3,84 @@ This page lists the current translation status for the main languages. Entries t
 {|
 ! Language !! Current Version !! Comments !! Homepage?
 |-
-| '''English''' || '''1.0.12''' || '''BASE''' || '''BASE'''
+| '''English''' || '''1.0.17''' || '''BASE''' || '''BASE'''
 |-
 | Arabic || 1.0.11 || NEEDS UPDATE || '''Y'''
 |-
-| '''Bulgarian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Bulgarian''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Chinese (Simplified)''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Chinese (Simplified)''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Chinese (Traditional)''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Chinese (Traditional)''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Croatian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Croatian''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
 | Czech || N/A || NO TRANSLATOR || N
 |-
-| '''Danish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Danish''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Dutch''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Dutch''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
 | Estonian || N/A || NO TRANSLATOR || '''Y'''
 |-
-| '''Finnish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Finnish''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''French''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''French''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| '''German''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''German''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Greek''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Greek''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
 | Hebrew || N/A || NO TRANSLATOR || N
 |-
 | Hungarian || 1.0.7 || NEEDS UPDATE || '''Y'''
 |-
-| Indonesian || 1.0.7 || NEEDS UPDATE || In progress
+| Indonesian || 1.0.7 || NEEDS UPDATE || N
 |-
-| '''Italian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Italian''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Japanese''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Japanese''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Korean''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Korean''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Latvian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Latvian''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Lithuanian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Lithuanian''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| Macedonian || N/A || '''In progress''' || ?
+| Macedonian || N/A || NO TRANSLATOR || N
 |-
-| '''Malay''' || '''1.0.12''' || '''Up to date''' || In progress?
+| '''Malay''' || '''1.0.16''' || NEEDS UPDATE || N
 |-
-| Norwegian || N/A || NO TRANSLATOR || N
+| '''Norwegian''' || '''1.0.15''' || NEEDS UPDATE || '''Y'''
 |-
 | Persian || N/A || NO TRANSLATOR || '''Y'''
 |-
-| '''Polish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Polish''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Portuguese (Brazil)''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Portuguese (Brazil)''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
 | Portuguese (Portugal) || 1.0.7 || NEEDS UPDATE || N
 |-
-| '''Romanian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Romanian''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Russian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Russian''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
 | Serbian || N/A || NO TRANSLATOR || N
 |-
-| '''Slovak''' || '''1.0.12''' || '''Up to date''' || In progress
+| '''Slovak''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Slovene''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Slovene''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
 | Spanish || 1.0.7 || NEEDS UPDATE || '''Y'''
 |-
-| '''Swedish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Swedish''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
 | Thai || N/A || NO TRANSLATOR || N
 |-
-| '''Turkish''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Turkish''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| '''Ukrainian''' || '''1.0.12''' || '''Up to date''' || '''Y'''
+| '''Ukrainian''' || '''1.0.16''' || NEEDS UPDATE || '''Y'''
 |-
-| Vietnamese || N/A || In progress? || N
+| Vietnamese || N/A || NO TRANSLATOR || N
 |}
 
