@@ -15,7 +15,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Croatian''' || 1.0.16 || NEEDS UPDATE || '''Y'''
 |-
-| Czech || N/A || NO TRANSLATOR || N
+| '''Czech''' || 1.0.16 || NEEDS UPDATE || '''Y'''
 |-
 | '''Danish''' || 1.0.16 || NEEDS UPDATE || '''Y'''
 |-
