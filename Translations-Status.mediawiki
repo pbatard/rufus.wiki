@@ -55,7 +55,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Persian || N/A || NO TRANSLATOR || '''Y'''
 |-
-| '''Polish''' || 1.0.16 || NEEDS UPDATE || '''Y'''
+| '''Polish''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | '''Portuguese (Brazil)''' || 1.0.16 || NEEDS UPDATE || '''Y'''
 |-
