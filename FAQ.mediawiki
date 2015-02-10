@@ -30,7 +30,7 @@ Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free So
 
 == How many people use Rufus? ==
 
-As of 2015.01.01, and regardless of whether a new release occurred or not, Rufus gets downloaded close to 1 million times each month (There were 956,661 official downloads for December 2014). To put that in perspective, that's a little more than 30,000 downloads per day, or quite a few more downloads than [https://minecraft.net/stats Minecraft] gets on a daily basis for instance... ;). 
+As of 2015.02.01 (and regardless of whether a new release occurred or not), Rufus gets downloaded more than 1 million times each month. To put that in perspective, that's a little more than 30,000 downloads per day... or more downloads than [https://minecraft.net/stats Minecraft]. ;). 
 
 And these are just the downloads from the official site.
 
@@ -454,15 +454,17 @@ Now, there may be some cases where you still want to disable that prompt, and en
 # Click on the arrow to display the advanced options.
 # Uncheck the checkbox for "Use Rufus MBR with BIOS ID:", which should have been checked by default.
 
-== Why doesn't Rufus create an USB that can be booted in both BIOS and EFI mode? ==
+== Why doesn't Rufus create a Windows installation USB that can be booted in both BIOS and EFI mode? ==
 
-If you are using an ISO that can be dual booted in EFI or BIOS mode, you may find that the USB created by Rufus will not preserve the dual EFI+BIOS boot feature.
+If you are using a Windows ISO that can be dual booted in EFI or BIOS mode, you may find that the USB created by Rufus does not preserve the dual EFI+BIOS boot feature.
 
 Especially, the Windows 8 installation ISOs, that support both EFI and BIOS boot, will be converted to either one or the other mode, depending on the option you selected under ''Partition scheme and target type'': If you select the first option (''MBR partition scheme for BIOS or UEFI computer''), the USB will be bootable in BIOS-mode only (even on UEFI systems), and if you select any of the other options, the USB will be bootable in EFI mode only (and not bootable on a BIOS system at all).
 
-This is done to avoid confusion, as it can be difficult for non expert users to know whether they actually booted in EFI or BIOS mode, when an USB Flash Drive can be booted in both modes. You probably don't want to go through a full Windows installation, only to realize that it was installed in BIOS mode, when you really wanted it installed in EFI mode.
+This is done to avoid confusion, as it can be difficult for non expert users to know whether they actually booted in EFI or BIOS mode, when an USB Flash Drive can be booted in both modes, and installation is meant to be a one-off operation, targeting a very specific machine and boot mode. You probably don't want to go through a full Windows installation, only to realize that it was installed in BIOS mode, when you really wanted it installed in EFI mode.
 
 By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode that was used for installation.
+
+Note that this does not apply for Windows To Go, and that you can also enable dual EFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see below) with Rufus 2.0 or higher.
 
 == I used an EFI bootable ISO based on grub, but all I get is the grub prompt ==
 
@@ -486,6 +488,7 @@ Of course, since all of the above does is install the boot records, you will sti
 * <code>Alt-B</code> (v1.4.7 or later) - Toggle fake drive detection during bad blocks check:<br/>By default, Rufus will check for fake USB flash drives that '''pretend''' there is more capacity than actually is by looping over the flash. This check which is enabled by default is performed by writing the block number sequence and reading it back during the bad block check.<br/>
 * <code>Alt-C</code> (v1.4.7 or later) - Force the check for update to be successful:<br/>This is only useful if you are working on a translation and want to check the content of the check for update dialog.<br/>
 * <code>Alt-D</code> - Delete the <code>NoDriveTypeAutorun</code> key on exit:<br/>This key is used to disable Windows popup messages when an USB drive is plugged in. Rufus does modify it through the use of Local Group Policies. This is only really useful if the app crashed.<br/>
+* <code>Alt-E</code> (v2.0 or later) - Enable dual BIOS+EFI mode for Windows installation media. For the reason why dual BIOS+EFI is disabled by default, see [[Localization#wiki-Optional_Installing_ResEdit|here]]<br/>
 * <code>Alt-F</code> - Enable fixed disk detection (v1.3.4 or earlier)/Enable USB HDD detection (v1.4.0 or later):<br/>This is the same as enabling <tt>List fixed (non flash) or unpartitioned USB disks</tt> (v1.3.4 or earlier) or <tt>List USB Hard Drives</tt> (v1.4.0 or later) in the advanced options. This '''UNSUPPORTED''' mode will let Rufus detect and format USB drives such as USB HDDs, which it doesn't do by default. The reason this is disabled by default is that it can be a potentially risky operation when Rufus is used by non technical-savvy people. For instance, if someone also keeps an USB HDD as a backup drive, and plug an USB Flash Drive, they may inadvertently end up formatting their HDD and lose valuable data. If you use Rufus with this option enabled, '''you are on your own!'''<br/>
 * <code>Alt-I</code> (v1.4.7 or later) - Toggle ISO image support:<br/>By default, when an ISO image can be used as both a regular bootable ISO (Syslinux, WinPE, ...) or bootable flat disk image (DD), Rufus will choose the former method when copying the data. With this option, you can force DD image writing.<br/>
 * <code>Alt-J</code> (v1.4.3 or later) - Toggle Joliet support for ISO9660 images:<br/>Some ISOs (e.g. Ubuntu) have Joliet extensions but expect applications not to use them, due to their reliance on filenames that are greater than 64 chars (the Joliet max length for a file name). This option allows users to ignore Joliet when using such images.<br/>
