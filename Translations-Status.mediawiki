@@ -27,13 +27,13 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''French''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| German || 1.0.16 || NEEDS UPDATE || '''Y'''
+| '''German''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | Greek || 1.0.16 || NEEDS UPDATE || '''Y'''
 |-
 | Hebrew || N/A || NO TRANSLATOR || N
 |-
-| Hungarian || 1.0.7 || NEEDS UPDATE || '''Y'''
+| '''Hungarian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | Indonesian || 1.0.7 || NEEDS UPDATE || N
 |-
@@ -71,7 +71,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Slovene''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| Spanish || 1.0.7 || NEEDS UPDATE || '''Y'''
+| '''Spanish''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | '''Swedish''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
