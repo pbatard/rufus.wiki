@@ -63,7 +63,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Romanian || 1.0.16 || NEEDS UPDATE || '''Y'''
 |-
-| Russian || 1.0.16 || NEEDS UPDATE || '''Y'''
+| '''Russian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | Serbian || N/A || NO TRANSLATOR || N
 |-
