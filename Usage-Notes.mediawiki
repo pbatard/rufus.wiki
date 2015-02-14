@@ -1,4 +1,4 @@
-= Rufus usage notes =
+<h1>Rufus usage notes</h1>
 
 The goal of this page is to provide __technical__ answers and details on topics that aren't really suited for the FAQ.
 
