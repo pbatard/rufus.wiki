@@ -12,7 +12,8 @@ Rufus 2.0 adds the following features:
 * Windows To Go support
 * Decompression of <code>.Z</code>, <code>.gz</code>, <code>.bz2</code>, <code>.xz</code> and <code>.lzma</code> image files
 * additional translations
-It also upgrades Syslinux from 5.x to 6.x (which is much bigger in size).
+* new messages for existing translations, including fairly verbose messages aimed at clarifying Windows To Go restrictions
+It also upgrades Syslinux from 5.10 to 6.03, which is much bigger in size.
 
 Considering this, the size increase is actually quite minimal for the amount of new features that were integrated.
 
