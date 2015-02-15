@@ -35,7 +35,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Hungarian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| Indonesian || 1.0.7 || NEEDS UPDATE || N
+| Indonesian || 1.0.7 || NO TRANSLATOR || N
 |-
 | '''Italian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
