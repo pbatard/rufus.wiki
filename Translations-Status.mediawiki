@@ -59,7 +59,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Portuguese (Brazil) || 1.0.16 || NEEDS UPDATE || '''Y'''
 |-
-| Portuguese (Portugal) || 1.0.7 || NEEDS UPDATE || N
+| Portuguese (Portugal) || 1.0.7 || NO TRANSLATOR || N
 |-
 | Romanian || 1.0.16 || NEEDS UPDATE || '''Y'''
 |-
