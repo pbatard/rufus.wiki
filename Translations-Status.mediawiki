@@ -61,7 +61,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Portuguese (Portugal) || 1.0.7 || NO TRANSLATOR || N
 |-
-| Romanian || 1.0.16 || NEEDS UPDATE || '''Y'''
+| '''Romanian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | '''Russian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
@@ -79,7 +79,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Turkish''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| Ukrainian || 1.0.16 || NEEDS UPDATE || '''Y'''
+| '''Ukrainian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | Vietnamese || N/A || NO TRANSLATOR || N
 |}
