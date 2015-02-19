@@ -23,7 +23,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Estonian || N/A || NO TRANSLATOR || '''Y'''
 |-
-| Finnish || 1.0.16 || NEEDS UPDATE || '''Y'''
+| '''Finnish''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | '''French''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
