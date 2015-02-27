@@ -29,7 +29,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''German''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| Greek || 1.0.16 || NEEDS UPDATE || '''Y'''
+| '''Greek''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | Hebrew || N/A || NO TRANSLATOR || N
 |-
