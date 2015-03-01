@@ -19,7 +19,7 @@ Mostly because I found that I really can't stand proprietary software and grew t
 
 == Why don't you sell Rufus? ==
 
-Let me ask you this then: Would you pay $0.99/€0.99 for an utility that simply creates bootable USBs?<br/>
+Let me ask you this then: Would you pay $0.99/€0.99 for a utility that simply creates bootable USBs?<br/>
 Or would you just pick one of the many free alternatives?
 
 Heck, even '''I''' would not pay $0.99/€0.99 for this, despite being accurately aware of the cost associated with its development.
@@ -71,7 +71,7 @@ The current plan is to embed the translation of what '''I''' (and [http://msdn.m
 
 Entries in bold & blue have already been integrated and are available in the current version (or will be available in the next version).
 
-Entries in bold & black are languages that somebody volunteered to translated an that are (hopefully)  being worked on.
+Entries in bold & black are languages that somebody volunteered to translate and that are (hopefully)  being worked on.
 
 Entries that are not in bold are languages that either nobody volunteered to translate or that a previous volunteer decided to drop (unfortunately, it does happen). If you think you can translate Rufus in one of these languages, I am '''very''' interested in hearing from you! Please see the [[Localization|localization guide]] if you think you might be interested, to find out what translating Rufus will require from you.
 
@@ -176,7 +176,7 @@ If you need the ability to run multiple ISOs or bootable entities from the same 
 
 If, on the other hand, you think you need a utility to setup multiboot for you, then I would have to say that you're probably better off keeping away from sysadmin stuff, and stick to a single boot USB drive instead, while switching/recreating the drive when needed.
 
-Now, if you really insist on using Rufus as as base for multiboot, you might be interested in [http://www.rmprepusb.com/tutorials/rufus this tutorial from our friends at RMPrepUSB]... or you might as well use [http://www.rmprepusb.com/home/what-you-can-do-with-rmprepusb RMPrepUSB] altogether, as it's probably what you're really looking for.
+Now, if you really insist on using Rufus as base for multiboot, you might be interested in [http://www.rmprepusb.com/tutorials/rufus this tutorial from our friends at RMPrepUSB]... or you might as well use [http://www.rmprepusb.com/home/what-you-can-do-with-rmprepusb RMPrepUSB] altogether, as it's probably what you're really looking for.
 
 == Do you plan to add multiple partition support? ==
 
@@ -188,7 +188,7 @@ What's more, unless your USB Flash Drive is set by the manufacturer to behave as
 == Do you plan to add Linux persistent data support (e.g. for Ubuntu)? ==
 
 '''No''' (unless I get a lot of free time on my hands, which is unlikely to happen).<br />
-Once you boot the OS, you should have everything you need to create some space for peristent data, so there's no real need for Rufus to do that.
+Once you boot the OS, you should have everything you need to create some space for persistent data, so there's no real need for Rufus to do that.
 
 == Do you plan to add commandline support? ==
 
@@ -316,7 +316,7 @@ As such, initially, I was planning to make Rufus opt-in always.
 However, I got requests from people redistributing Rufus NOT to prompt the user with regards to connecting to the internet, on account that some people would be confused by the question.
 
 How could I solve this dilemma then? Simple:
-If you look at [http://rufus.akeo.ie/downloads/] you'll see there are actually 2 versions of the latest Rufus version, one called <code>rufus_v#.#.#.exe</code> and the other called <code>rufus.exe</code>. They are essentially the same binary file (<code>rufus.exe</code> is actually just a symbolic link to the first one on the web server). However, when Rufus starts, it checks checks for the name of its executable, and if it finds that it is called "rufus.exe", it does not display the question on whether a user wants to check for update, and enables that check automatically.
+If you look at [http://rufus.akeo.ie/downloads/] you'll see there are actually 2 versions of the latest Rufus version, one called <code>rufus_v#.#.#.exe</code> and the other called <code>rufus.exe</code>. They are essentially the same binary file (<code>rufus.exe</code> is actually just a symbolic link to the first one on the web server). However, when Rufus starts, it checks for the name of its executable, and if it finds that it is called "rufus.exe", it does not display the question on whether a user wants to check for update, and enables that check automatically.
 
 On the other hand, if you launch <code>rufus_v#.#.#.exe</code> (or any version of Rufus that isn't named <code>rufus.exe</code>), you '''will''' be prompted on whether you want to enable the check for updates, in which case you have the option to disable it altogether, as well as find more information about the information we collect.
 
