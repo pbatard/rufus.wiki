@@ -45,7 +45,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Latvian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| Lithuanian || 1.0.16 || NEEDS UPDATE || '''Y'''
+| '''Lithuanian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | Macedonian || N/A || NO TRANSLATOR || N
 |-
