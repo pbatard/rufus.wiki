@@ -353,18 +353,6 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 = Flash drive creation and boot behaviour =
 
-== How can I use Rufus to boot FreeNAS? ==
-
-You need to go through an uncompressed image and use <code>DD</code> mode, as *BSD and derivatives ISOs are [https://github.com/pbatard/rufus/issues/244 less than friendly to boot from USB, compared to Linux].
-
-For instance, for FreeNAS 9.1.1, the procedure is as follows:
-* Download the ISO
-* Open it in a program like 7-zip
-* Extract the file <code>FreeNAS-x86.img.xz</code> from the ISO
-* Open the extracted <code>.img.xz</code> with 7-zip
-* Extract <code>FreeNAS-x86.img</code>
-* Set Rufus to use DD mode, and point it to that file 
-
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
 Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO format Rufus doesn't support are very custom and not used very much.
@@ -391,6 +379,13 @@ It may also happen later on during the ISO file extraction process, in which cas
 The reason is that USB 3.0 is '''''fast''''' and therefore very prone to cross-talk and interferences if the connection to the device is of poor quality, due to a bad cable/connector. When that happens, a temporary disconnection of the flash drive may occur, and because Rufus is usually faster to transfer data than the other tools, it will detect a problem.
 
 Since version 1.4.2, code has been added that attempts to retry the writing of the file if that happens to try to mitigate the problem, but if your USB 3.0 flash drive is not using a solid connection, you should try to take measures to avoid that.
+
+== I have problems trying to use Windows To Go ==
+
+* As of Rufus 2.0, Windows To Go is only available if you are running Rufus on Windows 8 or later. It is not available if you are running Rufus on Windows 7 or earlier (though you can create Windows To Go drives from Windows 7 ISOs if you run Rufus on Windows 8 or later).
+* To create your Windows To Go drive, you should '''always''' use a version of Windows that it at least the same version level as the version you are trying to create a To Go drive from. This means that, if you want to create a Windows 8.1 To Go drive, you should run Rufus on Windows 8.1 or Windows 10, or another more recent version of Windows. Trying to create a Windows 8.1 To Go drive from Windows 8.0, for instance, is '''unsupported''' and will likely produce some errors.
+* As long as Windows 10 has not been officially released, Windows 10 To Go is '''unsupported'''. Some people reported good success with the Windows 10 32 bit ISOs, but, even with the official Microsoft To Go creation tool running from Windows 10 Preview 2, I was never able to produce a working Windows 10 To Go x64 drive. This means that if you are trying to install Windows 10 To Go, and it doesn't work, '''you are on your own!'''.
+* For technical details on the Windows To Go implementation from Rufus, see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Windows_To_Go here].
 
 == I've used iso X, but after it boots, I'm encountering problem Y ==
 
