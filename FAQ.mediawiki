@@ -78,14 +78,14 @@ Entries that are not in bold are languages that either nobody volunteered to tra
 Depending on how much space all of these translations take (each one adds about 5 KB to the executable), as well as translator availability, I may add or remove some languages from this list. But for now, this is the current line up, and I will express my sincere thanks to all the people who volunteered so far!
 
 {|
-| '''[https://github.com/pbatard/rufus/commit/4b352fd8a4839ba421bae5be27c3fd7f2690aeee Arabic]'''
+| [https://github.com/pbatard/rufus/commit/4b352fd8a4839ba421bae5be27c3fd7f2690aeee Arabic]
 | '''[https://github.com/pbatard/rufus/commit/91315fa64b20557cfe7f40b398753621459582fa Bulgarian]'''
 | '''[https://github.com/pbatard/rufus/commit/642d797ff14ad1ce8efdca25f70d9d820beedc4e Chinese (Simplified)]'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
 | '''[https://github.com/pbatard/rufus/commit/a5f7e3177b266fd6b7a287d07a1b7c62827113c2 Croatian]'''
 | '''[https://github.com/pbatard/rufus/commit/087987a657065603ee9b102d8f5057d7c6d62388 Czech]'''
 |-
-| '''[https://github.com/pbatard/rufus/commit/abae44f198883f47f6aabf3511ecae5f750f1906 Danish]'''
+| [https://github.com/pbatard/rufus/commit/abae44f198883f47f6aabf3511ecae5f750f1906 Danish]
 | '''[https://github.com/pbatard/rufus/commit/28d3423c5c9978c92dcfa94b178f6151f5a4fb5a Dutch]'''
 | Estonian
 | '''[https://github.com/pbatard/rufus/commit/7f26aa38365821f6943b42d12933ada167dbe6d5 Finnish]'''
@@ -109,7 +109,7 @@ Depending on how much space all of these translations take (each one adds about 
 | Persian
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | '''[https://github.com/pbatard/rufus/commit/8202977066a76325b0833206d6684e421c5f2615 Portuguese (Brazil)]'''
-| '''[https://github.com/pbatard/rufus/commit/bac13ad9456e5376ba73b47f691e30580b269f9f Portuguese (Portugal)]'''
+| [https://github.com/pbatard/rufus/commit/bac13ad9456e5376ba73b47f691e30580b269f9f Portuguese (Portugal)]
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
 |-
