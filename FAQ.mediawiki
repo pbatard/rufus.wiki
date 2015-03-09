@@ -251,6 +251,14 @@ Detection issues are actually fairly common: if Rufus isn't able to complete a f
 
 If the above still isn't enough to convince you, then maybe the following will: Currently, Rufus is downloaded more than 1 million times every month, to format a very wide range of USB flash drives. Yet I receive extremely few reports from people believing that Rufus damaged their drive (less than 1 or 2 per month at worst, which means 1 or 2 for more than a million uses), and reports of such issues are [https://github.com/pbatard/rufus/issues?state=closed very public], so it's not like I could really hide them even if I wanted to!. This 1 or 2 in a million is pretty much what one expects from coincidental failure that would have happened regardless of whether someone was using Rufus or not. This should therefore be a good indication that Rufus '''is''' safe to use.
 
+== Antivirus X reports that Rufus contains malware! ==
+
+Unless a '''human employee''' from the company that makes Antivirus X actually confirmed it, I'm just going to ignore ''another false-positive report'' and point you to this entry without further explanation.
+
+The reason is, every single release of Rufus, one of the various Antivirus vendors (it's never the same) seem to find nothing better than to produce a false-positive for the latest Rufus executable, mostly because they don't seem to understand that some size-conscious C programmers would ever want to produce anything but malware on Windows. [https://github.com/pbatard/rufus/issues/433#issuecomment-71512694 This is getting exasperating] and I have much better things to do than to submit a release for '''proper''' analysis every other day, without getting even a simple apology from security people, when they confirm that the application is perfectly safe, and that the problem was with their trigger-happy analysis engine.
+
+This means that, if you want we to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''person''', working for a security vendor, that can confirm it! If not, I will just point you to this.
+
 == Rufus can't detect/format my drive and reports that it contains no media ==
 
 I'm afraid your device is most likely dead.
