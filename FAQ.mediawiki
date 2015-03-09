@@ -253,11 +253,11 @@ If the above still isn't enough to convince you, then maybe the following will: 
 
 == Antivirus X reports that Rufus contains malware! ==
 
-Unless a '''human employee''' from the company that makes Antivirus X actually confirmed it, I'm just going to ignore ''another false-positive report'' and point you to this entry without further explanation.
+Unless a '''human employee''' from the company that makes Antivirus X actually confirmed it, I'm just going to ignore ''yet another false-positive report'' and point you to this entry without further explanation.
 
-The reason is, every single release of Rufus, one of the various Antivirus vendors (it's never the same) seem to find nothing better than to produce a false-positive for the latest Rufus executable, mostly because they don't seem to understand that some size-conscious C programmers would ever want to produce anything but malware on Windows. [https://github.com/pbatard/rufus/issues/433#issuecomment-71512694 This is getting exasperating] and I have much better things to do than to submit a release for '''proper''' analysis every other day, without getting even a simple apology from security people, when they confirm that the application is perfectly safe, and that the problem was with their trigger-happy analysis engine.
+The reason for that is, every single release of Rufus, one of the various Antivirus vendors (it's never the same) seems to find nothing better than to produce a false-positive for the latest Rufus executable, mostly because they don't seem to understand that some size-conscious C programmers would ever want to produce anything but malware on Windows... [https://github.com/pbatard/rufus/issues/433#issuecomment-71512694 This is getting exasperating] and I have much better things to do than to submit a release for '''proper''' analysis every other day, without even getting an apology from security people, when they confirm that the application is perfectly safe, and that the problem was purely with their trigger-happy analysis engine.
 
-This means that, if you want we to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''person''', working for a security vendor, that can confirm it! If not, I will just point you to this.
+This means that, if you want me to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''human person''', working for your security solution, that actually confirms it and can provide technical details about the malware. If not, I will just point you to this and ignore your report.
 
 == Rufus can't detect/format my drive and reports that it contains no media ==
 
