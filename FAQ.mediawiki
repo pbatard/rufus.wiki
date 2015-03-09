@@ -122,7 +122,7 @@ Depending on how much space all of these translations take (each one adds about 
 |-
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
 | '''[https://github.com/pbatard/rufus/commit/93ab04455bd5d5c8f7f0ee98b5e1240b653fbd17 Ukrainian]'''
-| Vietnamese
+| '''[https://github.com/pbatard/rufus/commit/716dad8a8e61b607e7f81ebb235ae92b2160ba3d Vietnamese]'''
 |}
 
 == What about the languages that aren't listed above? ==
