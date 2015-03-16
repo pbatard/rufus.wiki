@@ -29,7 +29,7 @@ We may add image extraction support for Windows 7 later, but this adds a bit of 
 
 === Can I create a Windows To Go drive using a Windows 7 ISO? ===
 
-Yes.
+Yes. But as explained above, you will only be able to create a Windows 7 To Go drive in Rufus is you run it on Windows 8 or later.
 
 === What partition type and target should I use when creating a Windows To Go UFD ===
 
