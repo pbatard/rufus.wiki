@@ -21,7 +21,7 @@ Considering this, the size increase is actually quite minimal for the amount of 
 
 === Why do I need Windows 8 or later to create a Windows To Go drive? ===
 
-Unlike regular ISO &rarr; UFD creation, where one can just extract the ISO files, the creation of a Windows To Go drive requires the '''application''' of a Windows Image ('sources\install.wim'), which is a completely different process from a regular extraction. Because there is no Open Source library that does WIM image application, we are forced to use the WIM API from Microsoft.
+Unlike regular ISO &rarr; UFD creation, where one can just extract the ISO files, the creation of a Windows To Go drive requires the '''application''' of a Windows Image ('sources\install.wim'), which is a completely different process from a regular extraction. Because there is no small sized Open Source library that does WIM image application, we are forced to use the WIM API from Microsoft.
 
 However the Microsoft WIM API requires the `install.wim` image to be accessible '''as a regular file''' before it can process (we can't just point the WIM API to the ISO, or part of the ISO that contains the image), which means that, to be able to do that without having first to extract a ~4GB file to a temporary drive (and make sure it gets deleted when we're done with it), we need the capability to mount an ISO as virtual drive, which is something that only Windows 8 offers '''natively''' (and of course, there again, there are no Open Source solutions we can use to create a virtual drive). Since Windows 7 and earlier do not provide '''native''' ISO mount capabilities, we just can't support these OSes at this stage.
 
