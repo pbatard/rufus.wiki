@@ -307,9 +307,9 @@ Finally, remember that Rufus does provide some tooltips when you mouse over the 
 
 == Rufus cannot see my network shares ==
 
-This is because because it is a formatting utility, Rufus needs to run as Administrator, and your default network shares are only accessible as the regular user. You will see the same behaviour, for instance, if you run notepad as Administrator: if you try to access your network shares from an elevated <code>notepad.exe</code>, you will see that they are missing too.
+This is because, since it is a formatting utility, Rufus needs to run with administrative credentials, and your regular network shares are only accessible from applications that run under your regular user credentials. You will see the exact same behaviour, for instance, if you try to run notepad as Administrator. If you do that, and try to access a text file that resides on one of your usual network shares, you will find that they are missing too.
 
-Unfortunately, this is not something that can be worked around easily, so if you want to access files that are on a shared drive from Rufus, you will either have to ensure that this shared drive is also accessible for the Administrator user, or copy the files you want to access to a local drive.
+Unfortunately, this is not something that can be worked around easily, so if you want to access files residing on a shared drive, you will either have to ensure that this drive is also accessible (mounted) for the Administrator user, or copy the files you want to access to a local drive.
 
 == Why does Rufus need elevated privileges to run? ==
 
