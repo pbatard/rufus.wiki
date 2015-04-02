@@ -32,7 +32,7 @@ Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free So
 
 As of 2015.02.01 (and regardless of new releases), Rufus gets downloaded more than 1 million times each month. To put that in perspective, that's a little more than 30,000 downloads per day... or quite a few more daily downloads than [https://minecraft.net/stats Minecraft]. ;). 
 
-All in all, I estimate that, ever Rufus was first released in 2012, it has been used by at least 10 million people.
+All in all, I estimate that, ever since Rufus was first released in 2012, it has been used by at least 10 million people.
 
 == I contacted you some time ago, but you never replied - why? ==
 
