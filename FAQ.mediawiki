@@ -430,7 +430,9 @@ To work around this:
 # Type <tt>D</tt> then <tt>L</tt> to delete the partition you just created. You will now end up with the following:<br/>[[images/xp_c_drive_3.png|none|frame|no partition, no letter assigned to USB]]
 # Proceed with the standard XP installation. The installer will now be able to use ''C:'' as the target drive. 
 
-=== openSUSE installation issues ===
+=== openSUSE issues ===
+
+==== Installation media issues ====
 
 When starting the installation of openSUSE, you may get the error:
 <pre>
@@ -444,6 +446,14 @@ History:
 Try again?
 </pre>
 If that is the case, you should answer <tt>Yes</tt> and on the ''YaST2'' prompt that appears and enter <tt>/media.1</tt> in the '''Directory''' field (you can leave the '''Repository Name''' field empty). Then you should be able to proceed with the installation.
+
+==== Live media issues ====
+
+Note: This also affects openSuse Live derivatives such as Mandriva or Gnome.
+
+Because the openSuse Live media detection process is [[https://github.com/pbatard/rufus/issues/478#issuecomment-87504806 incompatible with a FAT filesystem]], it is not possible for Rufus to convert openSuse based live media to bootable USB using its regular method.
+
+If the ISO was created as hybrid, you may however be able to create a bootable USB image by disabling ISO suppport (<code>Alt-I</code>) and using <code>DD-Image</code> mode.
 
 == How can I remove the "Press any key to boot from USB" prompt? ==
 
