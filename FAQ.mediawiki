@@ -451,7 +451,7 @@ If that is the case, you should answer <tt>Yes</tt> and on the ''YaST2'' prompt 
 
 Note: This also affects openSuse Live derivatives such as Mandriva or Gnome.
 
-Because the openSuse Live media detection process is [[https://github.com/pbatard/rufus/issues/478#issuecomment-87504806 incompatible with a FAT filesystem]], it is not possible for Rufus to convert openSuse based live media to bootable USB using its regular method.
+Because the openSuse Live media detection process is [https://github.com/pbatard/rufus/issues/478#issuecomment-87504806 incompatible with a FAT filesystem], it is not possible for Rufus to convert openSuse based live media to bootable USB using its regular method.
 
 If the ISO was created as hybrid, you may however be able to create a bootable USB image by disabling ISO suppport (<code>Alt-I</code>) and using <code>DD-Image</code> mode.
 
