@@ -26,7 +26,7 @@ Heck, even '''I''' would not pay $0.99/€0.99 for this, despite being accuratel
 
 So, even if I could try to cash in on the success of Rufus, I see it better to try to benefit millions of users, by providing a free application, instead of just a few thousands with a paid one.
 
-Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free Software] (which is a very deliberate choice as Rufus would not be as good as it is if it was closed source, due to its ability to [http://www.ridgecrop.demon.co.uk/index.htm?fat32format.htm leverage] [http://e2fsprogs.sourceforge.net the] [http://www.freedos.org/ great] [http://www.syslinux.org/wiki/index.php/The_Syslinux_Project work] [http://ms-sys.sourceforge.net/ of] [http://www.gnu.org/software/libcdio/ others]!), anybody could recompile and distribute the same version free of charge. So I don't see much of any other choice, than providing it for free.
+Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free Software] (which is a very deliberate choice as Rufus would not be as good as it is if it was closed source, due to its ability to [http://www.ridgecrop.demon.co.uk/index.htm?fat32format.htm leverage] [http://e2fsprogs.sourceforge.net the] [http://www.freedos.org/ great] [http://www.syslinux.org/wiki/index.php/The_Syslinux_Project work] [http://ms-sys.sourceforge.net/ of] [http://www.gnu.org/software/libcdio/ others]!), anybody could recompile and distribute the same version free of charge.
 
 == How many people use Rufus? ==
 
