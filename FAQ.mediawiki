@@ -106,7 +106,7 @@ Depending on how much space all of these translations take (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | '''[https://github.com/pbatard/rufus/commit/8202977066a76325b0833206d6684e421c5f2615 Portuguese (Brazil)]'''
 |-
-| [https://github.com/pbatard/rufus/commit/bac13ad9456e5376ba73b47f691e30580b269f9f Portuguese (Portugal)]
+| '''[https://github.com/pbatard/rufus/commit/bac13ad9456e5376ba73b47f691e30580b269f9f Portuguese (Portugal)]'''
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
 | '''[https://github.com/pbatard/rufus/commit/4f513e85fd65e726452c85b0223b29723d0eb589 Slovak]'''
