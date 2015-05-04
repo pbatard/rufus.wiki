@@ -55,7 +55,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Portuguese (Brazil)''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| '''Portuguese (Portugal)''' || '''1.0.17''' || ''Up to date''' || N
+| '''Portuguese (Portugal)''' || '''1.0.17''' || '''Up to date''' || N
 |-
 | '''Romanian''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
