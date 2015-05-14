@@ -477,7 +477,7 @@ Especially, the Windows 8 installation ISOs, that support both EFI and BIOS boot
 
 This is done to avoid confusion, as it can be difficult for non expert users to know whether they actually booted in EFI or BIOS mode, when an USB Flash Drive can be booted in both modes, and installation is meant to be a one-off operation, targeting a very specific machine and boot mode. You probably don't want to go through a full Windows installation, only to realize that it was installed in BIOS mode, when you really wanted it installed in EFI mode.
 
-By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode that was used for installation.
+By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode was used for installation.
 
 Note that this does not apply for Windows To Go, and that you can also enable dual EFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see below) with Rufus 2.0 or higher.
 
