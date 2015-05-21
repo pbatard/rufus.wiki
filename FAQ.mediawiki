@@ -524,6 +524,7 @@ If you want some more insight about what Rufus does when it checks for updates, 
 
 If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, for instance, by preventing operations that are 100% legitimate, such as writing an <code>autorun.inf</code> file or by latching onto an USB drive and preventing the exclusive access that Rufus requires for partitioning and formatting.<br />
 Thus, if you want to use Rufus, I would advise using an alternative from the items listed below:
+* [http://event.asus.com/mb/2010/The_Best_USB3_Experience/The_UASP_For_USB3.0.htm ASUS USB 3.0 Boost], when "Turbo Mode" is enabled
 * [https://www.piriform.com/defraggler Defraggler]
 * [http://www.genie9.com/business/genie_timeline_pro/overview.aspx Genie Timeline Backup Pro]
 * [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
