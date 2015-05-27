@@ -138,7 +138,7 @@ If you are an advanced user, you can of course use the log to find additional in
 == Does Rufus support NTFS compression? ==
 
 '''Yes''' (but not officially)<br />
-The truth is, very few people actually need this feature, and figuring out if the target drive has a chance to fit all the content from an ISO is a massive headache. Also having to explain to users, who might not be as tech-savvy as the few people who have requested the feature what NTFS compression means and why it isn't a silver bullet when it comes to trying to cram more content on a flash drive would take away time from the development of other features. Moreover, with Rufus supporting EFI boot from NTFS partitions (for platforms that support it), and UEFI NTFS drivers unlikely to support compression, I would also have to explain why this can't be used. 
+The truth is, very few people actually need this feature, and figuring out if the target drive has a chance to fit all the content from an ISO is a massive headache. Also having to explain to users, who might not be as tech-savvy as the few people who have requested the feature what NTFS compression means and why it isn't a silver bullet when it comes to trying to cram more content on a flash drive would take away time from the development of other features. Moreover, with Rufus supporting UEFI boot from NTFS partitions (for platforms that support it), and UEFI NTFS drivers unlikely to support compression, I would also have to explain why this can't be used. 
 
 With millions of users of Rufus, even if only a small percentage inquires about it, this is something I would rather avoid. This is why, while NTFS compression was added as a [[FAQ#Power_keysCheat_modes|cheat mode]] in version 1.4.4, it is 100% '''unsupported''', which means that if you run into any issue while using it, or have questions, or request any improvement to the feature, I will just ignore you (and point you to this entry).
 
@@ -393,7 +393,7 @@ Since version 1.4.2, code has been added that attempts to retry the writing of t
 
 ''The short answer'': If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
 
-''The long answer'': As you can expect, there are plenty of ISOs, with plenty of different boot processes out there (If only all ISOs actually booted the same way! There's El Torito with emulation, Syslinux, NTLDR, bootmgr, EFI, etc, and they are all '''completely''' different to setup), and once boot has been achieved, there's nothing guaranteeing that whatever application has been booted (OS installer, live/recovery system, utility...) will actually work with an USB drive. If an application was designed to boot from optical media, it may very well still try to access subsequent files from optical media and completely ignore what is present on USB.
+''The long answer'': As you can expect, there are plenty of ISOs, with plenty of different boot processes out there (If only all ISOs actually booted the same way! There's El Torito with emulation, Syslinux, NTLDR, bootmgr, UEFI, etc, and they are all '''completely''' different to set up), and once boot has been achieved, there's nothing guaranteeing that whatever application has been booted (OS installer, live/recovery system, utility...) will actually work with an USB drive. If an application was designed to boot from optical media, it may very well still try to access subsequent files from optical media and completely ignore what is present on USB.
 
 As you can understand, there are way too many bootable ISOs out there for me to become familiar with each one, and tell you how to make the one you are trying to use work... if it can work at all.<br />
 Once the application has booted, you should really take it with the developers or the community of users of that application, if you want to get help, as they will be much more suited to provide it.
@@ -469,19 +469,19 @@ Now, there may be some cases where you still want to disable that prompt, and en
 # Click on the arrow to display the advanced options.
 # Uncheck the checkbox for "Use Rufus MBR with BIOS ID:", which should have been checked by default.
 
-== Why doesn't Rufus create a Windows installation USB that can be booted in both BIOS and EFI mode? ==
+== Why doesn't Rufus create a Windows installation USB that can be booted in both BIOS and UEFI mode? ==
 
-If you are using a Windows ISO that can be dual booted in EFI or BIOS mode, you may find that the USB created by Rufus does not preserve the dual EFI+BIOS boot feature.
+If you are using a Windows ISO that can be dual booted in UEFI or BIOS mode, you may find that the USB created by Rufus does not preserve the dual UEFI+BIOS boot feature.
 
-Especially, the Windows 8 installation ISOs, that support both EFI and BIOS boot, will be converted to either one or the other mode, depending on the option you selected under ''Partition scheme and target type'': If you select the first option (''MBR partition scheme for BIOS or UEFI computer''), the USB will be bootable in BIOS-mode only (even on UEFI systems), and if you select any of the other options, the USB will be bootable in EFI mode only (and not bootable on a BIOS system at all).
+Especially, the Windows 8 installation ISOs, that support both UEFI and BIOS boot, will be converted to either one or the other mode, depending on the option you selected under ''Partition scheme and target type'': If you select the first option (''MBR partition scheme for BIOS or UEFI computer''), the USB will be bootable in BIOS-mode only (even on UEFI systems), and if you select any of the other options, the USB will be bootable in UEFI mode only (and not bootable on a BIOS system at all).
 
-This is done to avoid confusion, as it can be difficult for non expert users to know whether they actually booted in EFI or BIOS mode, when an USB Flash Drive can be booted in both modes, and installation is meant to be a one-off operation, targeting a very specific machine and boot mode. You probably don't want to go through a full Windows installation, only to realize that it was installed in BIOS mode, when you really wanted it installed in EFI mode.
+This is done to avoid confusion, as it can be difficult for non expert users to know whether they actually booted in UEFI or BIOS mode, when an USB Flash Drive can be booted in both modes, and installation is meant to be a one-off operation, targeting a very specific machine and boot mode. You probably don't want to go through a full Windows installation, only to realize that it was installed in BIOS mode, when you really wanted it installed in UEFI mode.
 
 By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode was used.
 
-Note that this does not apply for Windows To Go, and that you can also enable dual EFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see below) with Rufus 2.0 or higher.
+Note that this does not apply for Windows To Go, and that you can also enable dual UEFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see below) with Rufus 2.0 or higher.
 
-== I used an EFI bootable ISO based on grub, but all I get is the grub prompt ==
+== I used an UEFI bootable ISO based on grub, but all I get is the grub prompt ==
 
 This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
 
@@ -494,8 +494,10 @@ In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>
 You can display advanced options by clicking on the white arrow near ''Format Options''.
 
 Then by, selecting the relevant option in the ''Create a bootable disk'' dropdown, this mode also gives you the ability to install:
-* a '''blank''' Syslinux v4 or v5 bootloader
+* a '''blank''' Syslinux bootloader
+* a '''blank''' Grub/Grub4DOS bootloader
 * a '''blank''' ReactOS bootloader (<code>freeldr</code>)
+* a '''blank''' UEFI:NTFS bootloader
 
 Of course, since all of the above does is install the boot records, you will still have to manually provide the relevant configuration files and additional binaries.
 
