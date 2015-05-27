@@ -334,12 +334,6 @@ If by any chance you downloaded <code>rufus.exe</code> (or accepted the prompt w
 # Go to ''About'' &rarr; ''Updates'' and set the ''Check for updates:'' dropdown to disabled
 # Press <code>Alt-R</code> in Rufus: You should get a message that states <code>Application registry keys successfully deleted</code> (since we need to write some information in the registry for the update check as well). Then if you exit Rufus and launch it again (as long as you are not launching <code>rufus.exe</code> but <code>rufus#something.exe</code>), you will see the initial opt-in prompt and have an opportunity to refuse. 
 
-== There was a new release of Rufus, but the update check didn't pick it up. Why? ==
-
-This is because I tend to wait between a few hours to a full day, between the time I publish a new release on the web site and the time I make it available for auto-updates.
-
-The reason I do that is that, if there is an obvious problem with a release, I expect people who download from the website to let me know right away, and this gives me a chance to fix it while ensuring that auto-update subscribers always fetch a version that has been tried and tested as much as possible. 
-
 == Does Rufus create/modify registry keys? ==
 
 '''Yes'''<br />
