@@ -19,7 +19,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Danish''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
-| '''Dutch''' || '''1.0.16''' || '''Up to date''' || '''Y'''
+| '''Dutch''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
 | '''Finnish''' || '''1.0.17''' || '''Up to date''' || '''Y'''
 |-
