@@ -65,7 +65,7 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 The table below lists the languages that are intended to be natively supported by Rufus.
 
-The current plan is to embed the translation of what '''I''' (and [http://msdn.microsoft.com/en-us/goglobal/ff678782.aspx '''others''']) consider the 35 or so most prevalent languages into a single version of Rufus. Those are basically the languages from the extra language packs users of Windows 7 Ultimate can install.
+The current plan is to embed the translation of what '''I''' (and [https://www.microsoft.com/en-us/windows/windows-10-specifications '''others'''] - see the end of that link) consider the 35 or so most prevalent languages into a single version of Rufus. Those are basically the languages from the extra language packs users of Windows 7 Ultimate can install.
 
 Entries in bold & blue have already been integrated and are available in the current version (or will be available in the next version).
 
@@ -85,39 +85,41 @@ Depending on how much space all of these translations take (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/087987a657065603ee9b102d8f5057d7c6d62388 Czech]'''
 | '''[https://github.com/pbatard/rufus/commit/abae44f198883f47f6aabf3511ecae5f750f1906 Danish]'''
 | '''[https://github.com/pbatard/rufus/commit/28d3423c5c9978c92dcfa94b178f6151f5a4fb5a Dutch]'''
+| Estonian
 | '''[https://github.com/pbatard/rufus/commit/7f26aa38365821f6943b42d12933ada167dbe6d5 Finnish]'''
-| '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]'''
 |-
+| '''[https://github.com/pbatard/rufus/commit/df067274165d54bc6c55534b3b57ef72789db089 French]'''
 | '''[https://github.com/pbatard/rufus/commit/3f2424d371f158db9557d5df0bb7b8d88ef88146 German]'''
 | '''[https://github.com/pbatard/rufus/commit/acac7504f3affc4d7d388b4b26f084aa43cc7c23 Greek]'''
 | Hebrew
 | '''[https://github.com/pbatard/rufus/commit/39c6d4e1a78ce866600412e2f5dacb72e6ca2697 Hungarian]'''
-| '''[https://github.com/pbatard/rufus/commit/dea4d4e7cd618106dcaf87588cec4c458712b9c5 Indonesian]'''
 |-
+| '''[https://github.com/pbatard/rufus/commit/dea4d4e7cd618106dcaf87588cec4c458712b9c5 Indonesian]'''
 | '''[https://github.com/pbatard/rufus/commit/803fe30709e9d46aa6dad7457279500f6dab2975 Italian]'''
 | '''[https://github.com/pbatard/rufus/commit/e501c0d56b4d2c65cd9e6bdc25dc91c29d9e52b8 Japanese]'''
 | '''[https://github.com/pbatard/rufus/commit/f49aa8627fa6338146e38012f00507632ce7bcdf Korean]'''
 | '''[https://github.com/pbatard/rufus/commit/ffc9a4e80a407daa5a7a63903d0695d11648e64b Latvian]'''
-| '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 |-
+| '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 | '''[https://github.com/pbatard/rufus/commit/1f5fc8ab332925562b69e1cec19efc00475b9542 Malay]'''
 | '''[https://github.com/pbatard/rufus/commit/0440e1fb3d88c218ed50df02727b6a89715910bf Norwegian]'''
 | Persian
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
-| '''[https://github.com/pbatard/rufus/commit/8202977066a76325b0833206d6684e421c5f2615 Portuguese (Brazil)]'''
 |-
+| '''[https://github.com/pbatard/rufus/commit/8202977066a76325b0833206d6684e421c5f2615 Portuguese (Brazil)]'''
 | '''[https://github.com/pbatard/rufus/commit/bac13ad9456e5376ba73b47f691e30580b269f9f Portuguese (Portugal)]'''
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
-| '''[https://github.com/pbatard/rufus/commit/4f513e85fd65e726452c85b0223b29723d0eb589 Slovak]'''
-| '''[https://github.com/pbatard/rufus/commit/858f141d563d5dc4720a2167525f700f680ec870 Slovene]'''
+| Serbian (Latin)
 |-
+| '''[https://github.com/pbatard/rufus/commit/4f513e85fd65e726452c85b0223b29723d0eb589 Slovak]'''
+| '''[https://github.com/pbatard/rufus/commit/858f141d563d5dc4720a2167525f700f680ec870 Slovenian]'''
 | '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
 | '''[https://github.com/pbatard/rufus/commit/1c8f57a4e7555117fe5f22850695b2788f0592a2 Swedish]'''
 | Thai
+|-
 | '''[https://github.com/pbatard/rufus/commit/434bae895484b37d7bdde24903465caffc99d8d9 Turkish]'''
 | '''[https://github.com/pbatard/rufus/commit/93ab04455bd5d5c8f7f0ee98b5e1240b653fbd17 Ukrainian]'''
-|-
 | '''[https://github.com/pbatard/rufus/commit/716dad8a8e61b607e7f81ebb235ae92b2160ba3d Vietnamese]'''
 |}
 
