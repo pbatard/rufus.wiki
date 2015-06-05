@@ -249,14 +249,6 @@ Detection issues are actually fairly common: if Rufus isn't able to complete a f
 
 If the above still isn't enough to convince you, then maybe the following will: Currently, Rufus is downloaded more than 1 million times every month, to format a very wide range of USB flash drives. Yet I receive extremely few reports from people believing that Rufus damaged their drive (less than 1 or 2 per month at worst, which means 1 or 2 for more than a million uses), and reports of such issues are [https://github.com/pbatard/rufus/issues?state=closed very public], so it's not like I could really hide them even if I wanted to!. This 1 or 2 in a million is pretty much what one expects from coincidental failure that would have happened regardless of whether someone was using Rufus or not. This should therefore be a good indication that Rufus '''is''' safe to use.
 
-== Antivirus X reports that Rufus contains malware! ==
-
-Unless a '''human employee''' from the company that makes Antivirus X actually confirmed it, I'm just going to ignore ''yet another false-positive report'' and point you to this entry without further explanation.
-
-The reason for that is, every single release of Rufus, one of the various Antivirus vendors (it's never the same) seems to find nothing better than to produce a false-positive for the latest Rufus executable, mostly because they don't seem to understand that some size-conscious C programmers would ever want to produce anything but malware on Windows... [https://github.com/pbatard/rufus/issues/433#issuecomment-71512694 This is getting exasperating] and I have much better things to do than to submit a release for '''proper''' analysis every other day, without even getting an apology from security people, when they confirm that the application is perfectly safe, and that the problem was purely with their trigger-happy analysis engine.
-
-This means that, if you want me to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''human person''', working for your security solution, that actually confirms it and can provide technical details about the malware. If not, I will just point you to this and ignore your report.
-
 == Rufus can't detect/format my drive and reports that it contains no media ==
 
 I'm afraid your device is most likely dead.
@@ -266,6 +258,14 @@ The way an USB drive dies is usually that the flash memory gives out (because it
 In the Rufus log, this will usually produce the message: ''Device eliminated because it appears to contain no media''.
 
 If you see that message, it's probably time to purchase a new USB flash drive, because it is very unlikely that you will be able to use this one again. And, no, Rufus did not have anything to do with destroying your drive. Flash memory does have a very limited life, and things with a limited life tend to fail as you use them. See also the previous entry.
+
+== Antivirus X reports that Rufus contains malware! ==
+
+Unless a '''human employee''' from the company that makes Antivirus X actually confirmed it, I'm just going to ignore ''yet another false-positive report'' and point you to this entry without further explanation.
+
+The reason for that is, every single release of Rufus, one of the various Antivirus vendors (it's never the same) seems to find nothing better than to produce a false-positive for the latest Rufus executable, mostly because they don't seem to understand that some size-conscious C programmers would ever want to produce anything but malware on Windows... [https://github.com/pbatard/rufus/issues/433#issuecomment-71512694 This is getting exasperating] and I have much better things to do than to submit a release for '''proper''' analysis every other day, without even getting an apology from security people, when they confirm that the application is perfectly safe, and that the problem was purely with their trigger-happy analysis engine.
+
+This means that, if you want me to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''human person''', working for your security solution, that actually confirms it and can provide technical details about the malware. If not, I will just point you to this and ignore your report.
 
 == Does Rufus delete all partitions/volumes when it formats a drive? ==
 
