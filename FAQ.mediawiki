@@ -3,15 +3,15 @@
 == Who are you? Who or what is Akeo? ==
 
 I'm an unaffiliated Software Developer who is also a [http://www.fsf.org/about/what-is-free-software Free Software] enthusiast and a contributor to various Open Source projects.<br />
-'''''Akeo''''' is the name of my company, but it's really just a one-man operation that I conduct in my spare time, so please don't expect it to have the same level of resources as Microsoft, Google or Apple when it comes to development or support...<br/>
+'''''Akeo''''' is the name of my company, but it's really just a one-man operation that I conduct in my spare time, so please don't expect it to have the same level of resources as Microsoft, Google or Apple when it comes to development and support...<br/>
 <sub>Oh, and incidentally, '''''Akeo''''' is the name of a small [http://en.wikipedia.org/wiki/Lough lough] that's only visible from the top of [http://en.wikipedia.org/wiki/Muckish Muckish], but you don't really care about that, do you?...</sub>
 
 == Why isn't Rufus development faster? ==
 
 A few reasons:
-# I have a regular 9 to 5 job, in company other than ''Akeo'', so all of my public software development activities have to occur in my '''limited spare time'''.
+# I have a regular 9 to 5 job, in a company other than ''Akeo'', so all of my public software development activities have to occur in my '''limited spare time'''.
 # Rufus is only '''one''' of the [http://libusb.info many] [http://libwdi.akeo.ie/ Open] [http://code.google.com/p/akeo/ Source] [https://github.com/pbatard/efifs projects] in which I try to participate.
-# See [https://github.com/pbatard/libwdi/wiki/Backlog here].
+# Because of its popularity, I do spend quite a lot of time having to answer e-mail queries or looking after the [https://github.com/pbatard/rufus/issues issue tracker]. This takes time away from development.
 
 == Why did you create Rufus? ==
 
@@ -30,9 +30,9 @@ Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free So
 
 == How many people use Rufus? ==
 
-As of 2015.02.01 (and regardless of new releases), Rufus gets downloaded more than 1 million times each month. To put that in perspective, that's a little more than 30,000 downloads per day... or quite a few more daily downloads than [https://minecraft.net/stats Minecraft]. ;). 
+As of 2015.09.01, Rufus gets downloaded close to 2 million times every month (!). To put that in perspective, that's quite a few more downloads per day than, say, something like [https://minecraft.net/stats Minecraft]. ;). 
 
-All in all, I estimate that, ever since Rufus was first released in 2012, it has been used by at least 10 million people.
+All in all, I estimate that, ever since Rufus was first released in 2012 it has been used by more than 20 million people, and counting...
 
 == I contacted you some time ago, but you never replied - why? ==
 
@@ -43,9 +43,9 @@ If you think I have been forgetting about your mail, you can always wait a littl
 
 That's because you didn't provide a '''full log''' and without it, I don't have enough information to help you out.
 
-Rufus was designed to be very verbose about reporting issues, through its prominent Log button. Therefore, I will kindly request that you use the log facility if you encounter any issue, because, short of sitting in front of your computer and being able to interact with it, that's really the only way I can figure out what's going on. 
+Rufus was designed to be very verbose about issues, through its prominent Log button. Therefore, I will kindly request that you use the log facility if you encounter any issue, because, short of sitting in front of your computer and being able to interact with the application, that's the only I'll have a chance to figure out what's going on. 
 
-To produce a log, just click on the 'Log' button, then perform the problematic operation (e.g. insert your drive if it isn't detected, start a format operation with the ISO that is causing an issue, etc.) and click the 'Save Log' button. Then attach the '''FULL''' log with the report of your issue. Please do not be tempted to simply copy/paste the few lines from the log that ''look'' relevant to you, as you are likely to remove information that I need, such as which version of the OS you are running, what type of ISO was used, and so on.
+To produce a log, just click on the 'Log' button, then perform the problematic operation (e.g. insert your drive if it isn't detected, start a format operation with the ISO that is causing an issue, etc.) and click the 'Save Log' button. Then attach the '''FULL''' log with the report of your issue. Please do not be tempted to simply copy/paste the few lines from the log that ''look'' relevant to you, as I can guarantee that you will remove very important information, such as which version of the OS you are running, what type of ISO was used, and so on.
 
 So, unless you provide a log that is comprehensive enough for me to help you out, I will just point you to this FAQ entry, without any other form of explanation.
 
@@ -73,7 +73,7 @@ Entries in bold & black are languages that somebody volunteered to translate and
 
 Entries that are not in bold are languages that either nobody volunteered to translate or that a previous volunteer decided to drop (unfortunately, it does happen). If you think you can translate Rufus in one of these languages, I am '''very''' interested in hearing from you! Please see the [[Localization|localization guide]] if you think you might be interested, to find out what translating Rufus will require from you.
 
-Depending on how much space all of these translations take (each one adds about 5 KB to the executable), as well as translator availability, I may add or remove some languages from this list. But for now, this is the current line up, and I will express my sincere thanks to all the people who volunteered so far!
+Depending on how much space all of these translations take (each one adds about 5 KB to the executable), as well as translator availability, I may add or remove some languages from this list. But for now, this is the current line up, and I can only express my sincere thanks to all the people who contributed to all of these translations!
 
 {|
 | '''[https://github.com/pbatard/rufus/commit/4b352fd8a4839ba421bae5be27c3fd7f2690aeee Arabic]'''
@@ -125,9 +125,9 @@ Depending on how much space all of these translations take (each one adds about 
 
 == What about the languages that aren't listed above? ==
 
-As opposed to being natively included in the standard application, languages that aren't listed in the table above will be supported by an external file. But I haven't added that feature to Rufus yet, and it will probably be another few months before support for external localization file(s) is added. Until then, while I appreciate the interest, I cannot accept translations for languages that aren't in the table above.
+While I originally planned to support languages that aren't listed above through downloadable additional 'loc' files, due to the need of keeping translations up to date, as well as the time and effort it requires, I have decided that multiplying language support beyond the ones above wasn't in the best interest of anybody (as it would take precious time away from fixing issues or adding new features).
 
-So I will ask you to please be patient. Once I am ready to accept extra translations, I will let everybody know!
+This doesn't mean that you can not create and provide your own 'rufus.loc', for additional languages. Just that, if you do, you will have to handle the distribution and support of these '''unofficial''' files yourself.
 
 == Why aren't log messages translated? ==
 
@@ -174,7 +174,11 @@ If you need the ability to run multiple ISOs or bootable entities from the same 
 
 If, on the other hand, you think you need a utility to setup multiboot for you, then I would have to say that you're probably better off keeping away from sysadmin stuff, and stick to a single boot USB drive instead, while switching/recreating the drive when needed.
 
-Now, if you really insist on using Rufus as base for multiboot, you might be interested in [http://www.rmprepusb.com/tutorials/rufus this tutorial from our friends at RMPrepUSB]... or you might as well use [http://www.rmprepusb.com/home/what-you-can-do-with-rmprepusb RMPrepUSB] altogether, as it's probably what you're really looking for.
+Also, and please mark my words, I can '''guarantee''' that you will spend '''a lot more time''' trying to maintain a multiboot USB, by adding/removing new/obsolete images onto it and tweaking settings to ensure that everything works fine together, than you will spend simply recreating that USB for the image you actually need. With a decent USB Flash Drive connected to an USB 3.0, creating a bootable drive tends to take about 2-3 minutes (during which you can do something else as you don't need to be actively involved). Therefore, whether you like it or not, by not trying to provide multiboot, and make you waste '''HOURS''' on fine tuning your multiboot setup, '''Rufus is actually trying to save you time!'''.
+
+But hey, since I'm really getting a lot of flak about this, feel free to tell me how arrogant I am for declining to provide you with the feature you want, in an application I'm not being paid to develop for, and which you got absolutely for free! After all, I've only been spending '''the best part of 3 years''' dealing with making USBs bootable, and repeatedly coming up with [https://github.com/pbatard/uefi-ntfs innovative] and [https://github.com/pbatard/rufus/tree/master/res/mbr advanced] ways to make things work smoothly, which provided me with a lot of insight on how things can and will go wrong if you try to cram everything and anything into a single place...
+
+Then again, if you really insist on using Rufus as base for multiboot, you might be interested in [http://www.rmprepusb.com/tutorials/rufus this tutorial from our friends at RMPrepUSB]... or you might as well use [http://www.rmprepusb.com/home/what-you-can-do-with-rmprepusb RMPrepUSB] altogether, as it's probably what you're really looking for.
 
 == Do you plan to add multiple partition support? ==
 
