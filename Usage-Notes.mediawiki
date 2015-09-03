@@ -25,8 +25,6 @@ Unlike regular ISO &rarr; UFD creation, where one can just extract the ISO files
 
 However the Microsoft WIM API requires the <code>install.wim</code> image to be accessible '''as a regular file''' before it can process (we can't just point the WIM API to the ISO, or part of the ISO that contains the image), which means that, to be able to do that without having first to extract a ~4GB file to a temporary drive (and make sure it gets deleted when we're done with it), we need the capability to mount an ISO as virtual drive, which is something that only Windows 8 offers '''natively''' (and of course, there again, there are no Open Source solutions we can use to create a virtual drive). Since Windows 7 and earlier do not provide '''native''' ISO mount capabilities, we just can't support these OSes at this stage.
 
-We may add image extraction support for Windows 7 later, but this adds a bit of complexity (creating a 4GB file out of the blue might not suit to well with users who are already low on space), as well as extended delays on a process that is already very time consuming.
-
 === Can I create a Windows To Go drive using a Windows 7 ISO? ===
 
 Yes. But as explained above, you will only be able to create a Windows 7 To Go drive in Rufus is you run it on Windows 8 or later.
