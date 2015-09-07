@@ -479,7 +479,7 @@ This is done to avoid confusion, as it can be difficult for non expert users to 
 
 By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode was used.
 
-Note that this does not apply for Windows To Go, and that you can also enable dual UEFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see below) with Rufus 2.0 or higher.
+Note that this does not apply for Windows To Go, and that you can also enable dual UEFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see [[FAQ#Power_keysCheat_modes|below]]) with Rufus 2.0 or higher.
 
 == I used an UEFI bootable ISO based on grub, but all I get is the grub prompt ==
 
