@@ -15,7 +15,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Croatian''' || 1.0.17 || needs update || '''Y'''
 |-
-| '''Czech''' || 1.0.17 || needs update || '''Y'''
+| '''Czech''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
 | '''Danish''' || 1.0.17 || needs update || '''Y'''
 |-
@@ -71,7 +71,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | Thai || N/A || NO TRANSLATOR || N
 |-
-| '''Turkish''' || 1.0.17 || needs update || '''Y'''
+| '''Turkish''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
 | '''Ukrainian''' || 1.0.17 || needs update || '''Y'''
 |-
