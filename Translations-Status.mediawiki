@@ -25,7 +25,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''French''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
-| '''German''' || 1.0.17 || needs update || '''Y'''
+| '''German''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
 | '''Greek''' || 1.0.17 || needs update || '''Y'''
 |-
