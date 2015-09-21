@@ -39,7 +39,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Japanese''' || 1.0.17 || needs update || '''Y'''
 |-
-| '''Korean''' || 1.0.17 || needs update || '''Y'''
+| '''Korean''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
 | '''Latvian''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
