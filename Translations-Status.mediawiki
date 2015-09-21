@@ -49,7 +49,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Norwegian''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
-| Persian || N/A || NO TRANSLATOR || '''Y'''
+| Persian || N/A || (in progress) || '''Y'''
 |-
 | '''Polish''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
