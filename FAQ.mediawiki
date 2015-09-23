@@ -398,6 +398,21 @@ Since version 1.4.2, code has been added that attempts to retry the writing of t
 As you can understand, there are way too many bootable ISOs out there for me to become familiar with each one, and tell you how to make the one you are trying to use work... if it can work at all.<br />
 Once the application has booted, you should really take it with the developers or the community of users of that application, if you want to get help, as they will be much more suited to provide it.
 
+=== "Setup was unable to create a new system partition or locate an existing system partition" when installing Windows 7 or later ===
+
+This seems to happen only with '''some''' USB Flash Drives on some platforms, for reasons that only Microsoft knows.
+
+Here is what you should do to work around this issue:
+
+# Remove all partitions on the drive (no need to launch <code>diskpart</code> as some suggest, you can just use the partition selection screen)
+# Unplug the USB drive.
+# Click ''Next''. You will get the error:<br/><code>Windows is unable to install to the selected location. Error: 0x80300001.</code>
+# Replug the USB drive.
+# Click ''Refresh''.
+# Click ''Next''.
+
+The installation should now proceed as expected.
+
 === Windows XP installation issues ===
 
 '''IMPORTANT''' Ever since Microsoft retired Windows XP in April 2014, all request to help with XP installation will be left unanswered (outside of a link to this entry). Also please note that XP 64 bit is '''NOT''' supported by Rufus.
