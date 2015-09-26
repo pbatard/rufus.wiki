@@ -13,7 +13,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Chinese (Traditional)''' || 1.0.17 || NO TRANSLATOR || '''Y'''
 |-
-| '''Croatian''' || 1.0.17 || needs update || '''Y'''
+| '''Croatian''' || 1.0.17 || (will be delayed) || '''Y'''
 |-
 | '''Czech''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
@@ -37,7 +37,7 @@ This page lists the current translation status for the main languages. Entries t
 |-
 | '''Italian''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
-| '''Japanese''' || 1.0.17 || needs update || '''Y'''
+| '''Japanese''' || 1.0.17 || (will be delayed) || '''Y'''
 |-
 | '''Korean''' || '''1.0.18''' || '''Up to date''' || '''Y'''
 |-
