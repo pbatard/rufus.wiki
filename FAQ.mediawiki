@@ -271,6 +271,12 @@ The reason for that is, every single release of Rufus, one of the various Antivi
 
 This means that, if you want me to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''human person''', working for your security solution, that actually confirms it and can provide technical details about the malware. If not, I will just point you to this and ignore your report.
 
+== How comes the portable and regular version are binary identical? ==
+
+That's because the way Rufus detects whether it should run in portable or regular mode is by checking the '''file name''' of the executable. The way it works is like this: if the file name contains the letter <code>p</code>, then the code will run in portable mode. And if there is no <code>p</code>, then regular mode is used. As a matter of fact, on the web server, the download for the portable version is just a symbolic link to the regular version, with a <code>p</code> added to the name, so of course the binaries will always be identical.
+
+But there's nothing fancy or mysterious about this method - software like Busybox has been doing this for years and you shouldn't freak out, or tell me that there an issue with the downloads, on account that the size and content of the portable and regular version of Rufus are exactly the same. There exists many ways to make the exact same executable behave in a completely different manners, through external factors, such as its file name...
+
 == Does Rufus delete all partitions/volumes when it formats a drive? ==
 
 '''Of course it does!'''
