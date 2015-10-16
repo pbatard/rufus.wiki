@@ -3,7 +3,7 @@ This page lists the current translation status for the main languages. Entries i
 {|
 ! Language !! Current Version !! Homepage?
 |-
-| English || '''1.0.18''' || BASE
+| English || 1.0.19 || BASE
 |-
 | Arabic || '''1.0.18''' || Y
 |-
@@ -37,7 +37,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Italian || '''1.0.18''' || Y
 |-
-| Japanese || '''1.0.17''' || Y
+| Japanese || '''1.0.17''' (Will be delayed) || Y
 |-
 | Korean || '''1.0.18''' || Y
 |-
