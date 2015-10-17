@@ -47,17 +47,17 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Malay || '''1.0.16''' (NO TRANSLATOR) || '''N'''
 |-
-| Norwegian || '''1.0.18''' || Y
+| Norwegian || 1.0.19 || Y
 |-
 | Persian || '''N/A''' (In progress) || Y
 |-
 | Polish || '''1.0.18''' || Y
 |-
-| Portuguese (Brazil) || '''1.0.18''' || Y
+| Portuguese (Brazil) || 1.0.19 || Y
 |-
 | Portuguese (Portugal) || '''1.0.18''' || Y
 |-
-| Romanian || '''1.0.18''' || Y
+| Romanian || 1.0.19 || Y
 |-
 | Russian || '''1.0.18''' || Y
 |-
@@ -65,7 +65,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Slovene || '''1.0.18''' || Y
 |-
-| Spanish || '''1.0.18''' || Y
+| Spanish || 1.0.19 || Y
 |-
 | Swedish || '''1.0.18''' || Y
 |-
