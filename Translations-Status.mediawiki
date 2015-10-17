@@ -17,7 +17,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Czech || '''1.0.18''' || Y
 |-
-| Danish || '''1.0.18''' || Y
+| Danish || 1.0.19 || Y
 |-
 | Dutch || '''1.0.18''' || Y
 |-
@@ -63,7 +63,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Slovak || '''1.0.18''' || Y
 |-
-| Slovene || '''1.0.18''' || Y
+| Slovene || 1.0.19 || Y
 |-
 | Spanish || 1.0.19 || Y
 |-
@@ -71,7 +71,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Thai || '''N/A''' (NO TRANSLATOR) || '''N'''
 |-
-| Turkish || '''1.0.18''' || Y
+| Turkish || 1.0.19 || Y
 |-
 | Ukrainian || '''1.0.18''' || Y
 |-
