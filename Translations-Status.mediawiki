@@ -41,7 +41,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Korean || '''1.0.18''' || Y
 |-
-| Latvian || '''1.0.18''' || Y
+| Latvian || 1.0.19 || Y
 |-
 | Lithuanian || '''1.0.17''' (NO TRANSLATOR) || Y
 |-
