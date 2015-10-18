@@ -15,13 +15,13 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Croatian || '''1.0.18''' || Y
 |-
-| Czech || '''1.0.18''' || Y
+| Czech || 1.0.19 || Y
 |-
 | Danish || 1.0.19 || Y
 |-
 | Dutch || '''1.0.18''' || Y
 |-
-| Finnish || '''1.0.18''' || Y
+| Finnish || 1.0.19 || Y
 |-
 | French || 1.0.19 || Y
 |-
@@ -55,7 +55,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Portuguese (Brazil) || 1.0.19 || Y
 |-
-| Portuguese (Portugal) || '''1.0.18''' || Y
+| Portuguese (Portugal) || 1.0.19 || Y
 |-
 | Romanian || 1.0.19 || Y
 |-
@@ -67,7 +67,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Spanish || 1.0.19 || Y
 |-
-| Swedish || '''1.0.18''' || Y
+| Swedish || 1.0.19 || Y
 |-
 | Thai || '''N/A''' (NO TRANSLATOR) || '''N'''
 |-
