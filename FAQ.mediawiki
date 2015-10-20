@@ -540,6 +540,8 @@ Of course, since all of the above does is install the boot records, you will sti
 * <code>Alt-V</code> (v2.3 or later) - Save selected device to '''UNCOMPRESSED''' VHD.<br/>
 * <code>Alt-W</code> (v2.0 or later) - Enable VMWare disk detection.<br/>
 * <code>Alt-X</code> (v2.0 or later) - Delete the <code>rufus_files</code> subdirectory.<br/>
+* <code>Alt-.</code> (v2.3 or later) - Enable verbose USB enumeration logging.<br/>
+* <code>Alt-,</code> (v2.5 or later) - Disable exclusive locking of the USB drive.<br/>
 
 == Registry settings ==
 
