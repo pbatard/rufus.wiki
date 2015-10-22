@@ -77,7 +77,7 @@ Depending on how much space all of these translations take (each one adds about 
 
 {|
 | '''[https://github.com/pbatard/rufus/commit/4b352fd8a4839ba421bae5be27c3fd7f2690aeee Arabic]'''
-| Azerbaijani (Latin)
+| '''[https://github.com/pbatard/rufus/commit/d0aa467de061f50a0b78da010c5c91b6362a3792 Azerbaijani (Latin)]'''
 | '''[https://github.com/pbatard/rufus/commit/91315fa64b20557cfe7f40b398753621459582fa Bulgarian]'''
 | '''[https://github.com/pbatard/rufus/commit/642d797ff14ad1ce8efdca25f70d9d820beedc4e Chinese (Simplified)]'''
 | '''[https://github.com/pbatard/rufus/commit/e8939144e78886d31393e9ffa0841625d0590fa6 Chinese (Traditional)]'''
@@ -104,7 +104,7 @@ Depending on how much space all of these translations take (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/919e223350eb92c76bf58e899110681144cefed4 Lithuanian]'''
 | '''[https://github.com/pbatard/rufus/commit/1f5fc8ab332925562b69e1cec19efc00475b9542 Malay]'''
 | '''[https://github.com/pbatard/rufus/commit/0440e1fb3d88c218ed50df02727b6a89715910bf Norwegian]'''
-| Persian
+| '''[https://github.com/pbatard/rufus/commit/a5de551d9833d1874cba4595fcc75347ee5a64e8 Persian]'''
 |-
 | '''[https://github.com/pbatard/rufus/commit/8e7ee1c9c1835dafc11f78d07aaed99d5bae3114 Polish]'''
 | '''[https://github.com/pbatard/rufus/commit/8202977066a76325b0833206d6684e421c5f2615 Portuguese (Brazil)]'''
