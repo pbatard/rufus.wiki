@@ -7,11 +7,13 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Arabic || '''1.0.18''' || Y
 |-
+| Azerbaijani (Latin) || 1.0.19 || Y
+|-
 | Bulgarian || '''1.0.18''' || Y
 |-
 | Chinese (Simplified) || '''1.0.18''' || Y
 |-
-| Chinese (Traditional) || '''1.0.18''' || Y
+| Chinese (Traditional) || 1.0.19 || Y
 |-
 | Croatian || '''1.0.18''' || Y
 |-
@@ -49,7 +51,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Norwegian || 1.0.19 || Y
 |-
-| Persian || '''N/A''' (In progress) || Y
+| Persian || 1.0.19 || Y
 |-
 | Polish || '''1.0.18''' || Y
 |-
