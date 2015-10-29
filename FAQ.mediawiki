@@ -65,7 +65,7 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 The table below lists the languages that are intended to be natively supported by Rufus.
 
-The current plan is to embed the translation of what '''I''' (and [https://www.microsoft.com/en-us/windows/windows-10-specifications#langs '''others'''] - see the end of that link) consider the 35 or so most prevalent languages into a single version of Rufus. Those are basically the languages from the extra language packs users of Windows 7 Ultimate can install.
+The current plan is to embed the translation of what '''I''' (and [https://www.microsoft.com/en-us/windows/windows-10-specifications#langs '''others''']) consider the 35 or so most prevalent languages into a single version of Rufus. Those are basically the languages from the extra language packs users of Windows 7 Ultimate can install.
 
 Entries in bold & blue have already been integrated and are available in the current version (or will be available in the next version).
 
