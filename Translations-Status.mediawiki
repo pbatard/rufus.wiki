@@ -23,6 +23,8 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Dutch || '''1.0.18''' || Y
 |-
+| Estonian || '''N/A''' (NO TRANSLATOR) || '''N'''
+|-
 | Finnish || 1.0.19 || Y
 |-
 | French || 1.0.19 || Y
@@ -62,6 +64,8 @@ This page lists the current translation status for the main languages. Entries i
 | Romanian || 1.0.19 || Y
 |-
 | Russian || 1.0.19 || Y
+|-
+| Serbian (Latin) || '''N/A''' (NO TRANSLATOR) || '''N'''
 |-
 | Slovak || '''1.0.18''' || Y
 |-
