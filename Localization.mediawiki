@@ -1,6 +1,6 @@
 == Introduction ==
 
-Rufus is meant to natively support more than 30 main languages (meaning that a single executable will support '''ALL''' these languages at once), as well as add the possibility to support additional languages, through the use of an external localization file (Note: this last feature has not been implemented yet).
+Rufus is meant to natively support more than 30 main languages (meaning that a single executable will support '''ALL''' these languages at once), as well as add the possibility to support additional languages, through the use of an external localization file.
 
 Besides simple text string conversion, the Rufus translation framework also allows you to reposition UI elements, resize dialogs or apply specific attributes.
 
