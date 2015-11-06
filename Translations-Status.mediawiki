@@ -23,7 +23,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Dutch || '''1.0.18''' || Y
 |-
-| Estonian || N/A (In progress) || Y
+| Estonian || '''N/A''' (In progress) || Y
 |-
 | Finnish || 1.0.19 || Y
 |-
@@ -33,7 +33,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Greek || '''1.0.18''' || Y
 |-
-| Hebrew || N/A (In progress) || '''N'''
+| Hebrew || '''N/A''' (In progress) || '''N'''
 |-
 | Hungarian || '''1.0.18''' || Y
 |-
@@ -49,7 +49,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Lithuanian || 1.0.19 || Y
 |-
-| Malay || 1.0.16 (NO TRANSLATOR) || '''N'''
+| Malay || '''1.0.16 (NO TRANSLATOR)''' || '''N'''
 |-
 | Norwegian || 1.0.19 || Y
 |-
@@ -65,7 +65,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Russian || 1.0.19 || Y
 |-
-| Serbian (Latin) || N/A (In progress) || Y
+| Serbian (Latin) || '''N/A''' (In progress) || Y
 |-
 | Slovak || '''1.0.18''' || Y
 |-
