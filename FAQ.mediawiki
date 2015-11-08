@@ -112,7 +112,7 @@ Depending on how much space all of these translations take (each one adds about 
 | '''[https://github.com/pbatard/rufus/commit/806d546193781b884afe096334a41fb96c84595e Romanian]'''
 | '''[https://github.com/pbatard/rufus/commit/e75f4f3a52f14e4e432ff88a7353502369f073c2 Russian]'''
 |-
-| '''Serbian (Latin)'''
+| '''[https://github.com/pbatard/rufus/commit/549b9812cfed126c0e1a226473be7b10c967bbb3 Serbian (Latin)]'''
 | '''[https://github.com/pbatard/rufus/commit/4f513e85fd65e726452c85b0223b29723d0eb589 Slovak]'''
 | '''[https://github.com/pbatard/rufus/commit/858f141d563d5dc4720a2167525f700f680ec870 Slovenian]'''
 | '''[https://github.com/pbatard/rufus/commit/6224185a0c93a38d15b0ae670d52dd50de92ed4e Spanish]'''
