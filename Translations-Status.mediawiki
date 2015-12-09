@@ -35,7 +35,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Hebrew || '''N/A''' (In progress) || '''N'''
 |-
-| Hungarian || '''1.0.18''' || Y
+| Hungarian || 1.0.19 || Y
 |-
 | Indonesian || '''1.0.18''' || Y
 |-
