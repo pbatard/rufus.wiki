@@ -65,7 +65,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Russian || 1.0.19 || Y
 |-
-| Serbian (Latin) || '''N/A''' (In progress) || Y
+| Serbian (Latin) || 1.0.19 || Y
 |-
 | Slovak || '''1.0.18''' || Y
 |-
