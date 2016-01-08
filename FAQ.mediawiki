@@ -238,12 +238,6 @@ Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4
 Alternatively, you can simply hit [[FAQ#wiki-Power_keysCheat_modes|Alt-F]].<br />
 Note however that formatting non flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
-Update: Nov. 15, 2015.  I bought a Toshiba Satellite C55B recently loaded with Windows 10 Home Edition.  Been using a MacBook Pro for 4+ years (I'm a code monkey) and this is first time I ever had to deal with UEFI in setting up dual boot machine.  I did my research, burned a LinuxMint 17.2 ISO onto my USB... but my machine would not boot it.  Read this FAQ, searched TOSHIBA forums and asked on UBUNTU forums... nothing.  Tried every combination suggested here with Rufus settings.
-
-The solution for my machine: follow the other suggested settings in BIOS.  When you boot to USB, HOLD THE F12 (function key) until you get a screen asking you to select BOOT DEVICE.  Select USB, and you're good to go.  From there, everything went smooth.  
-
-Additionally, yesterday (Nov. 13 2015) I removed Macaffee AV that came pre-installed in Windows 10.  When I exited Windows to boot into Linux, I had lost my GRUB boot menu.  Spent half the day yesterday figuring out how to fix this.  Got it worked out, and posted entire solution on Toshiba forums <a href="http://forums.toshiba.com/t5/General-Troubleshooting/Windows-10-dual-boot-with-Linux-setup-solving-UEFI-USB-boot/td-p/677990">here</a>... hopefully save others some time if they experience this on a Toshiba Satellite. 
-
 == Help, Rufus damaged my flash drive! ==
 
 '''No, it didn't.'''
