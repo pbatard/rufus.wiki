@@ -256,7 +256,7 @@ Besides standard hardware failure, Windows detection issues can also be fairly c
 
 If the above still isn't enough to convince you, then maybe the following will: Currently, Rufus is downloaded more than 1 million times every month, to format a very wide range of USB flash drives. Yet I receive extremely few reports from people believing that Rufus damaged their drive (less than 1 or 2 per month at worst, which means 1 or 2 for more than a million uses), and reports of such issues are [https://github.com/pbatard/rufus/issues?state=closed very public], so it's not like I could really hide them,even if I wanted to!. This 1 or 2 in a million is pretty much what one expects from coincidental failures, that would have happened regardless of whether someone was using Rufus or not. This should therefore be a good indication that Rufus '''is''' safe to use.
 
-== Rufus can't detect/format my drive and reports that it contains no media ==
+== Rufus can't detect/format my drive and reports that it is read-only or contains no media ==
 
 I'm afraid your device is most likely dead.
 
