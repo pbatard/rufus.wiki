@@ -260,11 +260,11 @@ If the above still isn't enough to convince you, then maybe the following will: 
 
 I'm afraid your device is most likely dead.
 
-The way an USB drive dies is usually that the flash memory gives out (because it has a '''limited''' number of rewrites before it's going to fail), and when that happens, the USB controller from the device, which is usually a generic microchip that is either the same or similar to the microchips that you would find on USB card readers, will detect that it is no longer able to access the memory, and, just like a card reader, report that it is no longer able to detect a memory media.
+The way an USB drive dies is usually that the flash memory gives out (because it has a '''limited''' number of rewrites before it's going to fail), and when that happens, the USB controller from the device, which is usually a generic microchip that is either the same or similar to the microchips that you would find on USB card readers, will detect that it is no longer able to access the memory, and, just like a card reader, report either that it is no longer able to detect a memory media or that it has become read-only.
 
-In the Rufus log, this will usually produce the message: ''Device eliminated because it appears to contain no media''.
+In the Rufus log, for the first case, this will usually produce the message: ''Device eliminated because it appears to contain no media''.
 
-If you see that message, it's probably time to purchase a new USB flash drive, because it is very unlikely that you will be able to use this one again. And, no, Rufus did not have anything to do with destroying your drive. Flash memory does have a very limited life, and things with a limited life tend to fail as you use them. See also the previous entry.
+If you see these issues, it's probably time to purchase a new USB flash drive, because it is very unlikely that you will be able to use this one again. And, no, Rufus did not have anything to do with destroying your drive. Flash memory does have a very limited life, and things with a limited life tend to fail as you use them. See also the previous entry.
 
 == Antivirus X reports that Rufus contains malware! ==
 
