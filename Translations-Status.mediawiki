@@ -81,6 +81,6 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Ukrainian || 1.0.19 || Y
 |-
-| Vietnamese || '''1.0.18''' || Y
+| Vietnamese || 1.0.19 || Y
 |}
 
