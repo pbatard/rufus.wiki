@@ -67,7 +67,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Serbian (Latin) || 1.0.19 || Y
 |-
-| Slovak || '''1.0.18''' || Y
+| Slovak || 1.0.19 || Y
 |-
 | Slovene || 1.0.19 || Y
 |-
