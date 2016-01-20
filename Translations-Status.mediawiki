@@ -21,7 +21,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Danish || 1.0.19 || Y
 |-
-| Dutch || '''1.0.18''' || Y
+| Dutch || 1.0.19 || Y
 |-
 | Estonian || '''N/A''' (NO TRANSLATOR) || Y
 |-
