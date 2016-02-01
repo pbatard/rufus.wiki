@@ -322,7 +322,7 @@ Finally, remember that Rufus does provide some tooltips when you mouse over the 
 
 This is because, since it is a formatting utility, Rufus needs to run with administrative credentials, and, by default, Windows considers the Administrator and your regular user as tow completely different entities. Therefore, for security reasons, it will not carry over the network shares you have. You will actually see the exact same behaviour, for instance, if you try to run notepad as Administrator. If you do that, and try to access a text file that resides on one of your usual network shares, you will find that they are missing too.
 
-However, Rufus user Jim Woodring suggests that it is possible to work around this by following the steps documented by Microsoft [https://technet.microsoft.com/en-us/library/ee844140.aspx here], by creating a <code>DWORD</code> registry key labelled <code>EnableLinkedConnections</code> with value <code>1</code> under <code>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System</code> and rebooting your system.
+However, Rufus user '''Jim Woodring''' indicates that it should be possible to work around this by following the steps documented by Microsoft [https://technet.microsoft.com/en-us/library/ee844140.aspx here], by creating a <code>DWORD</code> registry key labelled <code>EnableLinkedConnections</code> with value <code>1</code> under <code>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System</code> and rebooting your system.
 
 == Why does Rufus need elevated privileges to run? ==
 
