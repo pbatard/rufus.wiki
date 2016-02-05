@@ -31,7 +31,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | German || 1.0.19 || Y
 |-
-| Greek || '''1.0.18''' || Y
+| Greek || 1.0.19 || Y
 |-
 | Hebrew || '''N/A''' (In progress???) || '''N'''
 |-
