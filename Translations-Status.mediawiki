@@ -33,7 +33,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Greek || 1.0.19 || Y
 |-
-| Hebrew || '''N/A''' || '''N'''
+| Hebrew || '''N/A''' (NO TRANSLATOR) || '''N'''
 |-
 | Hungarian || 1.0.19 || Y
 |-
