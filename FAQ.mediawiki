@@ -43,7 +43,7 @@ If you think I have been forgetting about your mail, you can always wait a littl
 
 That's because you didn't provide a '''full log''' and without it, I don't have enough information to help you out.
 
-Rufus was designed to be very verbose about issues, through its prominent Log button. Therefore, I will kindly request that you use the log facility if you encounter any issue, because, short of sitting in front of your computer and being able to interact with the application, that's the only I'll have a chance to figure out what's going on. 
+Rufus was designed to be very verbose about issues, through its prominent Log button. Therefore, I will kindly request that you use the log facility if you encounter any issue, because, short of sitting in front of your computer and being able to interact with the application, that's the only way I'll have a chance to figure out what's going on. 
 
 To produce a log, just click on the 'Log' button, then perform the problematic operation (e.g. insert your drive if it isn't detected, start a format operation with the ISO that is causing an issue, etc.) and click the 'Save Log' button. Then attach the '''FULL''' log with the report of your issue. Please do not be tempted to simply copy/paste the few lines from the log that ''look'' relevant to you, as I can guarantee that you will remove very important information, such as which version of the OS you are running, what type of ISO was used, and so on.
 
