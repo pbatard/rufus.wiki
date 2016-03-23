@@ -221,11 +221,13 @@ I'm hoping that this goal is worth a couple extra seconds of your time...
 
 == Do you plan to support internal HDDs/SSDs or non USB card readers? ==
 
-'''No'''
+'''Experimental''' non-USB card reader support was added in Rufus 2.8. Hopefully, this should work well enough, but if you encounter an issue, please use the [https://github.com/pbatard/rufus/issues GitHub issue tracker] (after using <code>Alt</code>-<code>.</code> to enable additional debug in the log, and posting the log).
 
-Rufus is very much designed to work USB drives (as well as VHDs), to avoid the possibility of non tech-savvy people seeing a drive and formatting it, without realizing that it was an internal drive with valuable data, rather than the external drive they just plugged in.
+For internal HDDs/SSDs on the other hand, the answer is: '''No'''
 
-If I were to list non USB/VHD drives, including internal card readers, which are next to impossible to differentiate from other internal drives, I'm pretty sure I would immediately start to get complaints from people who formatted the wrong drive by mistake. And even if I could rightfully shift the blame on user error, I'd still much rather inconvenience a few people, by not letting them erase the data they want, than inconvenience others by allowing them to erase data they don't want to erase.
+Rufus is very much designed to work removable drives (as well as VHDs), to avoid the possibility of non tech-savvy people seeing a drive and formatting it, without realizing that it was an internal drive containing valuable data, rather than the external drive or card they just plugged in.
+
+If I were to list internal drives, I'm pretty sure I would immediately start to get complaints from people who formatted the wrong drive by mistake. And even if I could rightfully shift the blame on user error, I'd still much rather inconvenience a few people, by not letting them erase the data they want, than inconvenience others by allowing them to erase data they don't want to erase.
 
 My priority with Rufus is and remains to avoid any possibility of data loss, even if minimal. As such, if you want to format internal drives, I will respectfully ask that you use another method.
 
