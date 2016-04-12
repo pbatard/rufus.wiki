@@ -560,6 +560,7 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [https://www.avira.com/en/support-for-home-knowledgebase-detail/kbid/1532 Avira Antivirus]
 * [http://www.bitdefender.com/support/bitdefender-business-client.html Bit Defender Client Security]
 * [https://www.piriform.com/defraggler Defraggler]
+* [https://explorerplusplus.com/ Explorer++]
 * [http://www.genie9.com/business/genie_timeline_pro/overview.aspx Genie Timeline Backup Pro]
 * [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
 * [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
