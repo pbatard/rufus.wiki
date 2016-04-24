@@ -49,7 +49,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Lithuanian || 1.0.19 || Y
 |-
-| Malay || '''1.0.18''' || Y
+| Malay || 1.0.19 || Y
 |-
 | Norwegian || 1.0.19 || Y
 |-
