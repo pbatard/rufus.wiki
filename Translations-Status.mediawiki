@@ -3,84 +3,84 @@ This page lists the current translation status for the main languages. Entries i
 {|
 ! Language !! Current Version !! Homepage?
 |-
-| English || 1.0.19 || BASE
+| English || 1.0.20 || BASE
 |-
 | Arabic || '''1.0.18''' || Y
 |-
-| Azerbaijani (Latin) || 1.0.19 || Y
+| Azerbaijani (Latin) || '''1.0.19''' || Y
 |-
-| Bulgarian || 1.0.19 || Y
+| Bulgarian || '''1.0.19''' || Y
 |-
-| Chinese (Simplified) || 1.0.19 || Y
+| Chinese (Simplified) || '''1.0.19'''|| Y
 |-
-| Chinese (Traditional) || 1.0.19 || Y
+| Chinese (Traditional) || '''1.0.19''' || Y
 |-
-| Croatian || 1.0.19 || Y
+| Croatian || '''1.0.19''' || Y
 |-
-| Czech || 1.0.19 || Y
+| Czech || '''1.0.19''' || Y
 |-
-| Danish || 1.0.19 || Y
+| Danish || '''1.0.19''' || Y
 |-
-| Dutch || 1.0.19 || Y
+| Dutch || '''1.0.19''' || Y
 |-
 | Estonian || '''N/A''' (NO TRANSLATOR) || Y
 |-
-| Finnish || 1.0.19 || Y
+| Finnish || '''1.0.19''' || Y
 |-
-| French || 1.0.19 || Y
+| French || 1.0.20 || Y
 |-
-| German || 1.0.19 || Y
+| German || '''1.0.19''' || Y
 |-
-| Greek || 1.0.19 || Y
+| Greek || '''1.0.19''' || Y
 |-
 | Hebrew || '''N/A''' (NO TRANSLATOR) || '''N'''
 |-
-| Hungarian || 1.0.19 || Y
+| Hungarian || '''1.0.19''' || Y
 |-
-| Indonesian || 1.0.19 || Y
+| Indonesian || '''1.0.19''' || Y
 |-
-| Italian || 1.0.19 || Y
+| Italian || '''1.0.19''' || Y
 |-
-| Japanese || 1.0.19 || Y
+| Japanese || '''1.0.19''' || Y
 |-
-| Korean || 1.0.19 || Y
+| Korean || '''1.0.19''' || Y
 |-
-| Latvian || 1.0.19 || Y
+| Latvian || '''1.0.19''' || Y
 |-
-| Lithuanian || 1.0.19 || Y
+| Lithuanian || '''1.0.19''' || Y
 |-
-| Malay || 1.0.19 || Y
+| Malay || '''1.0.19''' (NO TRANSLATOR) || Y
 |-
-| Norwegian || 1.0.19 || Y
+| Norwegian || '''1.0.19''' || Y
 |-
-| Persian || 1.0.19 || Y
+| Persian || '''1.0.19''' || Y
 |-
-| Polish || 1.0.19 || Y
+| Polish || '''1.0.19''' || Y
 |-
-| Portuguese (Brazil) || 1.0.19 || Y
+| Portuguese (Brazil) || '''1.0.19''' || Y
 |-
-| Portuguese (Portugal) || 1.0.19 || Y
+| Portuguese (Portugal) || '''1.0.19''' || Y
 |-
-| Romanian || 1.0.19 || Y
+| Romanian || '''1.0.19''' || Y
 |-
-| Russian || 1.0.19 || Y
+| Russian || '''1.0.19''' || Y
 |-
-| Serbian (Latin) || 1.0.19 || Y
+| Serbian (Latin) || '''1.0.19''' || Y
 |-
-| Slovak || 1.0.19 || Y
+| Slovak || '''1.0.19''' || Y
 |-
-| Slovene || 1.0.19 || Y
+| Slovene || '''1.0.19''' || Y
 |-
-| Spanish || 1.0.19 || Y
+| Spanish || '''1.0.19''' || Y
 |-
-| Swedish || 1.0.19 || Y
+| Swedish || '''1.0.19''' || Y
 |-
-| Thai || 1.0.19 || '''N'''
+| Thai || '''1.0.19''' || '''N'''
 |-
-| Turkish || 1.0.19 || Y
+| Turkish || '''1.0.19''' || Y
 |-
-| Ukrainian || 1.0.19 || Y
+| Ukrainian || '''1.0.19''' || Y
 |-
-| Vietnamese || 1.0.19 || Y
+| Vietnamese || '''1.0.19''' || Y
 |}
 
