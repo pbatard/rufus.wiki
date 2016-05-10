@@ -13,7 +13,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Chinese (Simplified) || '''1.0.19'''|| Y
 |-
-| Chinese (Traditional) || '''1.0.19''' || Y
+| Chinese (Traditional) || 1.0.20 || Y
 |-
 | Croatian || '''1.0.19''' || Y
 |-
@@ -25,11 +25,11 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Estonian || '''N/A''' (NO TRANSLATOR) || Y
 |-
-| Finnish || '''1.0.19''' || Y
+| Finnish || 1.0.20 || Y
 |-
 | French || 1.0.20 || Y
 |-
-| German || '''1.0.19''' || Y
+| German || 1.0.20 || Y
 |-
 | Greek || '''1.0.19''' || Y
 |-
@@ -39,13 +39,13 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Indonesian || '''1.0.19''' || Y
 |-
-| Italian || '''1.0.19''' || Y
+| Italian || 1.0.20 || Y
 |-
 | Japanese || '''1.0.19''' || Y
 |-
 | Korean || '''1.0.19''' || Y
 |-
-| Latvian || '''1.0.19''' || Y
+| Latvian || 1.0.20 || Y
 |-
 | Lithuanian || '''1.0.19''' || Y
 |-
@@ -53,17 +53,17 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Norwegian || '''1.0.19''' || Y
 |-
-| Persian || '''1.0.19''' || Y
+| Persian || 1.0.20 || Y
 |-
 | Polish || '''1.0.19''' || Y
 |-
-| Portuguese (Brazil) || '''1.0.19''' || Y
+| Portuguese (Brazil) || 1.0.20 || Y
 |-
-| Portuguese (Portugal) || '''1.0.19''' || Y
+| Portuguese (Portugal) || 1.0.20 || Y
 |-
 | Romanian || 1.0.20 || Y
 |-
-| Russian || '''1.0.19''' || Y
+| Russian || 1.0.20 || Y
 |-
 | Serbian (Latin) || '''1.0.19''' || Y
 |-
@@ -71,15 +71,15 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Slovene || '''1.0.19''' || Y
 |-
-| Spanish || '''1.0.19''' || Y
+| Spanish || 1.0.20 || Y
 |-
-| Swedish || '''1.0.19''' || Y
+| Swedish || 1.0.20 || Y
 |-
-| Thai || '''1.0.19''' || '''N'''
+| Thai || 1.0.20 || '''N'''
 |-
 | Turkish || 1.0.20 || Y
 |-
-| Ukrainian || '''1.0.19''' || Y
+| Ukrainian || 1.0.20 || Y
 |-
 | Vietnamese || '''1.0.19''' || Y
 |}
