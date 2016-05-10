@@ -7,7 +7,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Arabic || '''1.0.18''' || Y
 |-
-| Azerbaijani (Latin) || '''1.0.19''' || Y
+| Azerbaijani (Latin) || 1.0.20 || Y
 |-
 | Bulgarian || '''1.0.19''' || Y
 |-
@@ -37,7 +37,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Hungarian || '''1.0.19''' || Y
 |-
-| Indonesian || '''1.0.19''' || Y
+| Indonesian || 1.0.20 || Y
 |-
 | Italian || 1.0.20 || Y
 |-
