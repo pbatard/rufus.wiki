@@ -330,7 +330,7 @@ However, Rufus user '''Jim Woodring''' indicates that, if you really need to, yo
 
 Formatting a drive, and even more so altering its boot record, '''is''' a privileged operation by nature.<br />
 If unprivileged users had the ability to perform it, then the first malicious application ran as a non-elevated user could do all sorts of nasty things. It doesn't matter whether the drive is an USB flash drive or a system disk, the same restrictions apply.<br />
-As such, you '''must''' have the right to run applications with elevated privileges if you run Rufus, and '''no''', it is not possible to create a version of Rufus that doesn't require elevation.
+As such, you '''must''' have the right to run applications with elevated privileges (i.e. Administrator rights) if you run Rufus, and '''no''', it is not possible to create a version of Rufus that doesn't require elevation / can run as a non-administrative user.
 
 == Rufus connects to the internet, but I never allowed it to - why? ==
 
