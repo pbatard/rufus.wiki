@@ -56,8 +56,8 @@ Thus, if you blindly download an run what looks like an updated version of your 
 
 This is why, whenever a new update is being downloaded, Rufus does 2 things:
 
-1. Check that the name for the digital signature is one that we expect (since it is very difficult for someone to fake an identity for a digital signature without being detected)
-2. Validate the digital signature.
+# Check that the name for the digital signature is one that we expect (since it is very difficult for someone to fake an identity for a digital signature without being detected)
+# Validate the digital signature.
 
 This, we believe, ensures that, no matter what happens on the server, users will never be tricked into running a false update, that would compromise their system.
 
@@ -87,21 +87,21 @@ Currently, in some circumstances, Rufus will request a download for a GRUB or Sy
 
 We identify this as a potentially major security risk, which we want our users to be aware of, as this could lead to very serious compromise of important boot files. For instance, let's consider that a user wants to create a bootable USB with the latest version of tails, and that a government agency, which we will call the ASN, is trying to compromise their bootable drive. Even as the user took all precautions to validate that the version they obtained of the tails ISO is untouched, they may still run in the following scenario while using Rufus:
 
-1. User launches Rufus and selected the tails ISO then clicks start
-2. Rufus alerts the user that it needs to download 2 Syslinux components from its server. These are low level components that are executed very early during the boot process (but only in BIOS/Legacy mode - in UEFI mode, these are not being used at all)
-3. User accepts.
-4. The ASN, which monitors traffic to the Rufus download server, detects the request and injects its own version of the files instead of the ones from the servers
-5. Rufus completes the bootable drive creation, using the malicious files.
-6. User boots tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which can set up a specific vulnerability, or take action to disclose the real identify of the tails user to the ASN, when they visit a site such as wikileaks, etc.
+# User launches Rufus and selected the tails ISO then clicks start
+# Rufus alerts the user that it needs to download 2 Syslinux components from its server. These are low level components that are executed very early during the boot process (but only in BIOS/Legacy mode - in UEFI mode, these are not being used at all)
+# User accepts.
+# The ASN, which monitors traffic to the Rufus download server, detects the request and injects its own version of the files instead of the ones from the servers
+# Rufus completes the bootable drive creation, using the malicious files.
+# User boots tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which can set up a specific vulnerability, or take action to disclose the real identify of the tails user to the ASN, when they visit a site such as wikileaks, etc.
 
 Of course, this is a less than ideal situation, and we are still trying to devise a way to mitigate these concerns.
 
 While we believe that it is unlikely that actual tails users can be targeted this way (creating a first stage bootloader that can do what's described above, while still looking innocuous in size, seems like a next to impossible challenge), we can offer the following advice if you are worried:
 
-1. Disconnect from the internet when creating the flash drive. This will force Rufus to use its internal Syslinux files (which, as far as we know, should work in most cases).
-2. Ensure that pure UEFI boot is used for booting
-3. Write the ISO in DD mode if it's an ISOHybrid.
-4. Validate that downloaded ldlinux.sys and ldlinux.bss
+# Disconnect from the internet when creating the flash drive. This will force Rufus to use its internal Syslinux files (which, as far as we know, should work in most cases).
+# Ensure that pure UEFI boot is used for booting
+# Write the ISO in DD mode if it's an ISOHybrid.
+# Validate that downloaded ldlinux.sys and ldlinux.bss
 
 = Other =
 
