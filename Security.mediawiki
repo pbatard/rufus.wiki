@@ -16,7 +16,7 @@ But even better that, it is Free Software, which, as opposed to many other more 
 
 Finally, this also means that, should Rufus development cease altogether, you will never be stranded as you would be with a closed source proprietary application (or a semi-open source application that still relies on closed source components), as any developer will be able to come up and pick up the work exactly where it stopped. Baring the digital signature, '''anyone''' can continue to create a Rufus applications that are identical to the official ones, without any form of restrictions.
 
-== Use of Open Source tools to produce all the binary ==
+== Use of Open Source tools to produce the executable ==
 
 [TODO: Discuss how we use MinGW rather than VS and stuff] This means that both Rufus, as well as the components that it embeds are produced using tools that can be verified.
 
