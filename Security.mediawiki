@@ -1,16 +1,20 @@
 = General =
 
-The purpose of this page is to describe the various security and safety measures that are being used by Rufus, to ensure that you can run the application with confidence that it is not trying to do something nefarious behind your back.
+The purpose of this page is to describe the various security and safety measures that are relevant to Rufus, with the aim of helping you understand why you should be able to run the application, with the confidence that it is not trying to do something nefarious behind your back.
 
-This is especially important as any application that creates bootable devices needs to be able to be 100% trusted by its users, and Rufus and its developer do take this responsibility very seriously. And while you may think that not much is going on on the security front when it comes to Rufus, you might be surprised to see just how much consideration 
+We feel that discussing security measures is especially important as any application that creates a bootable device must be able to be trusted 100% by its users, and we do take the responsibility of being able to demonstrate that this is indeed the case with Rufus very seriously.
+
+This page is also written to help you understand that, while you may think that not much is going on on the security front, for an application Rufus, its developer(s) did spend more time than you probably imagine with regards to security related matters.
 
 = Open Source =
 
 == Licensing ==
 
-As you are probably aware, Rufus is Open Source, but even better that, it is Free Software [TODO: detail the differences and how it impacts on trust].
+The first thing we will mention, and as you are probably well aware of, is that Rufus is Open Source. This means that, if you are paranoid about running an executable which you did not create, it is in your power to compile your own version of Rufus from scratch. And furthermore, if you have concerns about what the application might be doing behind the scenes, you have the ability to study the source of every single component that ends up in Rufus, if you want '''proof''' that, just as we indicate, Rufus is not doing anything that you wouldn't want it to do.
 
-This also means that, should I cease Rufus development altogether for any reason, you will never be stranded as you would be with a closed source proprietary application (or a semi-open source application that still relies on closed source components). Baring the digital signature, '''Anybody''' can simply pick up the source and continue to create a Rufus applications that are identical to the ones I produce.
+But even better that, it is Free Software, which, as opposed to many other more restrictive Open Source licenses (such as BSD, Apache, etc.), ensures that, no matter what, you will '''always''' be able to compile and run your own version of Rufus from the published source, without any missing features or restrictions, compared the the original version produced by its author. Because Rufus is Free Software, it provides you with the '''freedom''' to compile and run the same binary as the one you get from the website, as opposed to a crippled version that may have parts missing, due to the use of a less user-friendly license. This, in turn, should give you greater trust that, because it is not possible for its developers to use loose licensing terms to "hide" any piece of the final application they don't want you to see, you can have greater assurance that what you see from the source is exactly what you get, and that, should you want to produce your own version, you will always have all the elements you need to do so.
+
+Finally, this also means that, should Rufus development cease altogether, you will never be stranded as you would be with a closed source proprietary application (or a semi-open source application that still relies on closed source components), as any developer will be able to come up and pick up the work exactly where it stopped. Baring the digital signature, '''anyone''' can continue to create a Rufus applications that are identical to the official ones, without any form of restrictions.
 
 == Use of Open Source tools to produce all the binary ==
 
