@@ -1,10 +1,10 @@
 = General =
 
-The purpose of this page is to describe the various security and safety measures that are relevant to Rufus, with the aim of helping you understand why you should be able to run the application, with the confidence that it is not trying to do something nefarious behind your back.
+The purpose of this page is to describe the various security and safety measures that are employed by Rufus, so that you can be confident that it is not trying to do something nefarious behind your back.
 
-We feel that discussing security measures is especially important as any application that creates a bootable device must be able to be trusted 100% by its users, and we do take the responsibility of being able to demonstrate that this is indeed the case with Rufus very seriously.
+Because running anything as a bootloader it is such a critical part of the chain of trust in computing (because it only takes a compromised bootloader to compromise a whole computer, regardless of the security software it runs), we feel that any application that creates a bootable device must be be able to demonstrate that it beyond the speck of any doubts.
 
-This page is also written to help you understand that, while you may think that not much is going on on the security front, for an application Rufus, its developer(s) did spend more time than you probably imagine with regards to security related matters.
+Therefore this page was written to help you understand that, while you may think that not much is going on on the security front, for an application such as Rufus, there is a lot more than meets the eyes with regards to openly ensuring that Rufus cannot do anything malicious behind your back.
 
 = Open Source =
 
