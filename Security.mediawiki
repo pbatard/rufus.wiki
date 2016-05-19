@@ -65,7 +65,7 @@ You may remember that, the first time you launched Rufus on a computer, the firs
 
 This is being done because we believe that applications must also be 100% transparent about nay data they collect, if they are collecting data, and furthermore, that they should always be opt-in when it comes to data collection, no matter how small that collection is, whilst giving users an option to opt-out from it altogether. Therefore this is what Rufus does.
 
-The only small exception you may see to this rule (because we were asked to do so) is in case you downloaded the file labelled <code>rufus.exe</code>, instead of one of the regular <code>rufus-#.#.exe</code> ans is detailed [[FAQ#Rufus_connects_to_the_internet_but_I_never_allowed_it_to__why|in the FAQ]].
+The only small exception you may see to this rule (because we were asked to do so) is in case you downloaded the file labelled <code>rufus.exe</code>, instead of one of the regular <code>rufus-#.#.exe</code> and is detailed [[FAQ#Rufus_connects_to_the_internet_but_I_never_allowed_it_to__why|in the FAQ]].
 
 At this stage we also feel that, because we mentioned the loaded word of "data collection", we have to stress out that the data we "collect" is really the minimal data we need for provide an update (current version of Rufus, IP address &mdash; which is collected automatically by the web server, OS version), and that the only use we make of this data is for '''private''' usage statistics. We don't provide this data to any third party, nor do we use it to identify individual users. Mostly, we use the data to find trends in Windows OS usage, usage uptake for the new versions of Rufus, and which countries seem to be using Rufus the most. That's really about it.
 
