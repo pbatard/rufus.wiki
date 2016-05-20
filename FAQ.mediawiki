@@ -564,6 +564,12 @@ Of course, since all of the above does is install the boot records, you will sti
 
 If you want some more insight about what Rufus does when it checks for updates, you can create the following registry key: <tt>HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\VerboseUpdateCheck</tt> as a  <tt>DWORD</tt>, and assign it a value or <tt>1</tt> (verbose) or <tt>2</tt> (even more verbose). You will then extended information about the update check in the log.
 
+= List of images Rufus isn't compatible with =
+
+The following images (ISO, DD) are known to cause problems when used with Rufus:
+
+* ChromeOS<br/>While the image can be written successfully in DD Image mode, once written will '''NOT''' be able to repartition/reformat your USB from Windows using Rufus or any other Windows application (including <code>diskpart</code>, Disk Management, etc.).<br/>This seems to be a general Windows issue with the VDS (Virtual Disk Service - so much for hardware abstraction!) and not anything to do with Rufus. Unfortunately, this means that the only option to recover your drive is to erase it in Linux...
+
 = List of hardware and software Rufus isn't compatible with =
 
 If you're using any of the following, Rufus may not work as expected. In all cases, this is due to the listed software or hardware preventing the level of access required by Rufus to properly set up an USB device, for instance, by preventing operations that are 100% legitimate, such as writing an <code>autorun.inf</code> file or by latching onto an USB drive and preventing the exclusive access that Rufus requires for partitioning and formatting.<br />
