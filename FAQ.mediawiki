@@ -568,7 +568,7 @@ If you want some more insight about what Rufus does when it checks for updates, 
 
 The following images (ISO, DD) are known to cause problems when used with Rufus:
 
-* ChromeOS<br/>While the image can be written successfully in DD Image mode, once written will '''NOT''' be able to repartition/reformat your USB from Windows using Rufus or any other Windows application (including <code>diskpart</code>, Disk Management, etc.).<br/>This seems to be a general Windows issue with the VDS (Virtual Disk Service - so much for hardware abstraction!) and not anything to do with Rufus. Unfortunately, this means that the only option to recover your drive is to erase it in Linux...
+* [http://chromium.arnoldthebat.co.uk/ Chromium/ChromeOS images]<br/>While the image can be written successfully in DD Image mode, once written will '''NOT''' be able to repartition/reformat your USB from Windows using Rufus or any other Windows application (including <code>diskpart</code>, Disk Management, etc.).<br/>This seems to be a general Windows issue with the VDS (Virtual Disk Service - so much for hardware abstraction!) and not anything to do with Rufus. Unfortunately, this means that the only option to recover your drive is to erase it in Linux...
 
 = List of hardware and software Rufus isn't compatible with =
 
