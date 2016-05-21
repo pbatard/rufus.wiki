@@ -488,7 +488,7 @@ Note: This also affects openSuse Live derivatives such as Mandriva or Gnome.
 
 Because the openSuse Live media detection process is [https://github.com/pbatard/rufus/issues/478#issuecomment-87504806 incompatible with a FAT filesystem], it is not possible for Rufus to convert openSuse based live media to bootable USB using its regular method.
 
-If the ISO was created as hybrid, you may however be able to create a bootable USB image by disabling ISO suppport (<code>Alt-I</code>) and using <code>DD-Image</code> mode.
+If the ISO was created as hybrid, you may however be able to create a bootable USB image by disabling ISO suppport (<code>Alt-I</code>) and using <code>DD-Image</code> mode, or selecting "Write in DD-Image mode" when prompted.
 
 == How can I remove the "Press any key to boot from USB" prompt? ==
 
