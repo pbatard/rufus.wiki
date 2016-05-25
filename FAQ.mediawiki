@@ -566,11 +566,12 @@ If you want some more insight about what Rufus does when it checks for updates, 
 
 = List of images Rufus isn't compatible with =
 
-The following images (ISO, DD) are either incompatible or known to cause problems when used with the current version of Rufus:
+The following images (ISO, DD) are either incompatible or have been known to cause problems when used with the current version of Rufus:
 
 == Incompatible Images ==
 
 * [https://kb.acronis.com/content/1537 Acronis True Image]<br/>Uses a boot method that is incompatible with Rufus, so [https://github.com/pbatard/rufus/issues/315#issuecomment-41028549 stop asking already]. Note that newer versions should be compatible with UEFI boot however.
+* [https://www.kali.org/ Kali Linux] (in EFI mode)<br/>Kali distro maintainers decided they could come up with a "better" method than the de-facto way of booting UEFI. [https://github.com/pbatard/rufus/issues/526#issuecomment-111835917 Therefore you won't be able to boot Kali from USB in UEFI mode].
 * [http://support.kaspersky.com/viruses/rescuedisk Kaspersky Rescue Disk]<br/>While they should really know better, the Kaspersky people decided that security through obscurity was a viable option, [https://github.com/pbatard/rufus/issues/467#issuecomment-81257040 thereby making their ISO incompabtible with Rufus]. Bad, Kaspersky, bad!
 * [https://www.opensuse.org/ OpenSUSE], and its derivatives such as Mandriva/[https://www.mageia.org/ Mageia]<br/>This should only apply when trying to run the '''Live''' image (installation should be okay, barring [[FAQ#Installation_media_issues|one potential issue]]), has to do with the openSUSE maintainers having decided to [https://github.com/pbatard/rufus/issues/478#issuecomment-87504806 restrict Live support to a file system (ISO9660) that is too limiting for Windows usage].
 
