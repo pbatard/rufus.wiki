@@ -566,7 +566,15 @@ If you want some more insight about what Rufus does when it checks for updates, 
 
 = List of images Rufus isn't compatible with =
 
-The following images (ISO, DD) are known to cause problems when used with the current version of Rufus:
+The following images (ISO, DD) are either incompatible or known to cause problems when used with the current version of Rufus:
+
+== Incompatible Images ==
+
+* [https://kb.acronis.com/content/1537 Acronis True Image]<br/>Uses a boot method that is incompatible with Rufus, so [https://github.com/pbatard/rufus/issues/315#issuecomment-41028549 stop asking already]. Note that newer versions should be compatible with UEFI boot however.
+* [http://support.kaspersky.com/viruses/rescuedisk Kaspersky Rescue Disk]<br/>While they should really know better, the Kaspersky people decided that security through obscurity was a viable option, [https://github.com/pbatard/rufus/issues/467#issuecomment-81257040 thereby making their ISO incompabtible with Rufus]. Bad, Kaspersky, bad!
+* [https://www.opensuse.org/ OpenSUSE], and its derivatives such as Mandriva/[https://www.mageia.org/ Mageia]<br/>This should only apply when trying to run the '''Live''' image (installation should be okay, barring [[FAQ#Installation_media_issues|one potential issue]]), has to do with the openSUSE maintainers having decided to [https://github.com/pbatard/rufus/issues/478#issuecomment-87504806 restrict Live support to a file system (ISO9660) that is too limiting for Windows usage].
+
+== Problematic Images ==
 
 * [http://chromium.arnoldthebat.co.uk/ Chromium/ChromeOS images]<br/>While the image can be written successfully in DD Image mode, once written you will '''NOT''' be able to repartition/reformat your USB from Windows if you used any application that tried to clean the drive, such as <code>diskpart</code> or Rufus 2.9 or earlier.<br/>This is linked to the fact that the Windows "clean disk" command (<code>IOCTL_DISK_CREATE_DISK</code>) does not properly erase all of the MBR/GPT structures and leaves artefacts behind that Windows cannot handle properly. Unfortunately, this means that the only option to recover your drive is to erase it in Linux...<br/>Rufus 2.10 will include a workaround, so that, at the very least, it does not leave your drive inoperable from Windows, after trying to reformat a drive where Chromium was installed. But, because this is essentially a Windows bug, you will need to be cautious about which application you use to repartition or reformat a drive after installing Chromium on it.
 
