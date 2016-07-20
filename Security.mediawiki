@@ -87,31 +87,28 @@ When it comes to the local behaviour of the Rufus application itself, one of our
 
 We do understand that such restrictive behaviour is somewhat different from what other similar application might choose to do, we believe that slightly inconveniencing some users as a result, by preventing them to perform an operation they wish to do (such as formatting any drive), is better than inconveniencing other users, by too easily allowing them to perform an operation they do not wish to do (such as reformatting a system drive).
 
-= Current identified risks =
+= Mitigated risks =
 
 == Download of Syslinux/GRUB resources ==
 
-[TODO: blurb about Syslinux being a PITA]. 
+In a somewhat unfortunate design choice, the Syslinux developers decided to completely separate the initial optical media boot loader from the disk/USB media boot loader. And while they did introduce a somewhat modular design further down the line (with modules that are compatible with both modes), with the introduction of Syslinux 5.x, they rendered these modules incompatible between versions (a bit as if, if you had an executable that ran on Windows 7, you found that it refused to run altogether on Windows 10). As to GRUB, its more monolithic (but more forgiving) design means that providing USB bootable support for a specific version usually requires providing a rather large (compared to Rufus) second stage bootloader.
 
-Currently, in some circumstances, Rufus will request a download for a GRUB or Syslinux file from our download servers. At this stage, the integrity of these downloads is not being checked (and the reason that makes an external download necessary also renders that any kind of check difficult, as it would need to apply to yet-to-be-released elements).
+All of this means that, in some circumstances, Rufus needs to request a download for a GRUB or Syslinux file from our download servers.
 
-We identify this as a potentially major security risk, which we want our users to be aware of, as this could lead to very serious compromise of important boot files. For instance, let's consider that a user wants to create a bootable USB with the latest version of tails, and that a government agency, which we will call the ASN, is trying to compromise their bootable drive. Even as the user took all precautions to validate that the version they obtained of the tails ISO is untouched, they may still run in the following scenario while using Rufus:
+We identified this as a potentially major security risk, as, if unmitigated, this could lead to very serious compromise of important boot files. For instance, let's consider that a user wants to create a bootable USB with the latest version of tails, and that a government agency, which we will hereby call the A.S.N., is looking for ways to compromise that user's bootable drive. Even if the user took all precautions to validate that the version they obtained of the tails ISO was untouched, they would still run in the following scenario, if Rufus didn't have any provisions against it:
 
 # User launches Rufus and selected the tails ISO then clicks start
 # Rufus alerts the user that it needs to download 2 Syslinux components from its server. These are low level components that are executed very early during the boot process (but only in BIOS/Legacy mode - in UEFI mode, these are not being used at all)
 # User accepts.
-# The ASN, which monitors traffic to the Rufus download server, detects the request and injects its own version of the files instead of the ones from the servers
+# The A.S.N., which monitors traffic to the Rufus download server, detects the request and injects its own version of the files instead of the ones from the servers
 # Rufus completes the bootable drive creation, using the malicious files.
-# User boots tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which can set up a specific vulnerability, or take action to disclose the real identify of the tails user to the ASN, when they visit a site such as wikileaks, etc.
+# User boots tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which is then use to install a trojan, or take action to try to disclose the real identify of the tails user to the A.S.N., if they visit a site such as wikileaks, etc.
 
-Of course, this is a less than ideal situation, and we are still trying to devise a way to mitigate these concerns.
+Of course, this is a less than ideal situation, and, starting with Rufus 2.10, we have added a way to mitigate these concerns.
 
-While we believe that it is unlikely that actual tails users can be targeted this way (creating a first stage bootloader that can do what's described above, while still looking innocuous in size, seems like a next to impossible challenge), we can offer the following advice if you are worried:
+== Hash DB table mitigation ==
 
-# Disconnect from the internet when creating the flash drive. This will force Rufus to use its internal Syslinux files (which, as far as we know, should work in most cases).
-# Ensure that pure UEFI boot is used for booting
-# Write the ISO in DD mode if it's an ISOHybrid.
-# Validate that downloaded ldlinux.sys and ldlinux.bss
+With Rufus 2.10... (TODO)
 
 = Other =
 
@@ -119,9 +116,6 @@ While we believe that it is unlikely that actual tails users can be targeted thi
 
 We don't have reproducible builds implemented yet, primarily due to time constraints. But we are considering implementing those when we have the time to look into it.
 
-== Hash DB table ==
-
-We do have plans to add a SHA-256 table for the files we download from our servers, and that we know of at the time of the release of Rufus. This should ensure that we can report to users if their download from the server was safe, in case of a pre-existing file, as well as add a caution warning for unknown ones.
 
 
 
