@@ -30,52 +30,62 @@ The only exception to this, at this stage, are the [https://github.com/pbatard/u
 
 == Git ==
 
-Rufus uses <code>git</code> as its Version Control System. While this makes it convenient for anybody to access and verify the source (through the [https://github.com/pbatard/rufus github project]) it also makes it next to impossible for a malicious developer to try to insert a nefarious code change, as, through its use of hashes, <code>git</code> has an inherent built in security mechanism that prevents anyone from replacing old code without being noticed.
+Rufus uses <code>git</code> as its Version Control System.
 
-This means that, even if the main Rufus developer's machine gets hacked, it still wouldn't be possible from someone to add something malicious to the existing code, without being immediately detected.
+While this makes it convenient for anybody to access and verify the source (through the [https://github.com/pbatard/rufus github project]) it also makes it next to impossible for a malicious developer to try to insert a nefarious code change without being detected, as, through its use of hashes, <code>git</code> has an inherent built in security mechanism that prevents anyone from replacing old code without being noticed.
+
+This means that, even if the main Rufus developer's machine were to be compromised, it still wouldn't be possible from someone to add something malicious to the existing code, without being detected.
+
+Oh, and of course, as a source version control software, git offers anyone the ability to quickly and effortlessly duplicate the whole source tree, along with the full history of how each line of the code came into existence, to help confirm that, if there exist elements of code that may look out of place at first glance, these can be validated as having been inserted as part of a genuine feature, and not with alternate motives in mind.
 
 == Static analysis ==
 
-When it comes to ensuring that the application code it up to the highest security standards, Rufus also makes uses of [https://scan.coverity.com/ Coverity] as well as the Visual Studio static analysis tool to help identify security related issues. You can find the latest Coverity report for the project [https://scan.coverity.com/projects/pbatard-rufus here].  While it needs to be pointed out that, due to its single-user nature, identifying things such as buffer overflows is not as critical in Rufus as it is for a web application (since it's not potentially going to allow a malicious remote user to compromise a server or access other people's data), Rufus still does take the safety of user data seriously, and we are committed to identifying and fixing any valid bug reported by the various analysis tools we have at our disposal.
+When it comes to ensuring that the application code it up to the highest security standards, Rufus also makes uses of [https://scan.coverity.com/ Coverity] as well as the Visual Studio static analysis tool, to help identify potential security issues. For reference, you can find the latest Coverity report for the project [https://scan.coverity.com/projects/pbatard-rufus here].  While it needs to be pointed out that, due to its single-user nature, identifying things such as buffer overflows is not as critical in Rufus as it is for a web application (since it's not potentially going to allow a malicious remote user to compromise a server or access other people's data), Rufus still does take the safety of user data seriously, and, as the report does confirm, we are committed to identifying and fixing any valid bug reported by the various analysis tools we have at our disposal.
 
 == Security best practices ==
 
-As part of development, we also try to keep up to date with new threats that might be relevant for Rufus, by keeping alert to Windows applications vulnerability reports.
+During development, we also try to keep up to date with new threats that might be relevant for Rufus, by keeping alert to Windows applications vulnerability reports.
 
-For instance, when it was recently exposed that there could exist a vulnerability with using the default Windows mechanisms of loading of DLLs, if a user had been tricked to previously download a malicious DLL into their general download folder, we took the steps of adding explicit code in Rufus to alleviate that risk. We will of course continue to do something similar for threats that we deem relevant.
+For instance, when it was recently exposed that there could exist a vulnerability with using the default Windows mechanisms of loading of DLLs, if a user had been tricked to previously download a malicious DLL into their general download folder, we took the steps of adding explicit code in Rufus to alleviate that risk. 
+
+Of course, we apply the same alertness and proactive approach with regards to the Rufus web server, and will of course continue to do so for any threats that we deem relevant.
 
 = Digital Signatures =
 
 == Executable signature ==
 
-Rufus is digitally signed using both SHA-1 and SHA-256, which makes it impossible for someone to compromise the server and replace a download executable with a malicious version without being detected.
+Rufus is digitally signed using both SHA-1 and SHA-256, which should make it impossible for someone to compromise the server and replace a download executable with a malicious version without being detected.
 
-I should also point out that this is the reason why it doesn't make any sense to provide MD5 or SHA hashes of the Rufus executables on the website as these Hashes are '''already''' part of the signature and are automatically verified bu Windows every time the application launches.
+It needs to be pointed out that this is also the reason why it doesn't make any sense to provide MD5 or SHA hashes of the Rufus executables on the website, as hashes are '''already''' part of the signature and are automatically verified by Windows, every time the application launches.
 
 == Update signature ==
 
-Because Rufus does have an auto-update feature, which may download and run a new version, one thing that also needs to be considered, especially when the application that is about to launch a new version already runs elevated, is that you should not just blindly run an executable you just downloaded. As such, to prevent the possibility of someone having compromised the download server providing users with malicious downloads, whenever a new update is being downloaded, Rufus does 2 things before allowing it to run:
+Rufus does have an auto-update feature, which may download and run a new version. Thus, one thing that also needs to be considered, especially because Rufus is an application that needs to run elevated, is that you can not just blindly trust an executable you just downloaded, even if it is from your own server, and run it. This is because there is no guarantee that someone many not be intercepting your communications and inserting their own malicious data.
+
+As such, to prevent the possibility of someone having compromised the download server (or the communication lines) with the intent of providing users with a malicious download, whenever a new update is being downloaded, Rufus does 2 things before allowing it to run:
 
 # Validate that the download has a digital signature and that it is valid
 # Check that the name for the digital signature is one that we expect (since it would be very difficult for someone to fake our identity for digital signatures, without being detected by the certification authority).
 
-This, we believe, ensures that, no matter what happens on the server, users can not be tricked into running a false update, that could compromise their system.
+This, we believe, ensures that, no matter what happens, users can not be tricked into running a false update, that could compromise their system.
 
 = General application behaviour =
 
 == User consent ==
 
-You may remember that, the first time you launched Rufus on a computer, the first thing you saw was a dialog asking you whether you wanted to enable the check for update. And if you clicked the "More Information" button on that dialog, you would see a paragraph detailing the small amount of data that may get collected when update checks are enabled (which while exceedingly minimal, is still being disclosed).
+The first time you launch Rufus on a new computer, the first thing you should see is a prompt asking you whether you want to enable the check for update. And if you click the "More Information" button on that prompt, you will see a paragraph detailing the exact amount of data that may get collected when update checks are enabled (which while being very minimal, is still being disclosed in full).
 
-This is being done because we believe that applications must also be 100% transparent about nay data they collect, if they are collecting data, and furthermore, that they should always be opt-in when it comes to data collection, no matter how small that collection is, whilst giving users an option to opt-out from it altogether. Therefore this is what Rufus does.
+This is done because we firmly believe that applications should be 100% transparent about the data they collect, if they are collecting data, and furthermore, that a data collection process should always be opt-in, no matter how small that collection is, and provide users with the option to opt-out from it altogether.
 
-The only small exception you may see to this rule (because we were asked to do so) is in case you downloaded the file labelled <code>rufus.exe</code>, instead of one of the regular <code>rufus-#.#.exe</code> and is detailed [[FAQ#Rufus_connects_to_the_internet_but_I_never_allowed_it_to__why|in the FAQ]].
+The only small exception you may see to this rule (because we were asked to do so, and see it as a reasonable compromise) is in case you downloaded the file labelled <code>rufus.exe</code>, instead of one of the regular <code>rufus-#.#.exe</code> and is detailed [[FAQ#Rufus_connects_to_the_internet_but_I_never_allowed_it_to__why|in the FAQ]].
 
-At this stage we also feel that, because we mentioned the loaded word of "data collection", we have to stress out that the data we "collect" is really the minimal data we need for provide an update (current version of Rufus, IP address &mdash; which is collected automatically by the web server, OS version), and that the only use we make of this data is for '''private''' usage statistics. We don't provide this data to any third party, nor do we use it to identify individual users. Mostly, we use the data to find trends in Windows OS usage, usage uptake for the new versions of Rufus, and which countries seem to be using Rufus the most. That's really about it.
+At this stage we also feel that, because we mentioned the loaded word of "data collection", we should stress out that the data we "collect" is really the minimal data we need to check for a new update (current version of Rufus, IP address &mdash; which is collected automatically by the web server, OS version), and that the only use we make of this data, besides the update check process itself, is for '''private''' usage statistics. We do not provide any of this data to any third party, nor do we use it to identify individual users. Mostly, we use this data to find trends in Windows OS usage, usage uptake for the new versions of Rufus, as well as get an idea of the countries that seem to be using Rufus the most. That's really all there is about it.
 
 == Data preservation ==
 
-Our prime goal while designing Rufus is to ensure that you don't voluntary or involuntarily lose data that you didn't mean to lose. [TODO: yada]
+When it comes to the local behaviour of the Rufus application itself, one of our prime goals is to ensure that you don't voluntary or involuntarily lose data that you didn't mean to lose. As such, there are various behaviours being employed in the code to try to ensure that, even if there is a bug, it shouldn't be possible for Rufus to start formatting a system disk by mistake (such as your <code>C:</code> drive), and further more, we also make sure that we limit the number of drives that are listed by default to only the ones we can readily identify as USB flash drives, virtual drives, or memory cards (with users having to explicitly perform an action if they want to expand that list). For instance, we also try to differentiate USB flash drives from USB hard drives, to prevent the possibility of an external backup drive being formatted, if both such a drive and a flash drive are being plugged at the same time.
+
+We do understand that such restrictive behaviour is somewhat different from what other similar application might choose to do, we believe that slightly inconveniencing some users as a result, by preventing them to perform an operation they wish to do (such as formatting any drive), is better than inconveniencing other users, by too easily allowing them to perform an operation they do not wish to do (such as reformatting a system drive).
 
 = Current identified risks =
 
