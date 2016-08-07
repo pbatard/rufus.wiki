@@ -75,7 +75,7 @@ This, we believe, ensures that, no matter what happens, users can not be tricked
 
 = General application behaviour =
 
-== User consent ==
+== Data Collection and User Consent ==
 
 The first time you launch Rufus on a new computer, the first thing you should see is a prompt asking you whether you want to enable the check for update. And if you click the "More Information" button on that prompt, you will see a paragraph detailing the exact amount of data that may get collected when update checks are enabled (which while being very minimal, is still being disclosed in full).
 
