@@ -4,7 +4,7 @@ The purpose of this page is to describe the various security and safety measures
 
 As you should be aware, anything that can install code that runs as a bootloader makes it a critical part of the chain of trust in computing. After all, it only takes a compromised bootloader to compromise a whole computer, regardless of the security software that may be installed on it. As such, any application that creates bootable devices, which is one of the most common usages of Rufus, must be be able to demonstrate to its users that it is beyond the speck of any doubts regarding what gets installed on bootable devices.
 
-This page is therefore written to help you understand that, even if you think that not much might be going on on the security front regarding an application such as Rufus, there is actually more than meets the eye, and to give you some pointers that, we hope, will help you confirm by yourself that it simply cannot do anything nefarious without your knowledge.
+This page is therefore written to help you understand that, even if you think that not much is going on behind the scenes, regarding security in an application like Rufus, there is actually more than meets the eye, and to give you some pointers that, we hope, will help you confirm by yourself that it simply cannot do anything nefarious without your knowledge.
 
 = Open Source =
 
