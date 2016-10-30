@@ -123,9 +123,9 @@ Using existing './rufus_files/syslinux-6.03/20150819/ldlinux.bss' ✓
 The ✓ above means that Rufus validated the SHA-256 of the downloaded content and found that it matched one of the entries it has in its dabase.
 If instead, you were to see a ✗, it means one of a following:
 
-- The downloaded file is more recent than something we had on the server had the time of the release. For instance, if Syslinux 7.01 were to released tomorrow, and you happened to have a distro that uses 7.01, you would see an ✗ even if the file you downloaded is identical to the one I placed on the server, since the DB goes only as far as files that were present at the time of the release
-- Your download is corrupted (can happen if you have one of these firewalls that alters content)
-- Someone is doing something very nasty with the files your are downloading.
+* The downloaded file is more recent than something we had on the server had the time of the release. For instance, if Syslinux 7.01 were to released tomorrow, and you happened to have a distro that uses 7.01, you would see an ✗ even if the file you downloaded is identical to the one I placed on the server, since the DB goes only as far as files that were present at the time of the release
+* Your download is corrupted (can happen if you have one of these firewalls that alters content)
+* Someone is doing something very nasty with the files your are downloading.
 
 At any rate, if you are a security conscious user, you'll probably want to check if there are any ✗'s in your log and decide for yourself whether you want to proceed...
 
