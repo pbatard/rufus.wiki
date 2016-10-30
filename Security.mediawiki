@@ -62,6 +62,8 @@ Rufus is digitally signed using both SHA-1 and SHA-256, which should make it imp
 
 It needs to be pointed out that this is also the reason why it doesn't make any sense to provide MD5 or SHA hashes of the Rufus executables on the website, as hashes are '''already''' part of the signature and are automatically verified by Windows, every time the application launches.
 
+Also, the combined use of a digital signature with an application that is fully Open Source makes it exceedingly easy to demonstrate, __with proof__, whether the application contains something nefarious, so if you see reports such as "OMG, Antivirus X classified Rufus as a troyan!!!", with little evidence to substantiate this claim, whereas it IS exceedingly very easy to compile a version from source and then compare it with the official one to highlight alleged malicious differences, you can almost certainly dismiss such as claim as either another [https://en.wikipedia.org/wiki/False_positives_and_false_negatives#False_positive_error false positive] or mere [https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt FUD].
+
 == Update signature ==
 
 Rufus does have an auto-update feature, which may download and run a new version. Thus, one thing that also needs to be considered, especially because Rufus is an application that needs to run elevated, is that you can not just blindly trust an executable you just downloaded, even if it is from your own server, and run it. This is because there is no guarantee that someone many not be intercepting your communications and inserting their own malicious data.
