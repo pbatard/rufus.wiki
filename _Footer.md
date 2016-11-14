@@ -1,0 +1,1 @@
+![TEST](https://cdn.rawgit.com/wiki/pbatard/rufus/images/cc-by-sa.svg)
