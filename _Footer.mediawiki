@@ -1,1 +1,1 @@
-[[https://raw.githubusercontent.com/wiki/pbatard/rufus/images/cc-by-sa.svg|none|frame|CC-BY-SA]]
+[[https://cdn.rawgit.com/wiki/pbatard/rufus/images/cc-by-sa.svg|none|frame|CC-BY-SA]]
