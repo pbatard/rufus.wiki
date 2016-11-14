@@ -1,0 +1,1 @@
+![CC-BY-SA](images/cc-by-sa.svg)
