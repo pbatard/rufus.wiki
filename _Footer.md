@@ -1,1 +1,1 @@
-![TEST](https://cdn.rawgit.com/wiki/pbatard/rufus/images/cc-by-sa.svg)
+[![TEST](https://cdn.rawgit.com/wiki/pbatard/rufus/images/cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
