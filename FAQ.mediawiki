@@ -153,7 +153,7 @@ This is also the reason why when Rufus downloads an update, it always pick the "
 
 Now, if you're still confused about what the above means, then you should probably just use the standard version of Rufus. Portability is really __ONLY__ for people who need to work with an application on __multiple computers__, and want to have their settings preserved as they do so. If that doesn't apply to you, then you should simply download the standard version.
 
-== How comes the portable and regular version are binary identical? ==
+== How comes the portable and regular versions are binary identical? ==
 
 That's because the way Rufus detects whether it should run in portable or regular mode is by checking the '''file name''' of the executable. The way it works is like this: if the file name contains the letter <code>p</code>, then the code will run in portable mode. And if there is no <code>p</code>, then regular mode is used. As a matter of fact, on the web server, the download for the portable version is just a symbolic link to the regular version, with a <code>p</code> added to the name, so of course the binaries will always be identical.
 
