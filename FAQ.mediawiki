@@ -69,11 +69,7 @@ The current plan is to embed the translation of what '''I''' (and [https://www.m
 
 Entries in bold & blue have already been integrated and are available in the current version (or will be available in the next version).
 
-Entries in bold & black are languages that somebody volunteered to translate and that are (hopefully)  being worked on.
-
-Entries that are not in bold are languages that either nobody volunteered to translate or that a previous volunteer decided to drop (unfortunately, it does happen). If you think you can translate Rufus in one of these languages, I am '''very''' interested in hearing from you! Please see the [[Localization|localization guide]] if you think you might be interested, to find out what translating Rufus will require from you.
-
-Depending on how much space all of these translations take (each one adds about 5 KB to the executable), as well as translator availability, I may add or remove some languages from this list. But for now, this is the current line up, and I can only express my sincere thanks to all the people who contributed to all of these translations!
+As you can see, the table is complete, which means that all of the languages I have been wanting to see Rufus translated into are now supported. I can only express my sincere thanks to all the people who contributed to these translations!
 
 {|
 | '''[https://github.com/pbatard/rufus/commit/4b352fd8a4839ba421bae5be27c3fd7f2690aeee Arabic]'''
