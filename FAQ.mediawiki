@@ -139,7 +139,9 @@ First of all, I think I need to define what '''portability''' is, because a lot 
 
 '''A portable application is an application which gives you the ability to carry and preserve your settings when moving from one computer to the next.'''
 
-That's it. That's all a '''portable''' application does. Especially, if you are expecting that portability says anything about NOT writing into the registry on Windows, you are very mistaken. Most of the time, that means that the application will write its settings to a text file (such as a <code>.ini</code> file on Windows) that you can carry around with the software, as you move from one computer to another.
+That's it. That's all a '''portable''' application does.
+
+Thus, if you are expecting that portability implies anything about NOT writing into the registry on Windows, you are very mistaken. Most of the time, that means that the application will write its settings to a text file (such as a <code>.ini</code> file on Windows) that you can carry around with the software, as you move from one computer to another.
 
 And so, with this having been clarified, I can explain that the regular version of Rufus is already 100% portable: If you happen to have a <code>rufus.ini</code> in the same directory as your Rufus executable (and even if it's an empty file), then Rufus will read and write its settings, such as the language you want to run the application into, or the other options that get preserved between sessions, into that file. I also have to stress out that, even when Rufus runs in portable mode, your registry will be modified, since this is NOT what portability is about.
 
