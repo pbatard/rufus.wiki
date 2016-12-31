@@ -147,7 +147,7 @@ Then, why provide a portable version at all, you say? Well, this brings us to th
 
 This is also the reason why when Rufus downloads an update, it always pick the "regular" version, even if the version you were running was the "portable" one, as you will already have a <code>rufus.ini</code>, therefore, the new "regular" version that is downloaded will continue to run in portable mode.
 
-Now, if you're still confused about what the above means, then you should probably just use the standard version of Rufus. Portability is really __ONLY__ for people who need to work with an application on __multiple computers__, and want to have their settings preserved as they do so. If that doesn't apply to you, then you should simply download the standard version.
+Now, if you're still confused about what the above means, then you should probably just use the standard version of Rufus. Portability is really '''ONLY''' for people who need to work with an application on '''multiple computers''', and want to have their settings preserved as they do so. If that doesn't apply to you, then you should just download the standard version.
 
 == How comes the portable and regular versions are binary identical? ==
 
