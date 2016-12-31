@@ -135,7 +135,7 @@ If you are an advanced user, you can of course use the log to find additional in
 
 == What is the difference between the portable and the regular version? ==
 
-First of all, I think I need to define what '''portability''' is all about, because a lot of people (including Wikipedia) use a wrong definition, and completely miss the point of what a '''portable''' application is really about.
+First of all, I think I need to define what '''portability''' is, because a lot of people (including Wikipedia) use a wrong definition, and completely miss the point of what a '''portable''' application is really about.
 
 '''A portable application is an application which gives you the ability to carry and preserve your settings when moving from one computer to the next.'''
 
