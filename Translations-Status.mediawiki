@@ -3,82 +3,81 @@ This page lists the current translation status for the main languages. Entries i
 {|
 ! Language !! Current Version !! Homepage?
 |-
-| English || 1.0.20 || BASE
+| English || 1.0.21 || BASE
 |-
 | Arabic || '''1.0.18''' (NO TRANSLATOR) || Y
 |-
-| Azerbaijani (Latin) || 1.0.20 || Y
+| Azerbaijani (Latin) || '''1.0.20''' || Y
 |-
-| Bulgarian || 1.0.20 || Y
+| Bulgarian || '''1.0.20''' || Y
 |-
-| Chinese (Simplified) || 1.0.20 || Y
+| Chinese (Simplified) || '''1.0.20''' || Y
 |-
-| Chinese (Traditional) || 1.0.20 || Y
+| Chinese (Traditional) || '''1.0.20''' || Y
 |-
-| Croatian || 1.0.20 || Y
+| Croatian || '''1.0.20''' || Y
 |-
-| Czech || 1.0.20 || Y
+| Czech || '''1.0.20''' || Y
 |-
 | Danish || '''1.0.19''' || Y
 |-
-| Dutch || 1.0.20 || Y
+| Dutch || '''1.0.20''' || Y
 |-
-| Finnish || 1.0.20 || Y
+| Finnish || '''1.0.20''' || Y
 |-
-| French || 1.0.20 || Y
+| French || 1.0.21 || Y
 |-
-| German || 1.0.20 || Y
+| German || '''1.0.20''' || Y
 |-
-| Greek || 1.0.20 || Y
+| Greek || '''1.0.20''' || Y
 |-
-| Hebrew || '''N/A''' (NO TRANSLATOR) || '''N'''
+| Hebrew || '''1.0.20''' || Y
 |-
-| Hungarian || 1.0.20 || Y
+| Hungarian || '''1.0.20''' || Y
 |-
-| Indonesian || 1.0.20 || Y
+| Indonesian || '''1.0.20''' || Y
 |-
-| Italian || 1.0.20 || Y
+| Italian || '''1.0.20''' || Y
 |-
-| Japanese || 1.0.20 || Y
+| Japanese || '''1.0.20''' || Y
 |-
-| Korean || 1.0.20 || Y
+| Korean || '''1.0.20''' || Y
 |-
-| Latvian || 1.0.20 || Y
+| Latvian || '''1.0.20''' || Y
 |-
-| Lithuanian || 1.0.20 || Y
+| Lithuanian || '''1.0.20''' || Y
 |-
 | Malay || '''1.0.19''' (NO TRANSLATOR) || Y
 |-
-| Norwegian || 1.0.20 || Y
+| Norwegian || '''1.0.20''' || Y
 |-
-| Persian || 1.0.20 || Y
+| Persian || '''1.0.20''' || Y
 |-
-| Polish || 1.0.20 || Y
+| Polish || '''1.0.20''' || Y
 |-
-| Portuguese (Brazil) || 1.0.20 || Y
+| Portuguese (Brazil) || '''1.0.20''' || Y
 |-
-| Portuguese (Portugal) || 1.0.20 || Y
+| Portuguese (Portugal) || '''1.0.20''' || Y
 |-
-| Romanian || 1.0.20 || Y
+| Romanian || '''1.0.20''' || Y
 |-
-| Russian || 1.0.20 || Y
+| Russian || '''1.0.20''' || Y
 |-
-| Serbian (Latin) || 1.0.20 || Y
+| Serbian (Latin) || '''1.0.20''' || Y
 |-
-| Slovak || 1.0.20 || Y
+| Slovak || '''1.0.20''' || Y
 |-
-| Slovenian || 1.0.20 || Y
+| Slovenian || '''1.0.20''' || Y
 |-
-| Spanish || 1.0.20 || Y
+| Spanish || '''1.0.20''' || Y
 |-
-| Swedish || 1.0.20 || Y
+| Swedish || '''1.0.20''' || Y
 |-
-| Thai || 1.0.20 || Y
+| Thai || '''1.0.20''' || Y
 |-
-| Turkish || 1.0.20 || Y
+| Turkish || '''1.0.20''' || Y
 |-
-| Ukrainian || 1.0.20 || Y
+| Ukrainian || '''1.0.20''' || Y
 |-
-| Vietnamese || 1.0.20 || Y
+| Vietnamese || '''1.0.20''' || Y
 |}
-
