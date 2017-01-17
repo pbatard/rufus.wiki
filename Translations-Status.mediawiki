@@ -17,7 +17,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Croatian || '''1.0.20''' || Y
 |-
-| Czech || '''1.0.20''' || Y
+| Czech || 1.0.21 || Y
 |-
 | Danish || '''1.0.19''' || Y
 |-
@@ -27,7 +27,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | French || 1.0.21 || Y
 |-
-| German || '''1.0.20''' || Y
+| German || 1.0.21 || Y
 |-
 | Greek || '''1.0.20''' || Y
 |-
@@ -37,7 +37,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Indonesian || '''1.0.20''' || Y
 |-
-| Italian || '''1.0.20''' || Y
+| Italian || 1.0.21 || Y
 |-
 | Japanese || '''1.0.20''' || Y
 |-
@@ -49,15 +49,15 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Malay || '''1.0.19''' (NO TRANSLATOR) || Y
 |-
-| Norwegian || '''1.0.20''' || Y
+| Norwegian || 1.0.21 || Y
 |-
 | Persian || '''1.0.20''' || Y
 |-
 | Polish || '''1.0.20''' || Y
 |-
-| Portuguese (Brazil) || '''1.0.20''' || Y
+| Portuguese (Brazil) || 1.0.21 || Y
 |-
-| Portuguese (Portugal) || '''1.0.20''' || Y
+| Portuguese (Portugal) || 1.0.21 || Y
 |-
 | Romanian || '''1.0.20''' || Y
 |-
@@ -75,7 +75,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Thai || '''1.0.20''' || Y
 |-
-| Turkish || '''1.0.20''' || Y
+| Turkish || 1.0.21 || Y
 |-
 | Ukrainian || '''1.0.20''' || Y
 |-
