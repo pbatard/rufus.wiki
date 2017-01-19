@@ -23,7 +23,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Dutch || '''1.0.20''' || Y
 |-
-| Finnish || '''1.0.20''' || Y
+| Finnish || 1.0.21 || Y
 |-
 | French || 1.0.21 || Y
 |-
@@ -73,7 +73,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Swedish || 1.0.21 || Y
 |-
-| Thai || '''1.0.20''' || Y
+| Thai || 1.0.21 || Y
 |-
 | Turkish || 1.0.21 || Y
 |-
