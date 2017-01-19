@@ -82,7 +82,7 @@ Before you start a new translation of Rufus, you should:
 
 # Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here], start it and check the log for a line starting with <code>Locale ID</code>, also known as <code>LCID</code> (e.g. if running Rufus on an ''English'' system, you may see a line such as <code>Locale ID 0x0409</code>).
 # Download the [https://github.com/pbatard/rufus/raw/master/res/localization/rufus.loc <code>rufus.loc</code>] file (click on the link) and save it in the same directory where you have the Rufus executable.<br />'''IMPORTANT:''' Your browser may save the file in UNIX mode (line breaks using LF) so you will have to first convert the file into DOS mode (CRLF). You can do this conversion using the free text editor [http://notepad-plus-plus.org/download/ Notepad++] and make sure the following are enabled:
-## In the ''Encoding'' menu, make sure ''Encode to UTF-8 without BOM'' is selected.
+## In the ''Encoding'' menu, make sure ''Encode in UTF-8'' is selected.
 ## In the ''Edit'' menu, under ''EOL Conversion'' make sure ''Windows Format'' is selected.
 # Copy the lines between <code>### TRANSLATOR START COPY ###</code> and <code>### TRANSLATOR END COPY ###</code> and paste them at the end of the file. 
 # Edit the <code>l</code> line in the section you copied and set the language tag and other parameters according to your language. Please refer to the documentation for the <code>l</code> command below. Basically you should:
