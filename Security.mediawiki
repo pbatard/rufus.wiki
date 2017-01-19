@@ -114,7 +114,7 @@ Of course, this is a less than ideal situation, and, starting with Rufus 2.10, w
 
 == Hash DB table mitigation ==
 
-As mentioned above, with Rufus 2.10 downloaded content is validated through the use of a database, which is embedded in Rufus, and which includes the SHA-256 hashes for all the downloadable files that resided on the server at the time of the release (and because the executable is digitally signed, it is impossible for someone to alter the DB content without being detected). So, for instance, if you are creating a bootable USB from a tails 2.4 ISO, which happens to use the release version of Syslinux 6.03 (the files for which are currently available on the server), you'll see something like this in the log:
+As mentioned above, with Rufus 2.10 and later, downloaded content is validated through the use of a database, which is embedded in Rufus, and which includes the SHA-256 hashes for all the downloadable files that resided on the server at the time of the release (and because the executable is digitally signed, it is impossible for someone to alter the DB content without being detected). So, for instance, if you are creating a bootable USB from a tails 2.4 ISO, which happens to use the release version of Syslinux 6.03 (the files for which are currently available on the server), you'll see something like this in the log:
 <pre>
 Using existing './rufus_files/syslinux-6.03/20150819/ldlinux.sys' ✓
 Using existing './rufus_files/syslinux-6.03/20150819/ldlinux.bss' ✓
@@ -123,7 +123,7 @@ Using existing './rufus_files/syslinux-6.03/20150819/ldlinux.bss' ✓
 The ✓ above means that Rufus validated the SHA-256 of the downloaded content and found that it matched one of the entries it has in its dabase.
 If instead, you were to see a ✗, it means one of a following:
 
-* The downloaded file is more recent than something we had on the server had the time of the release. For instance, if Syslinux 7.01 were to released tomorrow, and you happened to have a distro that uses 7.01, you would see an ✗ even if the file you downloaded is identical to the one I placed on the server, since the DB goes only as far as files that were present at the time of the release
+* The downloaded file is more recent than something we had on the server had the time of the release. For instance, if Syslinux 7.01 was to be released tomorrow, and you happened to have a distro that uses 7.01, you would see an ✗ even if the file you downloaded is identical to the one I placed on the server, since the DB goes only as far as files that were present at the time of the release
 * Your download is corrupted (can happen if you have one of these firewalls that alters content)
 * Someone is doing something very nasty with the files your are downloading.
 
