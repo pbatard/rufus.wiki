@@ -609,6 +609,7 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 
 == Software ==
 
+* [http://event.asus.com/mb/2010/The_Best_USB3_Experience/The_UASP_For_USB3.0.htm ASUS USB 3.0 Boost Storage Driver]
 * [https://www.avira.com/en/support-for-home-knowledgebase-detail/kbid/1532 Avira Antivirus]
 * [http://www.bitdefender.com/support/bitdefender-business-client.html Bit Defender Client Security]
 * [https://www.piriform.com/defraggler Defraggler]
