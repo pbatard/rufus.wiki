@@ -15,7 +15,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Chinese (Traditional) || 1.0.21 || Y
 |-
-| Croatian || '''1.0.20''' || Y
+| Croatian || 1.0.21 || Y
 |-
 | Czech || 1.0.21 || Y
 |-
