@@ -43,7 +43,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Korean || '''1.0.20''' || Y
 |-
-| Latvian || '''1.0.20''' || Y
+| Latvian || 1.0.21 || Y
 |-
 | Lithuanian || '''1.0.20''' || Y
 |-
