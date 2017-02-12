@@ -238,11 +238,9 @@ With all the other USB formatting & boot utilities I know off being larger than 
 
 I'm hoping that this goal is worth a couple extra seconds of your time...
 
-== Do you plan to support internal HDDs/SSDs or non USB card readers? ==
+== Do you plan to support internal HDDs/SSDs? ==
 
-'''Experimental''' non-USB card reader support was added in Rufus 2.8. Hopefully, this should work well enough, but if you encounter an issue, please use the [https://github.com/pbatard/rufus/issues GitHub issue tracker] (after using <code>Alt</code>-<code>.</code> to enable additional debug in the log, and posting the log).
-
-For internal HDDs/SSDs on the other hand, the answer is: '''No'''
+'''No'''
 
 Rufus is very much designed to work removable drives (as well as VHDs), to avoid the possibility of non tech-savvy people seeing a drive and formatting it, without realizing that it was an internal drive containing valuable data, rather than the external drive or card they just plugged in.
 
