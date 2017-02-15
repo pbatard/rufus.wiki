@@ -19,7 +19,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Czech || 1.0.21 || Y
 |-
-| Danish || '''1.0.19''' || Y
+| Danish || '''1.0.19''' (NO TRANSLATOR) || Y
 |-
 | Dutch || 1.0.21 || Y
 |-
@@ -41,7 +41,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Japanese || 1.0.21 || Y
 |-
-| Korean || '''1.0.20''' || Y
+| Korean || 1.0.21 || Y
 |-
 | Latvian || 1.0.21 || Y
 |-
