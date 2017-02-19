@@ -1,0 +1,1 @@
+I can write a Qt interface for the Linux version of Rufus
