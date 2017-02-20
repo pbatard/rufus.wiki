@@ -230,11 +230,11 @@ I.e. do you plan to offer 2 versions, one that includes all languages, and anoth
 
 '''No'''
 
-First of all, you should understand that even when all the planned native translations are completed, they should not occupy more than 200 KB of the total size of Rufus. That means that, unless you are downloading from a V56 modem, at worst this will only add a couple extra seconds to your download, which isn't that much.
+First of all, you should understand that the native translations occupy less than 250 KB of the total size of Rufus. That means that, unless you are downloading from a V56 modem, at worst this will only add a couple extra seconds to your download, which isn't that much.
 
-With all the other USB formatting & boot utilities I know off being larger than 1 MB in size, I don't really see adding 200 KB, so that you can simply provide a copy of Rufus to your Korean, Finnish or Brazilian neighbour, should they ever need it, and have them run it in their preferred language, as that big a price to pay.
+With all the other USB formatting & boot utilities I know of being larger than 1 MB in size, I don't really see adding 250 KB, so that you can simply provide a copy of Rufus to your Korean, Finnish or Brazilian neighbour, should they ever need it, and have them run it in their preferred language, as that big a price to pay.
 
-[http://answers.yahoo.com/question/index?qid=20080212121243AAmtWFP As you should know], only about 25% of the world population actually speaks English as a first or secondary language. That is why, even if these extra 200K seem to slightly inconvenience some people, I consider it a much more important goal to ensure that a large part of the remaining 75% of the world can use the same copy of Rufus in a language they are familiar with!
+[http://answers.yahoo.com/question/index?qid=20080212121243AAmtWFP As you should know], only about 25% of the world population actually speaks English as a first or secondary language. That is why, even if the extra 250K might be seen as an inconvenience to some people, I consider it a much more important goal to ensure that a large part of the remaining 75% of the world can use the same copy of Rufus in a language they are familiar with!
 
 I'm hoping that this goal is worth a couple extra seconds of your time...
 
@@ -593,7 +593,7 @@ The following images (ISO, DD) are either incompatible or have been known to cau
 
 == Problematic Images ==
 
-* [http://chromium.arnoldthebat.co.uk/ Chromium/ChromeOS images]<br/>While the image can be written successfully in DD Image mode, once written you will '''NOT''' be able to repartition/reformat your USB from Windows if you used any application that tried to clean the drive, such as <code>diskpart</code> or Rufus 2.9 or earlier.<br/>This is linked to the fact that the Windows "clean disk" command (<code>IOCTL_DISK_CREATE_DISK</code>) does not properly erase all of the MBR/GPT structures and leaves artefacts behind that Windows cannot handle properly. Unfortunately, this means that the only option to recover your drive is to erase it in Linux...<br/>Rufus 2.10 will include a workaround, so that, at the very least, it does not leave your drive inoperable from Windows, after trying to reformat a drive where Chromium was installed. But, because this is essentially a Windows bug, you will need to be cautious about which application you use to repartition or reformat a drive after installing Chromium on it.
+* [http://chromium.arnoldthebat.co.uk/ Chromium/ChromeOS images]<br/>While the image can be written successfully in DD Image mode, once written you will '''NOT''' be able to repartition/reformat your USB from Windows if you used any application that tried to clean the drive, such as <code>diskpart</code> or Rufus 2.9 or earlier.<br/>This is linked to the fact that the Windows "clean disk" command (<code>IOCTL_DISK_CREATE_DISK</code>) does not properly erase all of the MBR/GPT structures and leaves artefacts behind that Windows cannot handle properly. Unfortunately, this means that the only option to recover your drive is to erase it in Linux...<br/>Rufus 2.10 and later include a workaround, so that, at the very least, it does not leave your drive inoperable from Windows, after trying to reformat a drive where Chromium was installed. But, because this is essentially a Windows bug, you will need to be cautious about which application you use to repartition or reformat a drive after installing Chromium on it.
 
 = List of hardware and software Rufus isn't compatible with =
 
