@@ -544,7 +544,7 @@ You can display advanced options by clicking on the white arrow near ''Format Op
 
 Then by, selecting the relevant option in the ''Create a bootable disk'' dropdown, this mode also gives you the ability to install:
 * a '''blank''' Syslinux bootloader
-* a '''blank''' Grub/Grub4DOS bootloader
+* a '''blank''' Grub/Grub4DOS bootloader (<code>grldr</code>)
 * a '''blank''' ReactOS bootloader (<code>freeldr</code>)
 * a '''blank''' UEFI:NTFS bootloader
 
