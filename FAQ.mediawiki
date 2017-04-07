@@ -303,6 +303,16 @@ The LARGE WARNING that appears before the formatting operation starts does state
 
 All versions of Rufus above 1.4.4 will also produce a very '''clear''' extra warning that lets you know that all partitions will be destroyed. So if you happen to lose data because you '''assumed''' that a drive meant only a single volume or partition, it's because you didn't pay enough attention what Rufus was telling you.
 
+== Why does Rufus need to delete all partitions/volume when creating a bootable drive? ==
+
+The goal of Rufus is to ensure that your USB is gonna boot, period. As a result, it is not going to take any shortcuts that might jeopardize that goal.
+
+Unfortunately, what most people don't seem to realize, who aren't familiar with the myriad of boot methods and the many ways in which they can fail, is that, the best way to ensure that a device will boot is to always start from a clean slate. In essence, that means completely repartitioning and reformatting the drive.
+
+So, while trying to preserve existing data and partitions might theoretically work, '''in a limited set of cases''', most of the time, trying to do so will be a major hindrance to ensuring proper boot, and I can guarantee that, regardless of how smart the application that creates your boot device is, the only thing you are going to gain is that you will run in some weird errors, that are gonna take a lot of time and effort to troubleshoot, which you wouldn't have gotten with a utility that always repartitions and reformat your drive, in accordance with the specifics of the image you are trying to boot.
+
+Therefore, if you don't want your drive to be repartitioned and reformatted, then I will kindly ask that you use another application.
+
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
 OK, first of all, you can tell Rufus '''not''' to create an <tt>autorun.inf</tt> by unchecking the ''Create extended label and icon file'' in the ''Format Options''. So Rufus does not force the creation of an <tt>autorun.inf</tt> file if you don't want one.
