@@ -389,7 +389,7 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
-Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO format Rufus doesn't support are very custom and not used very much.
+Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO types Rufus doesn't support are very custom and not used very much.
 
 However, if the bootable content is DOS based, which would be the case for most unsupported El Torito bootable ISOs, you can usually work around the limitation, by doing the following. For this example, I am going to use the [http://www.seagate.com/support/downloads/item/seatools-dos-master/ SeaTools for DOS] bootable ISO image provided by Seagate. The other tool that you should also have installed for the following is the invaluable [http://www.7-zip.org/ 7-zip].
 
