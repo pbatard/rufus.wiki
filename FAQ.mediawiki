@@ -185,9 +185,9 @@ Since version 1.4.7, Rufus can be used with Microsoft Virtual Hard Drives (VHD o
 Note that a VHD will not be unmounted on reboot. If you want to remount it after a reboot, you can follow the same steps as above, making sure to point to your existing <code>.vhd</code> file.
 Also, if you want unmount a VHD without having to reboot, you should right click on the VHD disk in ''Disk Manager'', and select ''Detach VHD''.
 
-== ''Blah'' UEFI ''Blah'' FAT32 ''Blah'' Rufus should ''Blah''! ==
+== Blah UEFI Blah FAT32 Blah Rufus should Blah! ==
 
-Okay, let's just start by getting this out of the way: '''WHAT YOU HAVE READ ON THE INTERNET <u>IS</u> WRONG!!!'''
+Okay, let's just start by getting this out of the way: '''WHAT YOU HAVE READ ON THE INTERNET <u>IS</u> WRONG.'''
 
 '''NO''', UEFI does NOT force the use of FAT32 for boot. As a matter of fact you can just go out there, and buy an intel NUC PC, and you'll find that it'll boot an NTFS drive, in pure UEFI mode, without any issues. And this is not in any way because the intel NUC UEFI firmware deviates from UEFI the specs. On the contrary, since it comes from intel, you bet that it is as compliant with the UEFI specs as can be.
 
