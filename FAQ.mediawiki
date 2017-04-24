@@ -305,17 +305,7 @@ The reason for that is, every single release of Rufus, one of the various Antivi
 
 This means that, if you want me to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''human person''', working for your security solution, that actually confirms it and can provide technical details about the malware. If not, I will just point you to this and ignore your report.
 
-== Does Rufus delete all partitions/volumes when it formats a drive? ==
-
-'''Of course it does!'''
-
-If you are assuming that Rufus will preserve partitions and only format the first one, then you are not reading the warning message properly. Rufus always deletes ALL partitions when formatting, as it needs to overwrite the bootloader and MBR/GPT table, which is the section of the disk that contains the partitioning information.
-
-The LARGE WARNING that appears before the formatting operation starts does states that all data on the '''DRIVE''' will be deleted. A drive encompasses ALL the volumes/partitions.
-
-All versions of Rufus above 1.4.4 will also produce a very '''clear''' extra warning that lets you know that all partitions will be destroyed. So if you happen to lose data because you '''assumed''' that a drive meant only a single volume or partition, it's because you didn't pay enough attention what Rufus was telling you.
-
-== Why does Rufus need to delete all partitions/volume when creating a bootable drive? ==
+== Why does Rufus need to delete all partitions/volumes when creating a bootable drive? ==
 
 The goal of Rufus is to ensure that your USB is gonna boot, period. As a result, it is not going to take any shortcuts that might jeopardize that goal.
 
@@ -324,6 +314,8 @@ Unfortunately, what most people don't seem to realize, who aren't familiar with 
 So, while trying to preserve existing data and partitions might theoretically work, '''in a limited set of cases''', most of the time, trying to do so will be a major hindrance to ensuring proper boot, and I can guarantee that, regardless of how smart the application that creates your boot device is, the only thing you are going to gain is that you will run in some weird errors, that are gonna take a lot of time and effort to troubleshoot, which you wouldn't have gotten with a utility that always repartitions and reformat your drive, in accordance with the specifics of the image you are trying to boot.
 
 Therefore, if you don't want your drive to be repartitioned and reformatted, then I will kindly ask that you use another application.
+
+Also, please be mindful  that all versions of Rufus above 1.4.4 produce a very '''clear''' extra warning that lets you know that all partitions will be destroyed. Therefore, if you happened to lose data because you '''assumed''' that a drive meant only a single volume or partition, it's because you didn't pay enough attention what Rufus was telling you, and the responsibility lies entirely on '''you'''.
 
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
