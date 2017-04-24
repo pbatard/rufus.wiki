@@ -517,6 +517,20 @@ Because the openSuse Live media detection process is [https://github.com/pbatard
 
 If the ISO was created as hybrid, you may however be able to create a bootable USB image by disabling ISO suppport (<code>Alt-I</code>) and using <code>DD-Image</code> mode, or selecting "Write in DD-Image mode" when prompted.
 
+== Rufus says that the download files for Syslinux/GRUB are missing on the server! ==
+
+First of all, you should understand that there is a big difference between major errors, which will be reported to the end user through a prompt and prevent the creation of the drive, and benign errors, that are perfectly normal as part of the boot creation process and are simply reported in the log.
+
+Because distros tend to recompile their own version or Syslinux or GRUB, most of the times with very minimal changes, Rufus uses a complex fallback mechanism when it looks for Syslinux/GRUB, which ensures that, should a distro create a version of Syslinux/GRUB that is incompatible with the '''official release''', a custom set of Syslinux/GRUB binaries can be uploaded to the server, to help users of said distro create compatible bootable drives.
+
+So, what happens is that Rufus will first look to see if there is any need for such custom binaries, by looking for a subdirectory, tagged with the custom string that the distro used to compile their version.
+
+This means that if Rufus finds that you are using a distro that uses a custom version of Syslinux 6.03, tagged <code>20151222</code>, it will see if it can find the required files in a <code>Syslinux-6.03/20151222/</code> subdirectory on the server.
+
+If this directory does not exist (which will produced a '''benign''' error in the log), then it means that the default Syslinux 6.03 files should work, and thus Rufus will simply pick those from the <code>Syslinux-6.03/<code> directory on the server.
+
+Therefore, unless you actually experience an issue with Syslinux during boot, you shouldn't assume that the messages you see in the log means that there exist an issue with the Syslinux/GRUB downloads. As long as the drive boots, there really is nothing special about these "errors".
+
 == How can I remove the "Press any key to boot from USB" prompt? ==
 
 First of all, a little reminder as to why this prompt is here in the first place.
