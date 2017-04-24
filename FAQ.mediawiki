@@ -345,7 +345,7 @@ I hope that this explanation is enough to make you understand that, unlike dumb 
 
 Finally, remember that Rufus does provide some tooltips when you mouse over the options, and in this case, the ''Create extended label and icon file'' option indicates that it will create an <tt>autorun.inf</tt>. And of course, if an ISO already contains an <tt>autorun.inf</tt> file, Rufus will not overwrite it.
 
-== Rufus cannot see my network shares ==
+== Why can Rufus not see my network shares? ==
 
 This is because, since it is a formatting utility, Rufus needs to run with administrative credentials, and, by default, Windows considers the Administrator and your regular user as two completely different entities. Therefore, for security reasons, it will not carry over the network shares you have. You will actually see the exact same behaviour, for instance, if you try to run notepad as Administrator. If you do that, and try to access a text file that resides on one of your usual network shares, you will find that they are missing too.
 
