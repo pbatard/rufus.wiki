@@ -345,17 +345,17 @@ I hope that this explanation is enough to make you understand that, unlike dumb 
 
 Finally, remember that Rufus does provide some tooltips when you mouse over the options, and in this case, the ''Create extended label and icon file'' option indicates that it will create an <tt>autorun.inf</tt>. And of course, if an ISO already contains an <tt>autorun.inf</tt> file, Rufus will not overwrite it.
 
-== Why can Rufus not see my network shares? ==
-
-This is because, since it is a formatting utility, Rufus needs to run with administrative credentials, and, by default, Windows considers the Administrator and your regular user as two completely different entities. Therefore, for security reasons, it will not carry over the network shares you have. You will actually see the exact same behaviour, for instance, if you try to run notepad as Administrator. If you do that, and try to access a text file that resides on one of your usual network shares, you will find that they are missing too.
-
-However, Rufus user '''Jim Woodring''' indicates that, if you really need to, you should be able to work around this restriction by following the steps documented by Microsoft [https://technet.microsoft.com/en-us/library/ee844140.aspx here], by creating a <code>DWORD</code> registry key labelled <code>EnableLinkedConnections</code> with value <code>1</code> under <code>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System</code> and rebooting your system.
-
 == Why does Rufus need elevated privileges to run? ==
 
 Formatting a drive, and even more so altering its boot record, '''is''' a privileged operation by nature.<br />
 If unprivileged users had the ability to perform it, then the first malicious application ran as a non-elevated user could do all sorts of nasty things. It doesn't matter whether the drive is an USB flash drive or a system disk, the same restrictions apply.<br />
 As such, you '''must''' have the right to run applications with elevated privileges (i.e. Administrator rights) if you run Rufus, and '''no''', it is not possible to create a version of Rufus that doesn't require elevation / can run as a non-administrative user.
+
+== Why can Rufus not see my network shares? ==
+
+This is because, since it is a formatting utility, Rufus needs to run with administrative credentials, and, by default, Windows considers the Administrator and your regular user as two completely different entities. Therefore, for security reasons, it will not carry over the network shares you have. You will actually see the exact same behaviour, for instance, if you try to run notepad as Administrator. If you do that, and try to access a text file that resides on one of your usual network shares, you will find that they are missing too.
+
+However, Rufus user '''Jim Woodring''' indicates that, if you really need to, you should be able to work around this restriction by following the steps documented by Microsoft [https://technet.microsoft.com/en-us/library/ee844140.aspx here], by creating a <code>DWORD</code> registry key labelled <code>EnableLinkedConnections</code> with value <code>1</code> under <code>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System</code> and rebooting your system.
 
 == Rufus connects to the internet, but I never allowed it to - why? ==
 
