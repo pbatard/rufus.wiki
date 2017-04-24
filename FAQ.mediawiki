@@ -418,13 +418,6 @@ The reason is that USB 3.0 is '''''fast''''' and therefore very prone to cross-t
 
 Since version 1.4.2, code has been added that attempts to retry the writing of the file if that happens to try to mitigate the problem, but if your USB 3.0 flash drive is not using a solid connection, you should try to take measures to avoid that.
 
-== Windows To Go issues ==
-
-* As of Rufus 2.0, ''Windows To Go'' is only available if you are running Rufus on Windows 8 or later. If you are running Rufus on Windows 7 or earlier, the option will not be proposed (though you can create ''Windows To Go'' drives from Windows 7 ISOs if you run Rufus on Windows 8 or later).
-* To create your ''Windows To Go'' drive, you should try to use a version of Windows that it at least the same version as the one of the ISO you are trying to create a ''To Go'' drive from. This means that, if you want to create a ''Windows 8.1 To Go'' drive, you should run Rufus on Windows 8.1, Windows 10, or a later version of Windows. Trying to create a ''Windows 8.1 To Go'' drive on Windows 8.0, for instance, is '''unsupported''' and will likely result in errors during creation.
-* The ''Windows To Go'' option is not available with all Windows images, '''especially the ones created with the Windows 10 Media Creation Tool'''. This is because, Microsoft tools can create ISOs containing an <code>install.wim</code> that is '''incompatible''' with Microsoft's own WIM extraction APIs (which is what Rufus uses). You will however see a line in the log that states:<br/><code>Note: This WIM version is NOT compatible with Windows To Go</code> 
-* For more technical details on how ''Windows To Go'' is currently implemented in Rufus, see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Windows_To_Go here].
-
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
 Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO types Rufus doesn't support are very custom and not used very much.
@@ -449,18 +442,21 @@ Most of the time, if Rufus managed to create a bootable USB, and that USB booted
 
 Now, rather fortunately (or unfortunately depending on your point of view), most major OS distributors out there have properly solved the dual optical/USB compatibility, which is why many people tend to believe that any ISO that can be booted when burned to a disc should also have no problem being booted from USB. This shouldn't be further from the truth. It only appears this way because the Microsoft developers, and the Arch developers, and the Debian developers, and the Ubuntu developers, and so on, have actually done a good job at adding the subtleties that are required for supporting USB boot, and '''made it look easy'''. Every so often however, you'll get a distro that isn't aware of the work that isn't aware of those and, even if they are based on a distro that has long solved these issues, will manage to screw up the process.
 
-It could be that they will seek the installation media by label, without realizing that FAT32 limits these labels to 11 uppercase characters (therefore lookup will fail when converted to FAT32 USB), or they will create a custom UEFI optical boot loader, without realizing that they also need to create disk equivalent, that support FAT32, and make sure that these are located in <code>/efi/boot/bootia32.efi</code> or <code>/efi/boot/bootx64.efi</code>
+It could be that they will seek the installation media by label, without realizing that FAT32 limits these labels to 11 uppercase characters (therefore lookup will fail when converted to FAT32 USB), or they will create a custom UEFI optical boot loader, without realizing that they also need to create disk equivalent, that support FAT32, and make sure that these are located in <code>/efi/boot/bootia32.efi</code> or <code>/efi/boot/bootx64.efi</code>.
 
+All this to say that, in most circumstances, you will need to see with the makers of the ISO when it comes to issues encountered after the USB has booted.
 
-Unfortunately, 
+This being said, here are a few items that may be helpful to you with that respect:
 
+=== Windows XP ===
 
-''The long answer'': As you can expect, there are plenty of ISOs, with plenty of different boot processes out there (If only all ISOs actually booted the same way! There's El Torito with emulation, Syslinux, NTLDR, bootmgr, UEFI, etc, and they are all '''completely''' different to set up), and once boot has been achieved, there's nothing guaranteeing that whatever application has been booted (OS installer, live/recovery system, utility...) will actually work with an USB drive. If an application was designed to boot from optical media, it may very well still try to access subsequent files from optical media and completely ignore what is present on USB.
+Windows XP is '''NO LONGER SUPPORTED'''.
 
-As you can understand, there are way too many bootable ISOs out there for me to become familiar with each one, and tell you how to make the one you are trying to use work... if it can work at all.<br />
-Once the application has booted, you should really take it with the developers or the community of users of that application, if you want to get help, as they will be much more suited to provide it.
+Please don't ask me for support regarding a Windows XP installation, or even regarding running Rufus on Windows XP. When it comes to XP and Rufus, the only thing I have to say is: ''If it works, great. If it doesn't, you're on your own''...
 
-=== "Setup was unable to create a new system partition or locate an existing system partition" when installing Windows 7 or later ===
+=== Windows 7 ===
+
+==== "Setup was unable to create a new system partition or locate an existing system partition" when installing Windows 7 or later ====
 
 This seems to happen only with '''some''' USB Flash Drives on some platforms, for reasons that only Microsoft knows.
 
@@ -475,37 +471,16 @@ Here is what you should do to work around this issue:
 
 The installation should now proceed as expected.
 
-=== Windows XP installation issues ===
+=== Windows To Go ===
 
-'''IMPORTANT''' Ever since Microsoft retired Windows XP in April 2014, all request to help with XP installation will be left unanswered (outside of a link to this entry). Also please note that XP 64 bit is '''NOT''' supported by Rufus.
+* As of Rufus 2.0, ''Windows To Go'' is only available if you are running Rufus on Windows 8 or later. If you are running Rufus on Windows 7 or earlier, the option will not be proposed (though you can create ''Windows To Go'' drives from Windows 7 ISOs if you run Rufus on Windows 8 or later).
+* To create your ''Windows To Go'' drive, you should try to use a version of Windows that it at least the same version as the one of the ISO you are trying to create a ''To Go'' drive from. This means that, if you want to create a ''Windows 8.1 To Go'' drive, you should run Rufus on Windows 8.1, Windows 10, or a later version of Windows. Trying to create a ''Windows 8.1 To Go'' drive on Windows 8.0, for instance, is '''unsupported''' and will likely result in errors during creation.
+* The ''Windows To Go'' option is not available with all Windows images, '''especially the ones created with the Windows 10 Media Creation Tool'''. This is because, Microsoft tools can create ISOs containing an <code>install.wim</code> that is '''incompatible''' with Microsoft's own WIM extraction APIs (which is what Rufus uses). You will however see a line in the log that states:<br/><code>Note: This WIM version is NOT compatible with Windows To Go</code> 
+* For more technical details on how ''Windows To Go'' is currently implemented in Rufus, see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Windows_To_Go here].
 
-Unfortunately, and unlike what is the case for later versions of Windows, the XP installation process was never designed by Microsoft to be USB compatible. This means that one of the first things an "XP-from-USB" installer application does, including Rufus, is to try to apply some kind of workaround to the XP installation process. For instance, some XP USB installers use a virtual optical drive emulation layer; others try to modify the installation files, etc.
+=== GRUB issues ===
 
-Of course, any time you introduce a workaround, especially if you don't have the testing resources of Microsoft, you introduce a risk that a specific environment you can't test against will break things. This may be due to some form of BIOS incompatibility, hardware configuration, and so on.
-
-In the vast majority of cases, the installation of Windows XP from an USB drive created by Rufus should work fine. But you may be one of the unlucky few who find that it doesn't with the specific hardware you are trying to install XP on.
-
-Hopefully, you will understand that, as a developer with limited development time, I am reluctant to invest resources for the support of a specific hardware configuration, especially if it is the installation of an OS that has been '''[http://www.microsoft.com/en-us/windows/endofsupport.aspx officially retired by Microsoft]'''. Only a handful of people are expected to benefit from identifying and fixing issues that seem to occur on specific hardware, whereas a lot more people could benefit from adding general features to Rufus, such as localization. Therefore, spending time identifying rare XP installation errors doesn't seem a good investment.
-
-This being said:
-* If the issue you are encountering is an error such as <code>Setup cannot find the End User License Agreement</code>, you may be missing some drivers to access your disk. For more info, see [http://reboot.pro/topic/17902-rufus-v130-has-been-released/page-3#entry174587 here].
-* If you have multiple hard drives, you should try to disconnect them all except the one you want to install XP onto. Or you should modify the BIOS ID in the advanced Rufus options.
-* As pointed out [http://www.msfn.org/board/topic/112630-0x0000007b-blue-screen-error-during-text-setup/page__p__738009#entry738009 here], some machines, especially old Dell ones are just incompatible with the Microsoft default installation tool, and need to use a patch for <code>ntdetect.com</code>. Unfortunately, this patch is rather heavy (it goes much beyond a few bytes being modified), incompatible with the method Rufus uses, and the author of the patch did not document anything, which means that trying to figure out how to make a Rufus compatible version of a patched <code>ntdetect.com</code> would take a lot of time, which I don't really have.
-
-Still, with Rufus being 100% Open Source, if you or someone else want to spend time to figure what Rufus should do to make your XP installation work, I'll be happy to accept a patch.
-
-Finally, you may also want to try one of the other tools that can perform XP installation, but use a different method, such as [http://www.rmprepusb.com RMPrepUSB], [http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3 Universal USB Installer] or [http://unetbootin.sourceforge.net UNetbootin].
-
-=== The C: drive is assigned to USB and not available for XP installation ===
-If you try to install XP on a blank or unpartitioned drive, you may find that the USB drive you booted from is listed as ''C:'' and therefore prevents you from using ''C:'' for the partition you want Windows to be installed on:
-::[[images/xp_c_drive_1.png|none|frame|C: drive is used by USB]]
-
-To work around this:
-# Select ''Create Partition'' by typing <tt>C</tt> and then press the <tt>Enter</tt> key to create a new partition. You should end up with something similar to the following, where ''C:'' is still assigned to the USB drive:<br/>[[images/xp_c_drive_2.png|none|frame|New D: partition, with C: used by USB]]
-# Type <tt>D</tt> then <tt>L</tt> to delete the partition you just created. You will now end up with the following:<br/>[[images/xp_c_drive_3.png|none|frame|no partition, no letter assigned to USB]]
-# Proceed with the standard XP installation. The installer will now be able to use ''C:'' as the target drive. 
-
-=== openSUSE issues ===
+=== openSUSE and derivatives (Mandriva, etc) ===
 
 ==== Installation media issues ====
 
