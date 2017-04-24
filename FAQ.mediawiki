@@ -166,7 +166,7 @@ Since version 1.4.7, Rufus can be used with Microsoft Virtual Hard Drives (VHD o
 Note that a VHD will not be unmounted on reboot. If you want to remount it after a reboot, you can follow the same steps as above, making sure to point to your existing <code>.vhd</code> file.
 Also, if you want unmount a VHD without having to reboot, you should right click on the VHD disk in ''Disk Manager'', and select ''Detach VHD''.
 
-== Blah UEFI Blah FAT32 Blah therefore Rufus should Blah! ==
+== Blah UEFI Blah FAT32, therefore Rufus should Blah! ==
 
 Okay, let's just start by getting this out of the way:<br/>'''WHAT YOU HAVE READ ON THE INTERNET <u>IS</u> WRONG.'''
 
