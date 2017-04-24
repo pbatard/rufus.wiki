@@ -49,6 +49,24 @@ All in all, I estimate that, ever since Rufus was first released in 2012 it has 
 
 = Existing Features =
 
+== What is the difference between the portable and the regular version? ==
+
+First of all, I think I need to define what '''portability''' is, because a lot of people (including Wikipedia) use a wrong definition, and completely miss the point of what a '''portable''' application is really about.
+
+'''A portable application is an application which gives you the ability to carry and preserve your settings when moving from one computer to the next.'''
+
+That's it. That's all a '''portable''' application does.
+
+Thus, if you are expecting that portability implies anything about NOT writing into the registry on Windows, you are very mistaken. Most of the time, being portable means that the application will write its settings to a text file (such as a <code>.ini</code> file on Windows) that you can carry around with the software, as you move from one computer to another, instead of the registry, and this may be the reason why many people confuse "portable" with "not writing to the registry, ever" on Windows, but there really is no promise being made from a ''bona fide'' portable application that it will leave the registry untouched.
+
+And so, with this having been clarified, I can explain that the regular version of Rufus already qualifies as a portable application because, if you happen to have a <code>rufus.ini</code> in the same directory as your Rufus executable (even if it's an empty file), then Rufus will read and write its settings, such as the language you want to run the application into, or the other options that get preserved between sessions, into that file, and should you copy both your <code>rufus.ini</code> and the Rufus executable to another computer, you will see that your settings have been preserved from the previous computer, hence "portable". And at this stage, I also have to stress out that, even when Rufus runs in portable mode, your registry will be modified, since this is NOT what portability is about.
+
+Then, why provide a portable version at all, you say? Well, this brings us to the ONLY difference the "portable" version of Rufus has with the "regular" one, which is that the "portable" version will create a <code>rufus.ini</code> by default (so that you don't have to do it yourself, if you want to use Rufus in portable mode), whereas the regular version doesn't. That's really all there is to it!
+
+This is also the reason why when Rufus downloads an update, it always picks the "regular" version, even if the version you were running was the "portable" one, as you would already have a <code>rufus.ini</code>, therefore, the new "regular" version that is downloaded will continue to run in portable mode.
+
+Now, if you're still confused about what the above means, then you should probably just use the standard version of Rufus. Portability is really '''ONLY''' for people who need to work with an application on '''multiple computers''', and want to have their settings preserved as they do so. If that doesn't apply to you, then you should download the regular version.
+
 == What languages are natively supported by Rufus? ==
 
 The table below lists the languages that are intended to be natively supported by Rufus.
@@ -121,36 +139,11 @@ Therefore, I very much want all of the log messages to be in English always. Oth
 
 If you are an advanced user, you can of course use the log to find additional information with regards to what Rufus is doing, but, because this is not targeted at regular users, this data is not meant to be localized and you will be expected to understand English if you want to use the log.
 
-== What is the difference between the portable and the regular version? ==
-
-First of all, I think I need to define what '''portability''' is, because a lot of people (including Wikipedia) use a wrong definition, and completely miss the point of what a '''portable''' application is really about.
-
-'''A portable application is an application which gives you the ability to carry and preserve your settings when moving from one computer to the next.'''
-
-That's it. That's all a '''portable''' application does.
-
-Thus, if you are expecting that portability implies anything about NOT writing into the registry on Windows, you are very mistaken. Most of the time, being portable means that the application will write its settings to a text file (such as a <code>.ini</code> file on Windows) that you can carry around with the software, as you move from one computer to another, instead of the registry, and this may be the reason why many people confuse "portable" with "not writing to the registry, ever" on Windows, but there really is no promise being made from a ''bona fide'' portable application that it will leave the registry untouched.
-
-And so, with this having been clarified, I can explain that the regular version of Rufus already qualifies as a portable application because, if you happen to have a <code>rufus.ini</code> in the same directory as your Rufus executable (even if it's an empty file), then Rufus will read and write its settings, such as the language you want to run the application into, or the other options that get preserved between sessions, into that file, and should you copy both your <code>rufus.ini</code> and the Rufus executable to another computer, you will see that your settings have been preserved from the previous computer, hence "portable". And at this stage, I also have to stress out that, even when Rufus runs in portable mode, your registry will be modified, since this is NOT what portability is about.
-
-Then, why provide a portable version at all, you say? Well, this brings us to the ONLY difference the "portable" version of Rufus has with the "regular" one, which is that the "portable" version will create a <code>rufus.ini</code> by default (so that you don't have to do it yourself, if you want to use Rufus in portable mode), whereas the regular version doesn't. That's really all there is to it!
-
-This is also the reason why when Rufus downloads an update, it always picks the "regular" version, even if the version you were running was the "portable" one, as you would already have a <code>rufus.ini</code>, therefore, the new "regular" version that is downloaded will continue to run in portable mode.
-
-Now, if you're still confused about what the above means, then you should probably just use the standard version of Rufus. Portability is really '''ONLY''' for people who need to work with an application on '''multiple computers''', and want to have their settings preserved as they do so. If that doesn't apply to you, then you should download the regular version.
-
 == How comes the portable and regular versions are binary identical? ==
 
 That's because the way Rufus detects whether it should run in portable or regular mode is by checking the '''file name''' of the executable. The way it works is like this: if the file name contains the letter <code>p</code>, then the code will run in portable mode. And if there is no <code>p</code>, then regular mode is used. As a matter of fact, on the web server, the download for the portable version is just a symbolic link to the regular version, with a <code>p</code> added to the name, so of course the binaries will always be identical.
 
 But there's nothing fancy or mysterious about this method - software like Busybox has been doing this for years and you shouldn't freak out, or tell me that there an issue with the downloads, on account that the size and content of the portable and regular version of Rufus are exactly the same. There exists many ways to make the exact same executable behave in a completely different manners, through external factors, such as its file name...
-
-== Does Rufus support NTFS compression? ==
-
-'''Yes''' (but not officially)<br />
-The truth is, very few people actually need this feature, and figuring out if the target drive has a chance to fit all the content from an ISO is a massive headache. Also having to explain to users, who might not be as tech-savvy as the few people who have requested the feature what NTFS compression means and why it isn't a silver bullet when it comes to trying to cram more content on a flash drive would take away time from the development of other features. Moreover, with Rufus supporting UEFI boot from NTFS partitions (for platforms that support it), and UEFI NTFS drivers unlikely to support compression, I would also have to explain why this can't be used. 
-
-With millions of users of Rufus, even if only a small percentage inquires about it, this is something I would rather avoid. This is why, while NTFS compression was added as a [[FAQ#Power_keysCheat_modes|cheat mode]] in version 1.4.4, it is 100% '''unsupported''', which means that if you run into any issue while using it, or have questions, or request any improvement to the feature, I will just ignore you (and point you to this entry).
 
 == How do I create a VHD drive to use with Rufus? ==
 
