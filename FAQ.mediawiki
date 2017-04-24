@@ -317,6 +317,18 @@ Therefore, if you don't want your drive to be repartitioned and reformatted, the
 
 Also, please be mindful  that all versions of Rufus above 1.4.4 produce a very '''clear''' extra warning that lets you know that all partitions will be destroyed. Therefore, if you happened to lose data because you '''assumed''' that a drive meant only a single volume or partition, it's because you didn't pay enough attention what Rufus was telling you, and the responsibility lies entirely on '''you'''.
 
+== Why doesn't Rufus create a Windows installation USB that can be booted in dual BIOS/UEFI mode? ==
+
+If you are using a Windows ISO that can be dual booted in UEFI or BIOS mode, you may find that the USB created by Rufus does not preserve the dual UEFI+BIOS boot feature.
+
+Especially, the Windows 8 or later installation ISOs, that support both UEFI and BIOS boot, will be converted to either one or the other mode, depending on the option you selected under ''Partition scheme and target type'': If you select the first option (''MBR partition scheme for BIOS or UEFI computer''), the USB will be bootable in BIOS-mode only (even on UEFI systems), and if you select any of the other options, the USB will be bootable in UEFI mode only (and not bootable on a BIOS system at all).
+
+This is done to avoid confusion, as it can be difficult for non expert users to know whether they actually booted in UEFI or BIOS mode, when an USB Flash Drive can be booted in both modes, and installation is meant to be a one-off operation, targeting a very specific machine and boot mode. You probably don't want to go through a full Windows installation, only to realize that it was installed in BIOS mode, when all you really wanted was UEFI mode.
+
+By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode was used.
+
+Note that this does not apply for Windows To Go, and that you can also enable dual UEFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see [[FAQ#Power_keysCheat_modes|below]]) with Rufus 2.0 or higher. Also, if your UEFI firmware integrates an NTFS driver natively, then you may also find that you can dual boot an USB created in Rufus, even as only BIOS-CSM was specified.
+
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
 OK, first of all, you can tell Rufus '''not''' to create an <tt>autorun.inf</tt> by unchecking the ''Create extended label and icon file'' in the ''Format Options''. So Rufus does not force the creation of an <tt>autorun.inf</tt> file if you don't want one.
@@ -520,18 +532,6 @@ Now, there may be some cases where you still want to disable that prompt, and en
 
 # Click on the arrow to display the advanced options.
 # Uncheck the checkbox for "Use Rufus MBR with BIOS ID:", which should have been checked by default.
-
-== Why doesn't Rufus create a Windows installation USB that can be booted in both BIOS and UEFI mode? ==
-
-If you are using a Windows ISO that can be dual booted in UEFI or BIOS mode, you may find that the USB created by Rufus does not preserve the dual UEFI+BIOS boot feature.
-
-Especially, the Windows 8 or later installation ISOs, that support both UEFI and BIOS boot, will be converted to either one or the other mode, depending on the option you selected under ''Partition scheme and target type'': If you select the first option (''MBR partition scheme for BIOS or UEFI computer''), the USB will be bootable in BIOS-mode only (even on UEFI systems), and if you select any of the other options, the USB will be bootable in UEFI mode only (and not bootable on a BIOS system at all).
-
-This is done to avoid confusion, as it can be difficult for non expert users to know whether they actually booted in UEFI or BIOS mode, when an USB Flash Drive can be booted in both modes, and installation is meant to be a one-off operation, targeting a very specific machine and boot mode. You probably don't want to go through a full Windows installation, only to realize that it was installed in BIOS mode, when all you really wanted was UEFI mode.
-
-By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode was used.
-
-Note that this does not apply for Windows To Go, and that you can also enable dual UEFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see [[FAQ#Power_keysCheat_modes|below]]) with Rufus 2.0 or higher. Also, if your UEFI firmware integrates an NTFS driver natively, then you may also find that you can dual boot an USB created in Rufus, even as only BIOS-CSM was specified.
 
 = List of Rufus advanced features and cheat modes =
 
