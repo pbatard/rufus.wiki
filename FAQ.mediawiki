@@ -432,6 +432,8 @@ The steps then are as follows:
 
 == I'm using ISO X, but after it boots, I'm encountering problem Y ==
 
+=== Preamble ===
+
 Most of the time, if Rufus managed to create a bootable USB, and that USB booted, you are pretty much on your own, and will must see with the makers of the ISO if something doesn't work as expected. This is because, unlike what you may believe, it's '''NOT''' because an ISO can boot from optical disc that it will also boot from USB, and, outside of very rare cases, the people who created the ISO must '''actually''' take steps with the media, to ensure that it can boot once converted to USB (such as ensuring that FAT32 or NTFS are supported as boot file system, or having an installation procedure that can actually locate an USB media rather than just the optical disk, or properly following the UEFI specs for disk boot, and so on). Outside of fairly straightforward cases however, Rufus cannot compensate for these steps if they haven't been carried by the people who created the ISO, as almost every ISO would require its own very specific exception to be properly converted to USB, which is unrealistic to expect a generic conversion application to do.
 
 Now, rather fortunately (or unfortunately depending on your point of view), most major OS distributors out there have properly solved the dual optical/USB compatibility, which is why many people tend to believe that any ISO that can be booted when burned to a disc should also have no problem being booted from USB. This shouldn't be further from the truth. It only appears this way because the Microsoft developers, and the Arch developers, and the Debian developers, and the Ubuntu developers, and so on, have actually done a good job at adding the subtleties that are required for supporting USB boot, and '''made it look easy'''. Every so often however, you'll get a distro that isn't aware of the work that isn't aware of those and, even if they are based on a distro that has long solved these issues, will manage to screw up the process.
@@ -444,7 +446,7 @@ This being said, here are a few items that may be helpful to you with that respe
 
 === Windows XP ===
 
-Windows XP is '''NO LONGER SUPPORTED'''.
+==== Windows XP is NO LONGER SUPPORTED ====
 
 Please don't ask me for support regarding a Windows XP installation, or even regarding running Rufus on Windows XP. When it comes to XP and Rufus, the only thing I have to say is: ''If it works, great. If it doesn't, you're on your own''...
 
@@ -472,9 +474,9 @@ The installation should now proceed as expected.
 * The ''Windows To Go'' option is not available with all Windows images, '''especially the ones created with the Windows 10 Media Creation Tool'''. This is because, Microsoft tools can create ISOs containing an <code>install.wim</code> that is '''incompatible''' with Microsoft's own WIM extraction APIs (which is what Rufus uses). You will however see a line in the log that states:<br/><code>Note: This WIM version is NOT compatible with Windows To Go</code> 
 * For more technical details on how ''Windows To Go'' is currently implemented in Rufus, see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Windows_To_Go here].
 
-=== GRUB issues ===
+=== GRUB ===
 
-==== I'm using an UEFI bootable ISO based on grub, but all I get is the grub prompt ====
+==== Using an UEFI bootable ISO based on grub, all I get is the grub prompt ====
 
 This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
 
