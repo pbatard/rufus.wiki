@@ -391,18 +391,6 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 = Flash drive creation and boot behaviour =
 
-== I'm trying to work with an ISO, but Rufus says it's unsupported ==
-
-Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO types Rufus doesn't support are very custom and not used very much.
-
-However, if the bootable content is DOS based, which would be the case for most unsupported El Torito bootable ISOs, you can usually work around the limitation, by doing the following. For this example, I am going to use the [http://www.seagate.com/support/downloads/item/seatools-dos-master/ SeaTools for DOS] bootable ISO image provided by Seagate. The other tool that you should also have installed for the following is the invaluable [http://www.7-zip.org/ 7-zip].
-
-The steps then are as follows:
-# Create a bootable USB from Rufus using FAT32 for the file system and FreeDOS as the target
-# Open the seatools.iso with 7-zip. In this case, you will see something like this:<br/>[[images/seatools_1.png|none|frame|SeaTools ISO content]]
-# In this case, the content of the root drive doesn't seem to contain the DOS files. However the <tt>SeaTools.ima</tt> file looks interesting, as it appears to be a virtual disk image. Let's open it with 7-zip (just double click on the file):<br/>[[images/seatools_2.png|none|frame|SeaTools.ima content]]
-# That's more like it! These are DOS files, so you can try extracting them to the root of the bootable USB you created with Rufus (overwriting existing files if needed) and see how it goes...
-
 == Error [0x00000005] Access is denied ==
 
 If you are seeing <code>[0x00000005] Access is denied</code> during USB drive creation, it means that something '''external''' to Rufus is preventing it from accessing the drive, and '''YOU''' will need to figure out what it is.
@@ -437,7 +425,25 @@ Since version 1.4.2, code has been added that attempts to retry the writing of t
 * The ''Windows To Go'' option is not available with all Windows images, '''especially the ones created with the Windows 10 Media Creation Tool'''. This is because, Microsoft tools can create ISOs containing an <code>install.wim</code> that is '''incompatible''' with Microsoft's own WIM extraction APIs (which is what Rufus uses). You will however see a line in the log that states:<br/><code>Note: This WIM version is NOT compatible with Windows To Go</code> 
 * For more technical details on how ''Windows To Go'' is currently implemented in Rufus, see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Windows_To_Go here].
 
-== I've used iso X, but after it boots, I'm encountering problem Y ==
+== I'm trying to work with an ISO, but Rufus says it's unsupported ==
+
+Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO types Rufus doesn't support are very custom and not used very much.
+
+However, if the bootable content is DOS based, which would be the case for most unsupported El Torito bootable ISOs, you can usually work around the limitation, by doing the following. For this example, I am going to use the [http://www.seagate.com/support/downloads/item/seatools-dos-master/ SeaTools for DOS] bootable ISO image provided by Seagate. The other tool that you should also have installed for the following is the invaluable [http://www.7-zip.org/ 7-zip].
+
+The steps then are as follows:
+# Create a bootable USB from Rufus using FAT32 for the file system and FreeDOS as the target
+# Open the seatools.iso with 7-zip. In this case, you will see something like this:<br/>[[images/seatools_1.png|none|frame|SeaTools ISO content]]
+# In this case, the content of the root drive doesn't seem to contain the DOS files. However the <tt>SeaTools.ima</tt> file looks interesting, as it appears to be a virtual disk image. Let's open it with 7-zip (just double click on the file):<br/>[[images/seatools_2.png|none|frame|SeaTools.ima content]]
+# That's more like it! These are DOS files, so you can try extracting them to the root of the bootable USB you created with Rufus (overwriting existing files if needed) and see how it goes...
+
+== I'm using an UEFI bootable ISO based on grub, but all I get is the grub prompt ==
+
+This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
+
+In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>, and the grub.efi boot should work as expected.
+
+== I'm using ISO X, but after it boots, I'm encountering problem Y ==
 
 ''The short answer'': If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
 
@@ -543,12 +549,6 @@ This is done to avoid confusion, as it can be difficult for non expert users to 
 By ensuring that only one or the other can be used for Windows installation, there is no room for error with regards to which mode was used.
 
 Note that this does not apply for Windows To Go, and that you can also enable dual UEFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see [[FAQ#Power_keysCheat_modes|below]]) with Rufus 2.0 or higher. Also, if your UEFI firmware integrates an NTFS driver natively, then you may also find that you can dual boot an USB created in Rufus, even as only BIOS-CSM was specified.
-
-== I used an UEFI bootable ISO based on grub, but all I get is the grub prompt ==
-
-This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
-
-In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>, and the grub.efi boot should work as expected.
 
 = List of Rufus advanced features and cheat modes =
 
