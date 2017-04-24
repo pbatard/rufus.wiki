@@ -458,7 +458,9 @@ This being said, here are a few items that may be helpful to you with that respe
 
 === Windows XP (is NO LONGER SUPPORTED) ===
 
-Please don't ask me for support regarding a Windows XP installation, or even regarding running Rufus on Windows XP. When it comes to XP and Rufus, the only thing I have to say is: ''If it works, great. If it doesn't, you're on your own''...
+Please don't ask for support regarding a Windows XP installation, or even regarding running Rufus on Windows XP. When it comes to XP and Rufus, the only thing I have to say is: ''If it works, great. If it doesn't, you're on your own''...
+
+If you want support, then I will kindly ask that you use a version of Windows that is actively supported by Microsoft. Thank you.
 
 === Windows 7, 8, 10 ===
 
