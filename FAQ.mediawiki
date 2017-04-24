@@ -464,7 +464,7 @@ If you want support, then I will kindly ask that you use a version of Windows th
 
 === Windows 7, 8, 10 ===
 
-==== "Setup was unable to create a new system partition or locate an existing system partition" ====
+==== Setup was unable to create a new system partition or locate an existing system partition ====
 
 This seems to happen only with '''some''' USB Flash Drives on some platforms, for reasons that only Microsoft knows.
 
