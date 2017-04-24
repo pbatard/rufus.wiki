@@ -30,7 +30,7 @@ Besides, with the code being [http://www.gnu.org/philosophy/free-sw.html Free So
 
 == Why can't you just add the feature I want? ==
 
-Also known as: ''"I mean; you're a developer &mdash; it shouldn't really be that hard to code!"''
+Also known as: ''"I mean, you're a developer &mdash; it shouldn't be that hard to code!"''
 
 Well, there's no good way to answer that question without sounding like a condescending #"£$%, so I'll be brutally honest:
 
