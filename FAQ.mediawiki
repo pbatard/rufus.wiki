@@ -305,7 +305,7 @@ The reason for that is, every single release of Rufus, one of the various Antivi
 
 This means that, if you want me to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''human person''', working for your security solution, that actually confirms it and can provide technical details about the malware. If not, I will just point you to this and ignore your report.
 
-== Why does Rufus need to delete all partitions/volumes when creating a bootable drive? ==
+== Why does Rufus need to delete all partitions/volumes when creating a drive? ==
 
 The goal of Rufus is to ensure that your USB is gonna boot, period. As a result, it is not going to take any shortcuts that might jeopardize that goal.
 
