@@ -445,7 +445,15 @@ In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>
 
 == I'm using ISO X, but after it boots, I'm encountering problem Y ==
 
-''The short answer'': If Rufus managed to create a bootable USB, and that USB booted, '''you really are on your own.'''
+Most of the time, if Rufus managed to create a bootable USB, and that USB booted, you are pretty much on your own, and will must see with the makers of the ISO if something doesn't work as expected. This is because, unlike what you may believe, it's '''NOT''' because an ISO can boot from optical disc that it will also boot from USB, and, outside of very rare cases, the people who created the ISO must '''actually''' take steps with the media, to ensure that it can boot once converted to USB (such as ensuring that FAT32 or NTFS are supported as boot file system, or having an installation procedure that can actually locate an USB media rather than just the optical disk, or properly following the UEFI specs for disk boot, and so on). Outside of fairly straightforward cases however, Rufus cannot compensate for these steps if they haven't been carried by the people who created the ISO, as almost every ISO would require its own very specific exception to be properly converted to USB, which is unrealistic to expect a generic conversion application to do.
+
+Now, rather fortunately (or unfortunately depending on your point of view), most major OS distributors out there have properly solved the dual optical/USB compatibility, which is why many people tend to believe that any ISO that can be booted when burned to a disc should also have no problem being booted from USB. This shouldn't be further from the truth. It only appears this way because the Microsoft developers, and the Arch developers, and the Debian developers, and the Ubuntu developers, and so on, have actually done a good job at adding the subtleties that are required for supporting USB boot, and '''made it look easy'''. Every so often however, you'll get a distro that isn't aware of the work that isn't aware of those and, even if they are based on a distro that has long solved these issues, will manage to screw up the process.
+
+It could be that they will seek the installation media by label, without realizing that FAT32 limits these labels to 11 uppercase characters (therefore lookup will fail when converted to FAT32 USB), or they will create a custom UEFI optical boot loader, without realizing that they also need to create disk equivalent, that support FAT32, and make sure that these are located in <code>/efi/boot/bootia32.efi</code> or <code>/efi/boot/bootx64.efi</code>
+
+
+Unfortunately, 
+
 
 ''The long answer'': As you can expect, there are plenty of ISOs, with plenty of different boot processes out there (If only all ISOs actually booted the same way! There's El Torito with emulation, Syslinux, NTLDR, bootmgr, UEFI, etc, and they are all '''completely''' different to set up), and once boot has been achieved, there's nothing guaranteeing that whatever application has been booted (OS installer, live/recovery system, utility...) will actually work with an USB drive. If an application was designed to boot from optical media, it may very well still try to access subsequent files from optical media and completely ignore what is present on USB.
 
