@@ -527,7 +527,7 @@ So, what happens is that Rufus will first look to see if there is any need for s
 
 This means that if Rufus finds that you are using a distro that uses a custom version of Syslinux 6.03, tagged <code>20151222</code>, it will see if it can find the required files in a <code>Syslinux-6.03/20151222/</code> subdirectory on the server.
 
-If this directory does not exist (which will produced a '''benign''' error in the log), then it means that the default Syslinux 6.03 files should work, and thus Rufus will simply pick those from the <code>Syslinux-6.03/<code> directory on the server.
+If this directory does not exist (which will produced a '''benign''' error in the log), then it means that the default Syslinux 6.03 files should work, and thus Rufus will simply pick those from the <code>Syslinux-6.03/</code> directory on the server.
 
 Therefore, unless you actually experience an issue with Syslinux during boot, you shouldn't assume that the messages you see in the log means that there exist an issue with the Syslinux/GRUB downloads. As long as the drive boots, there really is nothing special about these "errors".
 
