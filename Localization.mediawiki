@@ -86,8 +86,8 @@ Before you start a new translation of Rufus, you should:
 ## In the ''Edit'' menu, under ''EOL Conversion'' make sure ''Windows Format'' is selected.
 # Copy the lines between <code>### TRANSLATOR START COPY ###</code> and <code>### TRANSLATOR END COPY ###</code> and paste them at the end of the file. 
 # Edit the <code>l</code> line in the section you copied and set the language tag and other parameters according to your language. Please refer to the documentation for the <code>l</code> command below. Basically you should:
-## replace the <code>"en-US"</code> IETF language tag for your language, eg: <code>"fr-FR"</code>, <code>"zh-CN"</code>.
-## Set the name of your language first in English and then (in parenthesis) in your own language, eg: <code>"Chinese Simplified (简体中文)"</code>
+## replace the <code>"en-US"</code> IETF language tag for your language, e.g.: <code>"fr-FR"</code>, <code>"zh-CN"</code>.
+## Set the name of your language first in English and then (in parenthesis) in your own language, e.g.: <code>"Chinese Simplified (简体中文)"</code>
 ## remove the end of the line starting with <code>0x0409</code> and replace it with the Locale ID/LCID code you got in the first step.
 # Translate the English messages into your languages. The <code>g</code> lines indicate the dialog or group that a translated element belongs to and you shouldn't have to modify them.<br />'''Tip:''' Make sure you have a look at the documentation for the <code>g</code>, <code>t</code>, <code>m</code> and <code>s</code> commands below to understand the translation commands you can use.
 # (Re)launch Rufus. With <code>rufus.loc</code> in the current directory, the messages you translated there should appear.<br />'''Tip:''' Make sure you have a look at the [[Localization#wiki-Testing_a_translation|Testing a translation]] chapter, as following it will ensure that you cover all the major parts of the interface.
@@ -122,7 +122,7 @@ Before sending an updated translation, you are of course invited to test your tr
 
 == Testing a translation ==
 
-The following provides a series of tests I '''strongly''' advise you to run, in that order, to ensure that most of the elements of the UI are tested for a translatation:
+The following provides a series of tests I '''strongly''' advise you to run, in that order, to ensure that most of the elements of the UI are tested for a translation:
 
 === Main dialog ===
 
@@ -235,7 +235,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 :* <code>x.y.z</code>: The version number with a major (<code>x</code>), minor (<code>y</code>) and micro (<code>z</code>). These number change as follows:
 :** <code>x</code>, the major, would be incremented when a change in the localization engine breaks existing commands. This number is currently set to 1 and not expected to change.
 :** <code>y</code>, the minor, is incremented when we expect breakage with existing translation outside of an engine change. For instance, if we were to alter the use of an existing UI control to perform a different action, and required a brand new text to describe it, we may increase the minor by 1 if we feel that users of the new UI could end up performing a detrimental action if either the English or old UI control translation was used.
-:** <code>z</code>, the micro, is incremented when UI elements or messages are changed in a manner that won't negatively alter the current behaviour for users (eg. a control or message is reworded to be more explicit, a brand new message is added, etc.). In this case, we expect the translation to catch up eventually, and can afford to wait until it does.
+:** <code>z</code>, the micro, is incremented when UI elements or messages are changed in a manner that won't negatively alter the current behaviour for users (e.g. a control or message is reworded to be more explicit, a brand new message is added, etc.). In this case, we expect the translation to catch up eventually, and can afford to wait until it does.
 '''Remarks:'''
 :* The version against which the major, minor and micro are compared is always the one from the native en-US translation.
 :* If you need to update your translation, DbgView will produce a helpful message alerting you to it. Always try to pay attention to DbgView messages.
@@ -395,8 +395,8 @@ To translate the Rufus Homepage ([http://rufus.akeo.ie]):
 * Launch Poedit.
 * Click on the button: ''Create new translation &mdash; Take an existing PO file or POT template and create a new translation from it.''.
 * When prompted, select the <tt>index.pot</tt> you just downloaded.
-* Select your language (using the primary location for your region, eg. for French, you would use <tt>fr_FR</tt>).
-* Translate the strings, making sure to preserve the various HTML markup (eg: <tt>&lt;a %s&gt;</tt>, <tt>&lt;b&gt;</tt>, <tt>&amp;ndash;</tt>, etc.). Please make sure NOT to add extra spaces, especially on the closing tags (for instance it's <tt>&lt;\a&gt;</tt>, NOT <tt>&lt;\ a&gt;</tt>).
+* Select your language (using the primary location for your region, e.g. for French, you would use <tt>fr_FR</tt>).
+* Translate the strings, making sure to preserve the various HTML markup (e.g.: <tt>&lt;a %s&gt;</tt>, <tt>&lt;b&gt;</tt>, <tt>&amp;ndash;</tt>, etc.). Please make sure NOT to add extra spaces, especially on the closing tags (for instance it's <tt>&lt;\a&gt;</tt>, NOT <tt>&lt;\ a&gt;</tt>).
 * Save the file under the name ''index'', and <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the generated <tt>index.po</tt> and <tt>index.mo</tt>.<br />'''IMPORTANT:''' Please make sure you send me the <code>.po</code> and '''NOT''' the <code>.pot</code>.
 
 === Additional notes ===
