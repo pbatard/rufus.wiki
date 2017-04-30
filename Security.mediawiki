@@ -62,7 +62,7 @@ Rufus is digitally signed using both SHA-1 and SHA-256, which should make it imp
 
 It needs to be pointed out that this is also the reason why it doesn't make any sense to provide MD5 or SHA hashes of the Rufus executables on the website, as hashes are '''already''' part of the signature and are automatically verified by Windows, every time the application launches.
 
-Also, the combined use of a digital signature with an application that is fully Open Source makes it exceedingly easy to demonstrate, '''with proof''', whether the application contains something nefarious. So if you see reports such as "OMG, Antivirus X classified Rufus as a troyan!!!", with little evidence to substantiate this claim, whereas it IS exceedingly very easy to compile a version from source and then compare it with the official one to highlight alleged malicious differences, you can almost certainly dismiss such as claim as either another [https://en.wikipedia.org/wiki/False_positives_and_false_negatives#False_positive_error false positive] or mere [https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt FUD].
+Also, the combined use of a digital signature with an application that is fully Open Source makes it exceedingly easy to demonstrate, '''with proof''', whether the application contains something nefarious. So if you see reports such as "OMG, Antivirus X classified Rufus as a trojan!!!", with little evidence to substantiate this claim, whereas it IS exceedingly very easy to compile a version from source and then compare it with the official one to highlight alleged malicious differences, you can almost certainly dismiss such as claim as either another [https://en.wikipedia.org/wiki/False_positives_and_false_negatives#False_positive_error false positive] or mere [https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt FUD].
 
 == Update signature ==
 
@@ -120,7 +120,7 @@ Using existing './rufus_files/syslinux-6.03/20150819/ldlinux.sys' ✓
 Using existing './rufus_files/syslinux-6.03/20150819/ldlinux.bss' ✓
 </pre>
 
-The ✓ above means that Rufus validated the SHA-256 of the downloaded content and found that it matched one of the entries it has in its dabase.
+The ✓ above means that Rufus validated the SHA-256 of the downloaded content and found that it matched one of the entries it has in its database.
 If instead, you were to see a ✗, it means one of a following:
 
 * The downloaded file is more recent than something we had on the server had the time of the release. For instance, if Syslinux 7.01 was to be released tomorrow, and you happened to have a distro that uses 7.01, you would see an ✗ even if the file you downloaded is identical to the one I placed on the server, since the DB goes only as far as files that were present at the time of the release
