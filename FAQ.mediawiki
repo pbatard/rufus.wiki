@@ -178,7 +178,7 @@ So please let this be 100% clear: Despite what you might have heard, it is perfe
 
 Now, the confusion/misinterpretation seems to come from the fact that, what the UEFI spec does mandate, is that, at the very least, an UEFI system should be able to boot from FAT32. But by no means does it state that FAT32 is '''the only''' file system that UEFI can boot from.
 
-So, to make this abundantly clear, please do not misinterpret something that says ''“a wheeled vehicle '''SHOULD''' have at least one wheel”'' to mean ''“a wheeled vehicle '''CAN ONLY''' have one wheel”'', as you'd then restrict the category of wheeled vehicles to only unicycles, which is just as wrong as saying that UEFI can only boot from FAT32. 
+So, to make this abundantly clear, please do not misinterpret something that says ''“a wheeled vehicle '''SHOULD AT LEAST''' have one wheel”'' to mean ''“a wheeled vehicle '''CAN ONLY''' have one wheel”'', as you'd then restrict the category of wheeled vehicles to only unicycles, which is just as wrong as saying that UEFI can only boot from FAT32. 
 
 Especially, it is exceedingly easy to make any UEFI firmware boot from a non-FAT32 file system: all you have to do is provide an UEFI driver for that file system, and you're good to go.
 
