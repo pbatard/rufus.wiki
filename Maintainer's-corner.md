@@ -23,4 +23,3 @@ Post-Release
 ------------
 - [ ] Wait ~1 week and remove any BETA(s)
 - [ ] `_chver.sh` to rufus-next
-- [ ]
