@@ -1,6 +1,7 @@
 Release Checklist
 -----------------
 
+- [ ] Move this into a gist and reference it on this page
 - [ ] Submit a recent build to Coverity and fix issues (Provided that they __STOP__ screwing up their report with defects in components that are explicitly flagged to be ignored, grrrr!!!)
 - [ ] Make sure the ChangeLog is up to date, with actual release date
 - [ ] Update `Readme.md` if relevant (major new feature, etc.)
