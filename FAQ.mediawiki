@@ -410,13 +410,20 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 If you are seeing <code>[0x00000005] Access is denied</code> during USB drive creation, it means that something '''external''' to Rufus is preventing it from accessing the drive, and '''YOU''' will need to figure out what it is.
 
-It could be something like a security application, or your OS settings or it could even be a hardware issue with your USB drive. For instance, there exist poorly designed security solutions that scan removable drives, but "forget" to relinquish access to the drive when they are done scanning. This creates conflicts with Rufus, as the first thing Rufus does is request exclusive access to the drive before repartitioning and reformatting it, which is done to ensure that it never erases a drive that is still being accessed for reading or writing. Understandably, requesting exclusive access to a drive is something that any formatting applications should do.
+It could be something like a security application, or your OS settings or it could even be a hardware issue with your USB drive. For instance, there exist poorly designed security solutions that scan removable drives, but "forget" to relinquish access to the drive when they are done scanning. This creates conflicts with Rufus, as the first thing Rufus does is request exclusive access to the drive before repartitioning and reformatting it, in order to ensure that it never erases a drive that is still being accessed for reading or writing. In our opinion, requesting exclusive access to a drive is something that any formatting applications should do, as it can avoid a lot of bad surprises...
 
-Now, if you see the <code>Access is denied</code> error early in the formatting process (please check the Rufus log), and are absolutely sure that whatever application might still be accessing the drive is not doing anything with it, you can try the <code>Alt</code>-<code>,</code> cheat mode (see [[FAQ#Power_keysCheat_modes|below]]), which tells Rufus not to request exclusive access, but we strongly recommend that instead, you try to identify the culprit application, and report the issue to its developers so that they can fix it (because an application should only keep access to a drive open when it actually needs to read/write to it).
+With version 2.15 and later, Rufus '''might''' actually help you identify the name of the application or service that is preventing access. For instance, if you happen to have a command prompt open to a partition on your USB, Rufus might report the following in the log:
+<pre>Requesting lock...
+Could not lock access to \\?\Volume{d25bbe87-287c-11e5-82ba-acfdce2112d0}: [0x00000005] Access is denied.
+WARNING: The following process(es) or service(s) are accessing \Device\HarddiskVolume9:
+o 'C:\Windows\System32\cmd.exe' (pid: 13124, access: x)
+You should try to close these applications before attempting to reformat the drive.
+Could not lock volume</pre>
+This tells you that <code>C:\Windows\System32\cmd.exe</code> (the Windows executable behind every instance of a command prompt) is the problematic application, and that it is probably a good idea to close it before trying to format your drive again.
 
-At any rate, <code>Access is denied</code> is '''NOT''' a problem that is internal to Rufus, so there really is nothing more that I can do with the application to prevent this error. Furthermore, and rather unfortunately, Windows does not provide an API that can tell which application is keeping access to a driven (it only provides a limited API to do so for individual files, not whole drives), so I can't even add code to Rufus that could help report what the culprit application is, if it is really an issue with an application (again, it could also be a hardware issue or something else).
+Now, if you can't seem to identify the problematic application, yet are absolutely sure that whatever application might still be accessing the drive is not doing anything with it, you can try the <code>Alt</code>-<code>,</code> cheat mode (see [[FAQ#Power_keysCheat_modes|below]]), which tells Rufus not to request exclusive access, but we strongly recommend that instead, you try to identify the culprit application, and report the issue to its developers so that they can fix it (because an application should only keep access to a drive open when it actually needs to read/write to it).
 
-What this means, really, is that it will always be up to you to identify what might be causing <code>[0x00000005] Access is denied</code> errors.
+At any rate, <code>Access is denied</code> is '''NOT''' a problem that is internal to Rufus, so there really is nothing more that I can do with the application to work around this error.
 
 == Error [0x00000015] The device is not ready ==
 
