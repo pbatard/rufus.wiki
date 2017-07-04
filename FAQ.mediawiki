@@ -187,6 +187,7 @@ Especially, it is exceedingly easy to make any UEFI firmware boot from a non-FAT
 Therefore, with this being said, and if you had actually bothered to '''try''', instead of relying on erroneous statements from the internet, you would have found out that:
 
 # Rufus does support booting from NTFS, in pure UEFI mode, through its [https://github.com/pbatard/uefi-ntfs UEFI:NTFS] feature.
+# There's nothing in the way Rufus enables UEFI boot from NTFS that is even remotely non-compliant of "hackish" with regards to the UEFI specs (For instance Microsoft does something quite similar when they switch boot from the FAT32 EFI System Partition to the Windows NTFS partition).
 # The above does allow to boot images that contain files larger than 4 GB
 # You should trust Rufus when it allows you to select a specific file system, even in ''GPT for UEFI'' mode
 
