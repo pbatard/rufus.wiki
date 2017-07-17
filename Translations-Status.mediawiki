@@ -3,81 +3,81 @@ This page lists the current translation status for the main languages. Entries i
 {|
 ! Language !! Current Version !! Homepage?
 |-
-| English || 1.0.21 || BASE
+| English || 1.0.22 || BASE
 |-
 | Arabic || '''1.0.18''' (NO TRANSLATOR) || Y
 |-
-| Azerbaijani (Latin) || 1.0.21 || Y
+| Azerbaijani (Latin) || '''1.0.21''' || Y
 |-
-| Bulgarian || 1.0.21 || Y
+| Bulgarian || '''1.0.21''' || Y
 |-
-| Chinese (Simplified) || 1.0.21 || Y
+| Chinese (Simplified) || '''1.0.21''' || Y
 |-
-| Chinese (Traditional) || 1.0.21 || Y
+| Chinese (Traditional) || '''1.0.21''' || Y
 |-
-| Croatian || 1.0.21 || Y
+| Croatian || '''1.0.21''' || Y
 |-
-| Czech || 1.0.21 || Y
+| Czech || '''1.0.21''' || Y
 |-
 | Danish || '''1.0.19''' (NO TRANSLATOR) || Y
 |-
-| Dutch || 1.0.21 || Y
+| Dutch || '''1.0.21''' || Y
 |-
-| Finnish || 1.0.21 || Y
+| Finnish || '''1.0.21''' || Y
 |-
-| French || 1.0.21 || Y
+| French || 1.0.22 || Y
 |-
-| German || 1.0.21 || Y
+| German || '''1.0.21''' || Y
 |-
-| Greek || 1.0.21 || Y
+| Greek || '''1.0.21''' || Y
 |-
-| Hebrew || 1.0.21 || Y
+| Hebrew || '''1.0.21''' || Y
 |-
 | Hungarian || '''1.0.20''' || Y
 |-
 | Indonesian || '''1.0.20''' || Y
 |-
-| Italian || 1.0.21 || Y
+| Italian || '''1.0.21''' || Y
 |-
-| Japanese || 1.0.21 || Y
+| Japanese || '''1.0.21''' || Y
 |-
-| Korean || 1.0.21 || Y
+| Korean || '''1.0.21''' || Y
 |-
-| Latvian || 1.0.21 || Y
+| Latvian || '''1.0.21''' || Y
 |-
-| Lithuanian || 1.0.21 || Y
+| Lithuanian || '''1.0.21''' || Y
 |-
 | Malay || '''1.0.19''' (NO TRANSLATOR) || Y
 |-
-| Norwegian || 1.0.21 || Y
+| Norwegian || '''1.0.21''' || Y
 |-
-| Persian || 1.0.21 || Y
+| Persian || '''1.0.21''' || Y
 |-
-| Polish || 1.0.21 || Y
+| Polish || '''1.0.21''' || Y
 |-
-| Portuguese (Brazil) || 1.0.21 || Y
+| Portuguese (Brazil) || '''1.0.21''' || Y
 |-
-| Portuguese (Portugal) || 1.0.21 || Y
+| Portuguese (Portugal) || '''1.0.21''' || Y
 |-
-| Romanian || 1.0.21 || Y
+| Romanian || '''1.0.21''' || Y
 |-
-| Russian || 1.0.21 || Y
+| Russian || '''1.0.21''' || Y
 |-
-| Serbian (Latin) || 1.0.21 || Y
+| Serbian (Latin) || '''1.0.21''' || Y
 |-
-| Slovak || 1.0.21 || Y
+| Slovak || '''1.0.21''' || Y
 |-
-| Slovenian || 1.0.21 || Y
+| Slovenian || '''1.0.21''' || Y
 |-
-| Spanish || 1.0.21 || Y
+| Spanish || '''1.0.21''' || Y
 |-
-| Swedish || 1.0.21 || Y
+| Swedish || '''1.0.21''' || Y
 |-
-| Thai || 1.0.21 || Y
+| Thai || '''1.0.21''' || Y
 |-
-| Turkish || 1.0.21 || Y
+| Turkish || '''1.0.21''' || Y
 |-
-| Ukrainian || 1.0.21 || Y
+| Ukrainian || '''1.0.21''' || Y
 |-
-| Vietnamese || 1.0.21 || Y
+| Vietnamese || '''1.0.21''' || Y
 |}
