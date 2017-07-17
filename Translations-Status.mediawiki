@@ -37,7 +37,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Indonesian || '''1.0.20''' || Y
 |-
-| Italian || '''1.0.21''' || Y
+| Italian || 1.0.22 || Y
 |-
 | Japanese || '''1.0.21''' || Y
 |-
@@ -57,7 +57,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Portuguese (Brazil) || '''1.0.21''' || Y
 |-
-| Portuguese (Portugal) || '''1.0.21''' || Y
+| Portuguese (Portugal) || 1.0.22 || Y
 |-
 | Romanian || '''1.0.21''' || Y
 |-
