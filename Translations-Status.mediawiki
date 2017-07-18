@@ -59,7 +59,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Portuguese (Portugal) || 1.0.22 || Y
 |-
-| Romanian || '''1.0.21''' || Y
+| Romanian || 1.0.22 || Y
 |-
 | Russian || '''1.0.21''' || Y
 |-
