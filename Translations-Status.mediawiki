@@ -11,13 +11,13 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Bulgarian || '''1.0.21''' || Y
 |-
-| Chinese (Simplified) || '''1.0.21''' || Y
+| Chinese (Simplified) || 1.0.22 || Y
 |-
 | Chinese (Traditional) || '''1.0.21''' || Y
 |-
 | Croatian || '''1.0.21''' || Y
 |-
-| Czech || '''1.0.21''' || Y
+| Czech || 1.0.22 || Y
 |-
 | Danish || '''1.0.19''' (NO TRANSLATOR) || Y
 |-
@@ -71,7 +71,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Spanish || 1.0.22 || Y
 |-
-| Swedish || '''1.0.21''' || Y
+| Swedish || 1.0.22 || Y
 |-
 | Thai || '''1.0.21''' || Y
 |-
