@@ -13,7 +13,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Chinese (Simplified) || 1.0.22 || Y
 |-
-| Chinese (Traditional) || '''1.0.21''' || Y
+| Chinese (Traditional) || 1.0.22 || Y
 |-
 | Croatian || '''1.0.21''' || Y
 |-
@@ -79,5 +79,5 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Ukrainian || '''1.0.21''' || Y
 |-
-| Vietnamese || '''1.0.21''' || Y
+| Vietnamese || 1.0.22 || Y
 |}
