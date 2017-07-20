@@ -7,7 +7,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Arabic || '''1.0.18''' (NO TRANSLATOR) || Y
 |-
-| Azerbaijani (Latin) || '''1.0.21''' || Y
+| Azerbaijani (Latin) || 1.0.22 || Y
 |-
 | Bulgarian || '''1.0.21''' || Y
 |-
