@@ -15,7 +15,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Chinese (Traditional) || 1.0.22 || Y
 |-
-| Croatian || '''1.0.21''' || Y
+| Croatian || 1.0.22 || Y
 |-
 | Czech || 1.0.22 || Y
 |-
@@ -39,7 +39,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Italian || 1.0.22 || Y
 |-
-| Japanese || '''1.0.21''' || Y
+| Japanese || 1.0.22 || Y
 |-
 | Korean || '''1.0.21''' || Y
 |-
@@ -77,7 +77,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Turkish || 1.0.22 || Y
 |-
-| Ukrainian || '''1.0.21''' || Y
+| Ukrainian || 1.0.22 || Y
 |-
 | Vietnamese || 1.0.22 || Y
 |}
