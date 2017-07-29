@@ -51,7 +51,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Norwegian || 1.0.22 || Y
 |-
-| Persian || '''1.0.21''' || Y
+| Persian || 1.0.22 || Y
 |-
 | Polish || 1.0.22 || Y
 |-
