@@ -202,7 +202,7 @@ Well, guess what; even if you have Secure Boot disabled, the exact same process 
 # Rufus is digitally signed, and therefore validated with about the same level of trust as a Secure Boot executable would be (and if you want to dispute that statement, may I invite you to read the [[Security]] page?)
 # If you produced the OS installation image yourself, through official sources, or, if it's a retail ISO, validated its checksum against the one provided on the OS manufacturer's page, then you have also confirmed that the UEFI boot files you are going to launch are not malicious (which actually makes Secure Boot superfluous).
 
-Therefore, even with Secure Boot disabled, you can actually have some good level of '''trust''' that the boot files you are going to run are not going to do anything malicious, which all Secure Boot is about. Secure Boot's only purpose is to provide some level of "safety" if you have reasons not to trust the media you are about to boot. But if you are able to establish a sufficient level of trust from elsewhere, then Secure Boot is entirely superfluous.
+Therefore, even with Secure Boot disabled, you can actually have some good level of '''trust''' that the boot files you are going to run are not going to do anything malicious, which is all Secure Boot is about. Secure Boot's only purpose is to provide some level of "safety" if you have reasons not to trust the media you are about to boot. But if you are able to establish a sufficient level of trust from elsewhere, then Secure Boot is entirely superfluous.
 
 And again, since it's only a temporary measure, once you have started installing your OS, you can re-enable Secure Boot.
 
