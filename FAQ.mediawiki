@@ -70,6 +70,8 @@ This is also the reason why when Rufus downloads an update, it always picks the 
 
 Now, if you're still confused about what the above means, then you should probably just use the standard version of Rufus. Portability is really '''ONLY''' for people who need to work with an application on '''multiple computers''', and want to have their settings preserved as they do so. If that doesn't apply to you, then you should download the regular version.
 
+You may also want to read the entry [[FAQ#How_comes_the_portable_and_regular_versions_are_binary_identical|How comes the portable and regular versions are binary identical?]].
+
 == What languages are natively supported by Rufus? ==
 
 The table below lists the languages that are natively supported by Rufus.
