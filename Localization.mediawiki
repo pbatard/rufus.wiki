@@ -80,7 +80,7 @@ Before you start a new translation of Rufus, you should:
 
 == Creating a translation ==
 
-# Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here], start it and check the log for a line starting with <code>Locale ID</code>, also known as <code>LCID</code> (e.g. if running Rufus on an ''English'' system, you may see a line such as <code>Locale ID 0x0409</code>).
+# Download the very latest version of Rufus from [https://rufus.akeo.ie/downloads/ here], start it and check the log for a line starting with <code>Locale ID</code>, also known as <code>LCID</code> (e.g. if running Rufus on an ''English'' system, you may see a line such as <code>Locale ID 0x0409</code>).
 # Download the [https://github.com/pbatard/rufus/raw/master/res/localization/rufus.loc <code>rufus.loc</code>] file (click on the link) and save it in the same directory where you have the Rufus executable.<br />'''IMPORTANT:''' Your browser may save the file in UNIX mode (line breaks using LF) so you will have to first convert the file into DOS mode (CRLF). You can do this conversion using the free text editor [http://notepad-plus-plus.org/download/ Notepad++] and make sure the following are enabled:
 ## In the ''Encoding'' menu, make sure ''Encode in UTF-8'' is selected.
 ## In the ''Edit'' menu, under ''EOL Conversion'' make sure ''Windows Format'' is selected.
@@ -108,7 +108,7 @@ As with creating a new translation for Rufus, editing an existing translation fo
 
 You basically want to edit an existing translation when a translation, which is already part of <code>rufus.loc</code>, has a version (<code>v x.y.z</code> line) that is older than the version from the [https://github.com/pbatard/rufus/blob/master/res/localization/ChangeLog.txt <code>ChangeLog.txt</code>].
 
-# Download the very latest version of Rufus from [http://rufus.akeo.ie/downloads/ here]. If there is an ALPHA or BETA version, this is the one you should use.
+# Download the very latest version of Rufus from [https://rufus.akeo.ie/downloads/ here]. If there is an ALPHA or BETA version, this is the one you should use.
 # '''ALWAYS''' download the latest [https://github.com/pbatard/rufus/raw/master/res/localization/rufus.loc <code>rufus.loc</code>] (click on the link), even if you already have a copy, and save it in the same directory where you have the Rufus executable. The reason you should always download it and not use your latest local copy is changes may have been applied to your translation after it was submitted.<br />'''IMPORTANT:''' Your browser may save the file in UNIX mode (line breaks using LF) so you will have to first convert the file into DOS mode (CRLF). You can do this conversion using the free text editor [http://notepad-plus-plus.org/download/ Notepad++] and make sure the following are enabled:
 ## In the ''Encoding'' menu, make sure ''Encode to UTF-8 without BOM'' is selected.
 ## In the ''Edit'' menu, under ''EOL Conversion'' make sure ''Windows Format'' is selected.
@@ -388,7 +388,7 @@ As of the current version of Rufus, right-to-left languages should be fully supp
 
 == Translating the Rufus Homepage ==
 
-To translate the Rufus Homepage ([http://rufus.akeo.ie]):
+To translate the Rufus Homepage ([https://rufus.akeo.ie]):
 * '''Before''' you begin, please send an <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">e-mail</a> indicating the language you are interested in translating so that I can tell you if somebody else already volunteered a translation for the same language. I'd rather not have you waste your time if somebody else is already working on it.
 * Download and install the latest version of [https://poedit.net/download Poedit].
 * Download the Rufus Homepage POT file [https://rufus.akeo.ie/locale/index.pot index.pot].
@@ -403,20 +403,20 @@ To translate the Rufus Homepage ([http://rufus.akeo.ie]):
 
 Please make sure you pay attention to the "Notes for translators" as they may provide additional information.
 
-Once you have provided me with a translation, and I have applied it to the site, it is always a '''good idea''' to copy/paste the whole content of the translated webpage into a text editor (Word, etc.) and use the spell check to check for typos. Also note that one the translation has been applied, you will always find the most up to date copy of your <tt>index.po</tt> and <tt>index.mo</tt> in the [http://rufus.akeo.ie/locale/] directory from the site. For instance, the <tt>index.po</tt> for French can be found under [http://rufus.akeo.ie/locale/fr/LC_MESSAGES/].
+Once you have provided me with a translation, and I have applied it to the site, it is always a '''good idea''' to copy/paste the whole content of the translated webpage into a text editor (Word, etc.) and use the spell check to check for typos. Also note that one the translation has been applied, you will always find the most up to date copy of your <tt>index.po</tt> and <tt>index.mo</tt> in the [https://rufus.akeo.ie/locale/] directory from the site. For instance, the <tt>index.po</tt> for French can be found under [https://rufus.akeo.ie/locale/fr/LC_MESSAGES/].
 
-Finally, as the web page gets updated with new content, the translation may need to be updated as well. This is very easy to do however:  Just open the latest <tt>index.po</tt>, then download the current <tt>[http://rufus.akeo.ie/locale/index.pot index.pot]</tt> and then go to ''Catalog'' &rarr; ''Update from POT file'' and select the updated <tt>index.pot</tt>. Poedit will then let you know the strings that need to be edited. I will of course alert you when an update may be required.
+Finally, as the web page gets updated with new content, the translation may need to be updated as well. This is very easy to do however:  Just open the latest <tt>index.po</tt>, then download the current <tt>[https://rufus.akeo.ie/locale/index.pot index.pot]</tt> and then go to ''Catalog'' &rarr; ''Update from POT file'' and select the updated <tt>index.pot</tt>. Poedit will then let you know the strings that need to be edited. I will of course alert you when an update may be required.
 
 === Editing an existing homepage translation ===
 
 If you want to edit an existing homepage translation:
-* Download and install the latest version of [http://www.poedit.net/download.php Poedit].
-* Navigate to [http://rufus.akeo.ie] and select the language you want to edit in the menu (even if the page was already displayed in the language you want). The URL will change to something like <tt>http://rufus.akeo.ie/?locale=xy_XY</tt>
-* Remember the <tt>xy</tt> part and now navigate to [http://rufus.akeo.ie/locale/]. You will see a bunch of directories, including an <tt>xy</tt> one.
+* Download and install the latest version of [https://poedit.net/download Poedit].
+* Navigate to [https://rufus.akeo.ie] and select the language you want to edit in the menu (even if the page was already displayed in the language you want). The URL will change to something like <tt>https://rufus.akeo.ie/?locale=xy_XY</tt>
+* Remember the <tt>xy</tt> part and now navigate to [https://rufus.akeo.ie/locale/]. You will see a bunch of directories, including an <tt>xy</tt> one.
 * Now navigate down to this directory until you find the files <tt>index.po</tt> and <tt>index.mo</tt>. Download both these files to your computer.
 * Launch Poedit, select ''Edit a Translation'' and open the <tt>index.po</tt> file you just downloaded (or if you set Poedit to automatically open <tt>.po</tt> files, double click on it).
 * It's also usually a good idea to reapply the current <tt>.pot</tt> at this stage by:
-** Downloading the very latest <tt>[http://rufus.akeo.ie/locale/index.pot index.pot]</tt> (just click this link and select ''Save As'' in your browser
+** Downloading the very latest <tt>[https://rufus.akeo.ie/locale/index.pot index.pot]</tt> (just click this link and select ''Save As'' in your browser
 ** Going to ''Catalog'' &rarr; ''Update from POT file'' and select the <tt>index.pot</tt> you just saved
 * Edit the translation and save it, then sen <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the updated <tt>index.po</tt> and <tt>index.mo</tt>.
 
