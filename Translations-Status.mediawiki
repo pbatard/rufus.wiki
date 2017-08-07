@@ -41,7 +41,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Japanese || 1.0.22 || Y
 |-
-| Korean || '''1.0.21''' || Y
+| Korean || 1.0.22 || Y
 |-
 | Latvian || 1.0.22 || Y
 |-
