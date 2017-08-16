@@ -5,7 +5,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | English || 1.0.22 || BASE
 |-
-| Arabic || '''1.0.18''' (NO TRANSLATOR) || Y
+| Arabic || 1.0.22 || Y
 |-
 | Azerbaijani (Latin) || 1.0.22 || Y
 |-
