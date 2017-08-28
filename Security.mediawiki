@@ -52,7 +52,7 @@ During development, we also try to keep up to date with new threats that might b
 
 For instance, when it was recently exposed that there could exist a vulnerability with using the default Windows mechanisms of loading of DLLs, if a user had been tricked to previously download a malicious DLL into their general download folder, we took the steps of adding explicit code in Rufus to alleviate that risk. 
 
-Of course, we apply the same alertness and proactive approach with regards to the Rufus web server, and will of course continue to do so for any threats that we deem relevant.
+Of course, we apply the same alertness and proactive approach with regards to the Rufus web server, and will continue to do so for any threats that we deem relevant.
 
 = Digital Signatures =
 
