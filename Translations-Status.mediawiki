@@ -19,7 +19,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Czech || 1.0.22 || Y
 |-
-| Danish || '''1.0.19''' (NO TRANSLATOR) || Y
+| Danish || '''1.0.19''' || Y
 |-
 | Dutch || '''1.0.21''' || Y
 |-
