@@ -308,11 +308,11 @@ If you see these issues, it's probably time to purchase a new USB flash drive, b
 
 == Antivirus X reports that Rufus contains malware! ==
 
-Unless a '''human employee''' from the company that makes Antivirus X actually confirmed it, I'm just going to ignore ''yet another false-positive report'' and point you to this entry without further explanation.
+Unless a '''human employee''' from the company that makes Antivirus X actually confirms the report, I'm just going to ignore ''yet another false-positive report'' and point you to this entry without further explanation.
 
-The reason for that is, every single release of Rufus, one of the various Antivirus vendors (it's never the same) seems to find nothing better than to produce a false-positive for the latest Rufus executable, mostly because they don't seem to understand that some size-conscious C programmers would ever want to produce anything but malware on Windows... [https://github.com/pbatard/rufus/issues/433#issuecomment-71512694 This is getting exasperating] and I have much better things to do than to submit a release for '''proper''' analysis every other day, without even getting an apology from security people, when they confirm that the application is perfectly safe, and that the problem was purely with their trigger-happy analysis engine.
+The reason for that is, every single release of Rufus, one of the various Antivirus vendors (it's never the same) seems to find nothing better than to produce a false-positive for the latest executable, mostly because they don't seem to understand that size-conscious C programmers like yours truly would ever want to produce anything but malware on Windows... [https://github.com/pbatard/rufus/issues/433#issuecomment-71512694 This is getting exasperating] and I have better things to do than to submit a release for '''proper''' analysis every other day especially as you don't even get an apology from "security" people once they have confirmed that the application is perfectly safe, and that the problem was indeed with their trigger-happy analysis engine.
 
-This means that, if you want me to pay heed to a report that Rufus contains malware, you'd better first have an e-mail from a '''human person''', working for your security solution, that actually confirms it and can provide technical details about the malware. If not, I will just point you to this and ignore your report.
+This means that, if you want me to pay heed to your report that Rufus contains malware, I'm gonna ask you to forward an actual e-mail from a '''human person''' working for your security solution, that confirms that this not another false positive and that provides actual technical details about the malware. If not, I will just point you to this and ignore your report.
 
 You may also want to read [http://robert.ocallahan.org/2017/01/disable-your-antivirus-software-except.html?m=1 this].
 
