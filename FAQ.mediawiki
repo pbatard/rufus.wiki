@@ -456,7 +456,7 @@ If you are seeing the following in your log:
 Error while formatting
 Format error: Undetermined error while formatting.</pre>
 
-It usually means there exists an incompatibility, __that has nothing to do with Rufus__, between Windows and your device.
+It usually means there exists an incompatibility, '''that has nothing to do with Rufus''', between Windows and your device.
 You should usually be able to confirm this by attempting to format your drive, using the same file system as the one you selected in Rufus (e.g. NTFS or FAT32), using the native Windows format utility, such as the one you can access by right clicking in the device.
 
 This means that there is very little Rufus can do, as Rufus does rely on Windows' native services to format a device, and therefore, if Windows itself cannot format your device, neither will Rufus.
