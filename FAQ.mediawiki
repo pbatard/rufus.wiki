@@ -448,6 +448,21 @@ The reason is that USB 3.0 is '''''fast''''' and therefore very prone to cross-t
 
 Since version 1.4.2, code has been added that attempts to retry the writing of the file if that happens to try to mitigate the problem, but if your USB 3.0 flash drive is not using a solid connection, you should try to take measures to avoid that.
 
+== Format error: Undetermined error while formatting ==
+
+If you are seeing the following in your log:
+
+<pre>Creating file system...
+Error while formatting
+Format error: Undetermined error while formatting.</pre>
+
+It usually means there exists an incompatibility, __that has nothing to do with Rufus__, between Windows and your device.
+You should usually be able to confirm this by attempting to format your drive, using the same file system as the one you selected in Rufus (e.g. NTFS or FAT32), using the native Windows format utility, such as the one you can access by right clicking in the device.
+
+This means that there is very little Rufus can do, as Rufus does rely on Windows' native services to format a device, and therefore, if Windows itself cannot format your device, neither will Rufus.
+
+If you are reporting an issue with this error then, unless you have actually tested that Windows was able to format your drive using the same file system as the one you selected in Rufus, whereas Rufus failed, I will simply point you to this FAQ entry, as there is not much I can do about Windows' native incompatibilities.
+
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
 Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO types Rufus doesn't support are very custom and not used very much.
