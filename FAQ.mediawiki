@@ -416,7 +416,7 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 == Error [0x00000005] Access is denied ==
 
-If you are seeing <code>[0x00000005] Access is denied</code> during USB drive creation, it means that something '''external''' to Rufus is preventing it from accessing the drive, and '''YOU''' will need to figure out what it is.
+If you are seeing <code>[0x00000005] Access is denied</code> during USB drive creation, it means that something '''external''' to Rufus is preventing it from accessing the drive, and '''YOU''' will need to figure out what it is. For a start, you can take a look at the [[FAQ#wiki-Incompatible_Software|list of software Rufus is not compatible with]], bearing in mind that this list in far from being exhaustive.
 
 It could be something like a security application, or your OS settings or it could even be a hardware issue with your USB drive. For instance, there exist poorly designed security solutions that scan removable drives, but "forget" to relinquish access to the drive when they are done scanning. This creates conflicts with Rufus, as the first thing Rufus does is request exclusive access to the drive before repartitioning and reformatting it, in order to ensure that it never erases a drive that is still being accessed for reading or writing. In our opinion, requesting exclusive access to a drive is something that any formatting applications should do, as it can avoid a lot of bad surprises...
 
