@@ -184,7 +184,7 @@ Now, the confusion/misinterpretation seems to come from the fact that, what the 
 
 So, to make this abundantly clear, please do not misinterpret something that says ''“a wheeled vehicle '''SHOULD AT LEAST''' have one wheel”'' to mean ''“a wheeled vehicle '''CAN ONLY''' have one wheel”'', as you'd then restrict the category of wheeled vehicles to only unicycles, which is just as wrong as saying that UEFI can/should only boot from FAT32. 
 
-Especially, it is exceedingly easy to make any UEFI firmware boot from a non-FAT32 file system: all you have to do is provide an UEFI driver for that file system, and you're good to go.
+Especially, it is [https://github.com/pbatard/efifs/wiki/Adding-a-driver-to-a-UEFI-firmware exceedingly easy to make any UEFI firmware boot from a non-FAT32 file system]: all you have to do is provide an UEFI driver for that file system, and you're good to go.
 
 Therefore, with this being said, and if you had actually bothered to '''try''', instead of relying on erroneous statements from the internet, you would have found out that:
 
@@ -211,6 +211,7 @@ And again, since it's only a temporary measure, once you have started installing
 == Do you plan to add multiboot support? ==
 
 '''No'''.<br />
+
 If you need the ability to run multiple ISOs or bootable entities from the same flash drive, then what you really want is to perform '''custom''' sysadmin operations, and this rapidly becomes a pain to properly automate, because there are tons of incompatible boot methods, and because no two people ever want the same thing from such automation. Thus, if you want to use your flash drive in a sysadmin manner, I would advise you to first acquire the sysadmin skills you need, so that you don't need an automated tool to be able to setup a multiboot drive exactly as you want it.
 
 If, on the other hand, you think you need a utility to setup multiboot for you, then I would have to say that you're probably better off keeping away from trying your hand at sysadmin stuff, and simply stick to a single boot USB drive instead, switching/recreating that drive as needed.
