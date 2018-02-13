@@ -224,13 +224,17 @@ But hey, since I am really getting a lot of flak about this, feel free to tell m
 
 Finally, after having spent '''the best part of 3 years''' dealing with making USBs bootable, as well as repeatedly coming up with [https://github.com/pbatard/uefi-ntfs innovative] and [https://github.com/pbatard/rufus/tree/master/res/mbr advanced] ways to ease some of the major USB boot process pain points, I hope I can be trusted to have acquired some insight on how things can and will go wrong, if you try to cram everything and anything into a single place, and why I feel entitled to tell you that you are genuinely better off NOT using multiboot...
 
-== Do you plan to add multiple partition support? ==
+== Do you plan to port Rufus to Linux/OS X/Some other OS? ==
 
 '''No'''.
 
-I briefly toyed with the idea, but I don't think it's worth it, especially as it's a lot more than just creating a bunch of partitions. As with multiboot, you're probably much better off acquiring the knowledge of doing it yourself, than relying on an automated tool to do that for you, and have no clue what's going on when you run into trouble.
+I certainly wish I could, because it sounds like a nice challenge, but I just don't have the time for that. Also, Rufus was designed to work very closely with the Windows APIs, and while the application may appear '''deceptively simple''', what really happens behind the scenes is anything but.
 
-What's more, unless your USB Flash Drive is set by the manufacturer to behave as a fixed drive (99% aren't), Windows will not let you see more than a single partition on it. So that makes the idea of using multiple partition a bit moot, when only one of them can be seen at any one time by Windows.
+So porting Rufus to another OS is actually a lot more effort than people seem to imagine. For instance, I currently estimate that getting a Linux version of Rufus, that would offer at least 75% of the capabilities of the Windows version (which, as far as I'm concerned, isn't even close to something I would be satisfied releasing to the public, as it would still be missing too many features), is at least a 4-months '''full time''' work endeavour. Realistically then, I can't see myself dropping everything else, and spending 8-10 hours a day for 4 or more months, just to get a basic Linux version of Rufus that would still be missing too many features that I consider essential (such as the ability to create Windows To Go images for instance)...
+
+Besides, most of these platforms already have the tools needed to help you achieve part of what Rufus does (though perhaps not in as convenient a package). As a matter of fact, Rufus relies on tools that were originally designed and run on other platform than Windows such as [http://www.syslinux.org Syslinux], [http://ms-sys.sourceforge.net ms-sys] or the bad blocks check feature from [http://e2fsprogs.sourceforge.net e2fsprogs], so at least these capabilities can be obtained on other platforms.<br />
+
+Then again, Rufus is Free Software, so if anybody wants to try to port it to another platform, they are very welcome to do so!
 
 == Do you plan to add Linux persistent data support (e.g. for Ubuntu)? ==
 
@@ -244,17 +248,13 @@ I'm currently moving towards the ability to introduce that [https://github.com/p
 
 It's in [https://github.com/pbatard/rufus/issues/111 progress], but '''very low priority''' on my list, so there again, don't expect anything fast.
 
-== Do you plan to port Rufus to Linux/OS X/Some other OS? ==
+== Do you plan to add multiple partition support? ==
 
 '''No'''.
 
-I certainly wish I could, because it sounds like a nice challenge, but I just don't have the time for that. Also, Rufus was designed to work very closely with the Windows APIs, and while the application may appear '''deceptively simple''', what really happens behind the scenes is anything but.
+I briefly toyed with the idea, but I don't think it's worth it, especially as it's a lot more than just creating a bunch of partitions. As with multiboot, you're probably much better off acquiring the knowledge of doing it yourself, than relying on an automated tool to do that for you, and have no clue what's going on when you run into trouble.
 
-So porting Rufus to another OS is actually a lot more effort than people seem to imagine. For instance, I currently estimate that getting a Linux version of Rufus, that would offer at least 75% of the capabilities of the Windows version (which, as far as I'm concerned, isn't even close to something I would be satisfied releasing to the public, as it would still be missing too many features), is at least a 4-months '''full time''' work endeavour. Realistically then, I can't see myself dropping everything else, and spending 8-10 hours a day for 4 or more months, just to get a basic Linux version of Rufus that would still be missing too many features that I consider essential (such as the ability to create Windows To Go images for instance)...
-
-Besides, most of these platforms already have the tools needed to help you achieve part of what Rufus does (though perhaps not in as convenient a package). As a matter of fact, Rufus relies on tools that were originally designed and run on other platform than Windows such as [http://www.syslinux.org Syslinux], [http://ms-sys.sourceforge.net ms-sys] or the bad blocks check feature from [http://e2fsprogs.sourceforge.net e2fsprogs], so at least these capabilities can be obtained on other platforms.<br />
-
-Then again, Rufus is Free Software, so if anybody wants to try to port it to another platform, they are very welcome to do so!
+What's more, unless your USB Flash Drive is set by the manufacturer to behave as a fixed drive (99% aren't), Windows will not let you see more than a single partition on it. So that makes the idea of using multiple partition a bit moot, when only one of them can be seen at any one time by Windows.
 
 == Do you plan to provide an English-only version of Rufus? ==
 I.e. do you plan to offer 2 versions, one that includes all languages, and another with only English?
