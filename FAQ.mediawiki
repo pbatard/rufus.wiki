@@ -236,7 +236,7 @@ What's more, unless your USB Flash Drive is set by the manufacturer to behave as
 
 '''Yes.'''
 
-I'm currently moving towards the ability to introduce that [https://github.com/pbatard/rufus/issues/691 enhancement], but a lot of other things need to happen before I'm in a position to work on it, such as a require UI redesign, so don't expect anything quick.
+I'm currently moving towards the ability to introduce that [https://github.com/pbatard/rufus/issues/691 enhancement], but a lot of other things need to happen before I'm in a position to work on it, such as an UI redesign, so don't expect anything quick.
 
 == Do you plan to add commandline support? ==
 
