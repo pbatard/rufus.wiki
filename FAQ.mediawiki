@@ -263,7 +263,7 @@ I.e. do you plan to offer 2 versions, one that includes all languages, and anoth
 
 First of all, you should understand that the native translations occupy less than 250 KB of the total size of Rufus. That means that, unless you are downloading from a V56 modem, at worst this will only add a couple extra seconds to your download, which isn't that much.
 
-With all the other USB formatting & boot utilities I know of being larger than 1 MB in size, I don't really see adding 250 KB, so that you can simply provide a copy of Rufus to your Korean, Finnish or Brazilian neighbour, should they ever need it, and have them run it in their preferred language, as that big a price to pay.
+With all the other USB formatting & boot utilities I know of being larger than 1 MB in size (and there I have to take a friendly stab at [https://etcher.io/ Etcher]: 50 MB for a bootable drive creation utility whereas Rufus does it in less than 1 MB? Really???), I don't really see adding 250 KB, so that you can simply provide a copy of Rufus to your Korean, Finnish or Brazilian neighbour, should they ever need it, and have them run it in their preferred language, as that big a price to pay.
 
 [http://answers.yahoo.com/question/index?qid=20080212121243AAmtWFP As you should know], only about 25% of the world population actually speaks English as a first or secondary language. That is why, even if the extra 250 KB might be seen as an inconvenience to some people, I consider it a much more important goal to ensure that a large part of the remaining 75% of the world can use the same copy of Rufus in a language they are familiar with!
 
