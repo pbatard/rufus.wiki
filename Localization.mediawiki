@@ -56,6 +56,7 @@ t MSG_010 "Blocs défectueux détectés"
 t MSG_011 "Vérification complète : %d bloc(s) défectueux détecté(s)\n"
 	"  %d erreur(s) de lecture\n  %d erreur(s) d'écriture\n  %d erreur(s) de corruption\n"
 t MSG_012 "%s\nUn rapport plus détaillé peut être obtenu à :\n%s"
+</pre>
 
 These elementary commands can:
 * Change the text being displayed on a UI element (including dialog titles)
