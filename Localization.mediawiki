@@ -87,9 +87,8 @@ Before you start a new translation of Rufus, you should:
 ## replace the <code>"en-US"</code> IETF language tag for your language, e.g.: <code>"fr-FR"</code>, <code>"zh-CN"</code>.
 ## Set the name of your language first in English and then (in parenthesis) in your own language, e.g.: <code>"Chinese Simplified (简体中文)"</code>
 ## remove the end of the line starting with <code>0x0409</code> and replace it with the Locale ID/LCID code you got in the first step.
-# Translate the English messages into your languages. The <code>g</code> lines indicate the dialog or group that a translated element belongs to and you shouldn't have to modify them.<br />'''Tip:''' Make sure you have a look at the documentation for the <code>g</code>, <code>t</code>, <code>m</code> and <code>s</code> commands below to understand the translation commands you can use.
+# Translate the English messages into your languages. The <code>g</code> lines indicate the dialog or group that a translated element belongs to and you shouldn't have to modify them.<br />'''Tip:''' Make sure you have a look at the documentation for the <code>g</code>, <code>t</code> commands below to understand the translation commands you can use.
 # (Re)launch Rufus. With <code>rufus.loc</code> in the current directory, the messages you translated there should appear.<br />'''Tip:''' Make sure you have a look at the [[Localization#wiki-Testing_a_translation|Testing a translation]] chapter, as following it will ensure that you cover all the major parts of the interface.
-# If needed, add some <code>m</code> or <code>s</code> command, to reposition/resize some of the UI elements to accommodate your translation. For example of how the <code>m</code> and <code>s</code> commands are used, see existing translations from the current [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] (the file that Rufus uses internally) or refer to the documentation below.
 # Repeat the steps above until you're happy with your translation. Note that you '''MUST''' restart Rufus every time you modify your .loc file as there is no reload option.
 # If you think your translation is complete, '''please''' make sure you copy/paste your whole translation section into a Word Processor, such as Microsoft Word, and search for typos. You will be amazed at the number of small typos that can be introduced when doing this kind of work, and that can be easily corrected.
 # Once you are all done, please e-mail me your <code>.loc</code> file, so that I create a commit for it. The commit will use the name and e-mail you provided for <code>MSG_176</code>, so that you are credited for your hard work in the Rufus source!
@@ -137,7 +136,7 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 * If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/localization/Windows%20To%20Go.iso <code>Windows To Go.iso</code>] (356 KB). This should enable the display of the Windows To Go options on the main dialog. Note that since this is a dummy image, attempt to create a bootable flash drive with it will fail.
 * I also encourage you to test the creation of a Windows based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
 * Also make sure that you check each dropdown, including the one in the advanced options.
-
+hav
 === Log dialog ===
 
 * Click the ''Log'' button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. The log content itself will always be in English, regardless of your language.
@@ -263,7 +262,7 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 === <code>g</code> (group) ===
 |-
 |'''Synopsis:'''
-: The dialog or group the next set of commands should apply to. As soon as a <code>g</code> command is encountered,, and until the next <code>g</code> the translation framework considers all commands, such a <code>t</code>, <code>m</code>, <code>s</code> to apply to elements belonging to this dialog.
+: The dialog or group the next set of commands should apply to. As soon as a <code>g</code> command is encountered,, and until the next <code>g</code> the translation framework considers all commands, such a <code>t</code>, to apply to elements belonging to this dialog.
 '''Example:'''
 : <code>g IDD_ABOUTBOX</code>
 '''Parameters:'''<br />
