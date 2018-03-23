@@ -2,67 +2,64 @@
 
 Rufus is meant to natively support more than 30 main languages (meaning that a single executable will support '''ALL''' these languages at once), as well as add the possibility to support additional languages, through the use of an external localization file.
 
-Besides simple text string conversion, the Rufus translation framework also allows you to reposition UI elements, resize dialogs or apply specific attributes.
-
 All of this is accomplished through the use of a simple [https://github.com/pbatard/rufus/blob/master/res/localization/rufus.loc <code>rufus.loc</code>] file, containing elementary commands that can look something like this (the following is an excerpt for the French translation):
 <pre>
 ################################################################################
 l "fr-FR" "French (Français)" 0x040c, 0x080c, 0x0c0c, 0x100c, 0x140c, 0x180c, 0x1c0c, 0x200c, 0x240c, 0x280c, 0x2c0c, 0x300c, 0x340c, 0x380c, 0xe40c
-v 1.0.2
+v 1.0.23
 b "en-US"
 
 g IDD_DIALOG
-t IDS_DEVICE_TXT "Periphérique"
-t IDS_PARTITION_TYPE_TXT "Type de partition et système de destination"
-t IDS_FILESYSTEM_TXT "Système de fichiers"
-t IDS_CLUSTERSIZE_TXT "Taille de clusters"
-t IDS_LABEL_TXT "Nouveau label"
-t IDS_FORMAT_OPTIONS_GRP "Options de Formattage       "
-t IDC_BADBLOCKS "Vérification de mauvais blocs:"
-s IDC_BADBLOCKS +10,0
-m IDC_NBPASSES +5,0
+t IDS_DRIVE_PROPERTIES_TXT "Options de Périphérique"
+t IDS_DEVICE_TXT "Périphérique"
+t IDS_BOOT_SELECTION_TXT "Type de démarrage"
+t IDC_SELECT "Sélection"
+t IDS_IMAGE_OPTION_TXT "Option d'image"
+t IDS_PARTITION_TYPE_TXT "Schéma de partition"
+t IDS_TARGET_SYSTEM_TXT "Système de destination"
+t IDS_FILE_SYSTEM_TXT "Système de fichiers"
+t IDS_CLUSTER_SIZE_TXT "Taille d'unité d'allocation"
+t IDS_LABEL_TXT "Nom de volume"
+t IDS_FORMAT_OPTIONS_TXT "Options de Formatage"
+t IDC_BAD_BLOCKS "Vérification de mauvais blocs"
+t IDC_QUICK_FORMAT "Formatage rapide"
+t IDC_EXTENDED_LABEL "Ajouter un label étendu et une icône"
+t IDS_STATUS_TXT "Statut"
+t IDCANCEL "Fermer"
+t IDC_START "Démarrer"
+t IDC_LIST_USB_HDD "Lister les disques durs USB"
+t IDC_OLD_BIOS_FIXES "Ajouter les options de compatibilité pour vieux BIOS"
+t IDC_RUFUS_MBR "Utiliser le MBR Rufus avec ID"
+
+(...)
 
 g IDD_UPDATE_POLICY
-s IDD_UPDATE_POLICY +30,0
 t IDD_UPDATE_POLICY "Paramètres de mises à jour"
-s IDC_POLICY +30,0
 t IDS_UPDATE_SETTINGS_GRP "Options"
-s IDS_UPDATE_SETTINGS_GRP +20,0
-t IDS_UPDATE_FREQUENCY_TXT "Recherche mises à jour:"
-s IDS_UPDATE_FREQUENCY_TXT -3,0
-t IDS_INCLUDE_BETAS_TXT "Inclure les bétas:"
-m IDC_UPDATE_FREQUENCY -3,0
-m IDC_INCLUDE_BETAS -3,0
-s IDC_UPDATE_FREQUENCY +25,0
-m IDS_CHECK_NOW_GRP 14,0
-s IDS_CHECK_NOW_GRP +16,0
+t IDS_UPDATE_FREQUENCY_TXT "Recherche mises à jour"
+t IDS_INCLUDE_BETAS_TXT "Inclure les bétas"
 t IDC_CHECK_NOW "Chercher maintenant"
-m IDC_CHECK_NOW 5,0
-s IDC_CHECK_NOW +34,0
 t IDCANCEL "Fermer"
-m IDCANCEL 5,0
 
-t MSG_001 "Autre instance detectée"
+t MSG_001 "Autre instance détectée"
 t MSG_002 "Une autre instance de Rufus est en cours d'exécution.\n"
 	"Veuillez fermer la première instance avant d'en lancer une seconde."
-t MSG_003 "ATTENTION: TOUTES LES DONNEES DU VOLUME '%s' VONT ETRE EFFACEES.\n"
-	"Pour continuer cette operation, cliquez sur OK.\nPour quitter cliquez sur ANNULER."
+t MSG_003 "ATTENTION : TOUTES LES DONNEES DU VOLUME '%s' VONT ETRE EFFACEES.\n"
+	"Pour continuer cette opération, cliquez sur OK.\nPour quitter cliquez sur ANNULER."
 t MSG_004 "Mises à jour"
-t MSG_005 "Voulez-vous authoriser Rufus à chercher des mises à jour en ligne?"
+t MSG_005 "Voulez-vous autoriser Rufus à chercher des mises à jour en ligne?"
 t MSG_006 "Fermer"
 t MSG_007 "Annuler"
 t MSG_008 "Oui"
 t MSG_009 "Non"
 t MSG_010 "Blocs défectueux détectés"
-t MSG_011 "Vérification complète: %u bloc(s) défectueux détecté(s)\n"
+t MSG_011 "Vérification complète : %d bloc(s) défectueux détecté(s)\n"
 	"  %d erreur(s) de lecture\n  %d erreur(s) d'écriture\n  %d erreur(s) de corruption\n"
-t MSG_012 "%s\nUn rapport plus détaillé peut être obtenu à:\n%s"</pre>
+t MSG_012 "%s\nUn rapport plus détaillé peut être obtenu à :\n%s"
 
 These elementary commands can:
 * Change the text being displayed on a UI element (including dialog titles)
 * Change the orientation of text back and forth between left-to-right and right-to-left
-* Change the size of an UI element (including dialog windows)
-* Change the position of an UI element in its dialog window
 
 Using this elementary set of commands, described in details below, we believe that Rufus provides translator with everything needed to produce a seamless translation of Rufus into their own language.
 
@@ -161,14 +158,14 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 
 === Update Check ===
 
-* If you haven't done so, go back to the main dialog and press Alt-C to force the update check to succeed, then go back to the ''About'' dialog.
+* If you haven't done so, go back to the main dialog and press ''Alt-Y'' to force the update check to succeed, then go back to the ''About'' dialog.
 * From the ''About'' dialog, click the ''Updates'' button.
 * Make sure you check each dropdown as well as the title.
 * Click ''Check Now''. The update check should succeed and the ''New Version'' dialog will be displayed.
 
 === New Rufus Version ===
 
-* Before testing this, you need to enable the "Force update" setting. This is done by pressing ''Alt-C'' on the Main dialog. You '''must''' see a message telling you that ''Force Update'' is enabled.
+* Before testing this, you need to enable the "Force update" setting. This is done by pressing ''Alt-Y'' on the Main dialog. You '''must''' see a message telling you that ''Force Update'' is enabled.
 * If you have seen the message, then you should click ''About'' &rarr; ''Updates'' &rarr; ''Check Now''.
 * After Rufus contacts the update server, and because "Force update" is enabled, you should see the new version dialog.
 * Ensure that all elements are properly translated, then click download and save the new version.
@@ -178,7 +175,7 @@ The following provides a series of tests I '''strongly''' advise you to run, in 
 === Other checks ===
 
 * While a Rufus application is already running try to launch it again. You should get a translated message indicating that no 2 Rufus applications can run at the same time.
-* (Optional) If you have a Windows 7 or Windows 8 ISO, start a format operation using it, and then cancel when Rufus starts to write the <code>sources\install.wim</code> file. This will display the warning about blocking operation (<code>MSG_080</code>).
+* (Optional) If you have a Windows 7 or later ISO, start a format operation using it, and then cancel when Rufus starts to write the <code>sources\install.wim</code> file. This will display the warning about blocking operation (<code>MSG_080</code>).
 
 If you go through all of the above, then you should have all the important features of your translation covered.
 
@@ -289,49 +286,6 @@ The Rufus <code>.loc</code> file is a simple UTF-8 text files that comprises a s
 :* <code>"Periphérique"</code> (in quotes):<br/>The translated text.
 '''Remarks:'''
 :* Except for the main dialog's title, the <code>t</code> command can also be used to change the title of a dialog window (<code>IDD_</code>).
-|}
-<br />
-
-{| border="1"
-|- 
-| | 
-=== <code>m</code> (move) ===
-|-
-|'''Synopsis:'''
-: Move a dialog control in x and y.
-'''Example:'''
-: <code>m IDC_ADVANCED +36,-5</code>
-'''Parameters:'''<br />
-:* <code>IDC_ADVANCED</code>:<br/>The ID of the control to move.
-:* <code>+36,-5</code>:<br/>The amount of (relative) pixels the control should move in x and y. Here, the <code>IDC_ADVANCED</code> control will move 36 pixels to the right and 5 pixels upwards.
-'''Remarks:'''
-:* A positive x value will move the control right, a negative value left.
-:* A positive y value will move the control down, a negative value up.
-:* If the UI has been scaled (e.g. for high DPI display), the pixel amount will be adjusted to the scaling factor.
-:* This command only applies to UI elements from the dialog. It should not be applied to messages or to the dialog window itself.
-:* If you want to move a control that is not already listed <code>rufus.loc</code>, you should use ResEdit to lookup its ID. Please see [[Localization#wiki-Finding_a_control_ID_with_ResEdit|above]] for a detailed example of how to do just that.
-|}
-<br />
-
-{| border="1"
-|- 
-| | 
-=== <code>s</code> (resize) ===
-|-
-|'''Synopsis:'''
-: Resize a dialog control in width and height.
-'''Example:'''
-: <code>s IDS_CHECK_NOW_GRP +10,0</code>
-'''Parameters:'''<br />
-:* <code>IDS_CHECK_NOW_GRP</code>:<br/>The ID of the control to resize.
-:* <code>+10,0</code>:<br/>The amount of pixels the control should move in width (dx) and height (dy). Here, the <code>IDS_CHECK_NOW_GRP</code> control will be increased 10 pixels in width.
-'''Remarks:'''
-:* During a resize operation, the top left corner of the dialog remains fixed. This means that only the bottom right corner will change position, and you may have to use a move command (<code>m</code>) if you want to re-center the control.
-:* it is possible to use negative values to decrease the control's width or height.
-:* If the UI has been scaled (e.g. for high DPI display), the resize will be adjusted to the scaling factor.
-:* Unlike the move command, the resize command can be used to resize dialog windows.
-:* '''However''', if you want to resize a dialog window, your <code>s</code> command should be placed right after the <code>g</code> command.
-:* If you want to resize a control that is not already listed <code>rufus.loc</code>, you should use ResEdit to lookup its ID (see [[Localization#wiki-Finding_a_control_ID_with_ResEdit|above]]).
 |}
 <br />
 
