@@ -7,7 +7,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Arabic || '''1.0.22''' || Y
 |-
-| Azerbaijani (Latin) || '''1.0.22''' || Y
+| Azerbaijani (Latin) || 1.0.23 || Y
 |-
 | Bulgarian || '''1.0.22''' || Y
 |-
@@ -59,7 +59,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Portuguese (Portugal) || '''1.0.22''' || Y
 |-
-| Romanian || '''1.0.22''' || Y
+| Romanian || 1.0.23 || Y
 |-
 | Russian || '''1.0.21''' || Y
 |-
@@ -71,7 +71,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Spanish || '''1.0.22''' || Y
 |-
-| Swedish || '''1.0.22''' || Y
+| Swedish || 1.0.23 || Y
 |-
 | Thai || '''1.0.22''' || Y
 |-
