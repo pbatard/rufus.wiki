@@ -101,12 +101,12 @@ In a somewhat unfortunate design choice, the Syslinux developers decided to comp
 
 All of this means that, in some circumstances, Rufus needs to request a download for a GRUB or Syslinux file from our download servers.
 
-We identified this as a potentially major security risk, as, if unmitigated, this could lead to very serious compromise of important boot files. For instance, let's consider that a user wants to create a bootable USB with the latest version of [https://tails.boum.org/ tails], and that a government agency, which we will hereby call the A.S.N., is looking for ways to compromise that user's bootable drive. Even if the user took all precautions to validate that the version they obtained of the tails ISO was untouched, they would still run in the following scenario, if Rufus didn't have any provisions against it:
+We identified this as a potentially major security risk, as, if unmitigated, this could lead to very serious compromise of important boot files. For instance, let's consider that a user wants to create a bootable USB with the latest version of [https://tails.boum.org/ tails], and that a government agency, which we will hereby call the ''A.S.N.'', is looking for ways to compromise that user's bootable drive. Even if the user took all precautions to validate that the version they obtained of the tails ISO was untouched, they would still run in the following scenario, if Rufus didn't have any provisions against it:
 
 # User launches Rufus and selected the tails ISO then clicks start
 # Rufus alerts the user that it needs to download 2 Syslinux components from its server. These are low level components that are executed very early during the boot process (but only in BIOS/Legacy mode - in UEFI mode, these are not being used at all)
 # User accepts the download.
-# The A.S.N., which monitors traffic to the Rufus download server, detects the request and injects its own version of the files instead of the ones from the servers
+# The ''A.S.N.'', which monitors traffic to the Rufus download server, detects the request and injects its own version of the files instead of the ones from the servers
 # Rufus completes the bootable drive creation, using the malicious files.
 # User boots tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which is then use to install a trojan, or take action to try to disclose the real identify of the tails user to the A.S.N., if they visit a site such as wikileaks, etc.
 
