@@ -108,7 +108,7 @@ We identified this as a potentially major security risk, as, if unmitigated, thi
 # User accepts the download.
 # The ''.A.S.N'', which monitors traffic to the Rufus download server, detects the request and injects its own version of the files instead of the ones from the servers.
 # Rufus completes the bootable drive creation, using the malicious files.
-# User boots tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which is then use to install a trojan, or take action to try to disclose the real identify of the tails user to the ''.A.S.N'', if they visit a site such as Wikileaks, etc.
+# User boots tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which is then used to install a trojan, or take action to try to disclose the real identify of the tails user to the ''.A.S.N'', if they visit a site such as Wikileaks, etc.
 
 Of course, this is a less than ideal situation, and, starting with Rufus 2.10, we have added a way to mitigate these concerns.
 
