@@ -66,7 +66,7 @@ Also, the combined use of a digital signature with an application that is fully 
 
 == Update signature ==
 
-Rufus does have an auto-update feature, which may download and run a new version. Thus, one thing that also needs to be considered, especially because Rufus is an application that needs to run elevated, is that you can not just blindly trust an executable you just downloaded, even if it is from your own server, and run it. This is because there is no guarantee that someone many not be intercepting your communications and inserting their own malicious data.
+Rufus does have an auto-update feature, which may download and run a new version. Thus, one thing that also needs to be considered, especially because Rufus is an application that needs to run elevated, is that it should not just blindly trust an update it just downloaded, even if it is from its own server, and run it. This is because there is no guarantee that someone many not be intercepting your communications and inserting their own malicious data.
 
 As such, to prevent the possibility of someone having compromised the download server (or the communication lines) with the intent of providing users with a malicious download, whenever a new update is being downloaded, Rufus does 2 things before allowing it to run:
 
