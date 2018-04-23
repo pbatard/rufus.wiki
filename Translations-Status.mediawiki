@@ -43,7 +43,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Korean || '''1.0.22''' || Y
 |-
-| Latvian || '''1.0.22''' || Y
+| Latvian || 1.0.23 || Y
 |-
 | Lithuanian || '''1.0.22''' || Y
 |-
@@ -53,7 +53,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Persian || 1.0.23 || Y
 |-
-| Polish || '''1.0.22''' || Y
+| Polish || 1.0.23 || Y
 |-
 | Portuguese (Brazil) || 1.0.23 || Y
 |-
