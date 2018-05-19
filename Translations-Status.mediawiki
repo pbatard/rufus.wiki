@@ -77,7 +77,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Turkish || 1.0.23 || Y
 |-
-| Ukrainian || '''1.0.22''' || Y
+| Ukrainian || 1.0.23 || Y
 |-
 | Vietnamese || '''1.0.22''' || Y
 |}
