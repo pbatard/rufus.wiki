@@ -31,7 +31,7 @@ This page lists the current translation status for the main languages. Entries i
 |-
 | Greek || '''1.0.22''' || Y
 |-
-| Hebrew || '''1.0.22''' || Y
+| Hebrew || 1.0.23 || Y
 |-
 | Hungarian || 1.0.23 || Y
 |-
