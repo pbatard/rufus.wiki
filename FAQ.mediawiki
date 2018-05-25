@@ -562,7 +562,7 @@ Because the openSuse Live media detection process is [https://github.com/pbatard
 
 If the ISO was created as hybrid, you may however be able to create a bootable USB image by disabling ISO suppport (<code>Alt-I</code>) and using <code>DD-Image</code> mode, or selecting "Write in DD-Image mode" when prompted.
 
-== I'm using an ISO that has checksum validation test, but the test says the checksum is wrong despite writing it with Rufus in DD mode ==
+== I'm using an ISO with a checksum validation test and this test fails despite the fact that I used DD mode in Rufus! ==
 
 This is a problem that is described in greater details in this [https://github.com/QubesOS/qubes-issues/issues/2051 QubeOS issue].
 
