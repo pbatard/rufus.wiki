@@ -562,7 +562,7 @@ Because the openSuse Live media detection process is [https://github.com/pbatard
 
 If the ISO was created as hybrid, you may however be able to create a bootable USB image by disabling ISO suppport (<code>Alt-I</code>) and using <code>DD-Image</code> mode, or selecting "Write in DD-Image mode" when prompted.
 
-== I'm using an ISO with a checksum validation test and this test fails despite the fact that I used DD mode in Rufus! ==
+== I'm using an ISO with a checksum validation test and the test fails despite using DD mode in Rufus! ==
 
 This is a problem that is described in greater details in this [https://github.com/QubesOS/qubes-issues/issues/2051 QubeOS issue].
 
@@ -571,7 +571,7 @@ The checksum error has to do with the fact that almost any recent ISOHybrid imag
 1. Windows automatically mounts any partition it recognizes from a removable media (that is anything that is FAT/FAT32, NTFS, exFAT or ReFS).
 2. After mounting such a partition, Windows automatically alter its file system, be it by creating unwanted files (which Microsoft does not provide any details about) in the <code>System Volume Information</code> directory, and, if that wasn't enough, by altering the last access timestamps in the global file system records.
 
-Because of this, and through no fault of the utility who created the drive, the image does get altered after it is copied on disk. It doesn't matter if you used something like Win32 Disk Imager, or created the image on Linux using <code>dd</code> and then plugged it on a Windows machine, it's just the ***default behaviour of Windows*** to alter the content of flash drives...
+Because of this, and through no fault of the utility who created the drive, the image does get altered after it is copied on disk. It doesn't matter if you used something like Win32 Disk Imager, or created the image on Linux using <code>dd</code> and then plugged it on a Windows machine, it's just the '''default behaviour of Windows''' to alter the content of flash drives...
 
 As such, the only way to get a checksum that works is to have the distro maintainers acknowledge the issue, and update their checksum validation to ensure that the content that may get altered by Windows is excluded.
 
