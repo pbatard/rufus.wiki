@@ -93,6 +93,12 @@ When it comes to the local behaviour of the Rufus application itself, one of our
 
 We do understand that such restrictive behaviour is somewhat different from what other similar application might choose to do. However, we believe that slightly inconveniencing some users as a result, by preventing them to perform an operation they wish to do (such as formatting any drive), is better than inconveniencing other users, by too easily allowing them to perform an operation they do not wish to do (such as reformatting a system drive).
 
+== GDPR ==
+
+Since we are getting asked about this as well, you should know that, no matter whether you choose to opt-in to the update check or not, we are fully compliant with GDPR, since we don't share any information that can be used to identify or track users, and we also are not collecting anything such as user names or e-mail addresses (and you are asked to opt-in for the update process anyway).
+
+And in case you are wondering about the ads that may appear on the official web site, please know that we have disabled any non GDPR compliant tracking from AdSense, as proposed by Google.
+
 = Mitigated risks =
 
 == Download of Syslinux/GRUB resources ==
