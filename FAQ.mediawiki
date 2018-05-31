@@ -430,6 +430,8 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 If you are seeing <code>[0x00000005] Access is denied</code> during USB drive creation, it means that something '''external''' to Rufus is preventing it from accessing the drive, and '''YOU''' will need to figure out what it is. For a start, you can take a look at the [[FAQ#wiki-Incompatible_Software|list of software Rufus is not compatible with]], bearing in mind that this list in far from being exhaustive.
 
+It also needs to be pointed out that, as per the incompatible list above, if you are using a recent version of Windows 10, and have enabled the ''Controlled Folder Access'' feature, you will need to disable it to be able to use Rufus, as the whole point of that feature is to prevent applications from writing to drives outside of the location of the software being executed, which of course, Rufus '''must''' be able to do if you want it to create your drive.
+
 It could be something like a security application, or your OS settings or it could even be a hardware issue with your USB drive. For instance, there exist poorly designed security solutions that scan removable drives, but "forget" to relinquish access to the drive when they are done scanning. This creates conflicts with Rufus, as the first thing Rufus does is request exclusive access to the drive before repartitioning and reformatting it, in order to ensure that it never erases a drive that is still being accessed for reading or writing. In our opinion, requesting exclusive access to a drive is something that any formatting applications should do, as it can avoid a lot of bad surprises...
 
 With version 2.15 and later, Rufus '''might''' actually help you identify the name of the application or service that is preventing access. For instance, if you happen to have a command prompt open to a partition on your USB, Rufus might report the following in the log:
@@ -681,6 +683,7 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [http://event.asus.com/mb/2010/The_Best_USB3_Experience/The_UASP_For_USB3.0.htm ASUS USB 3.0 Boost Storage Driver]
 * [https://www.avira.com/en/support-for-home-knowledgebase-detail/kbid/1532 Avira Antivirus]
 * [http://www.bitdefender.com/support/bitdefender-business-client.html Bit Defender Client Security]
+* Windows 10's [https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-exploit-guard/enable-controlled-folders-exploit-guard Controlled Folder Access]
 * [https://www.piriform.com/defraggler Defraggler]
 * [https://www.eset.com/int/home/antivirus ESET Anti Virus], '''if''' ''device control'' is enabled.
 * [https://explorerplusplus.com/ Explorer++]
