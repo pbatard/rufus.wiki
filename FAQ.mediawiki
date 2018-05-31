@@ -426,6 +426,10 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 = Flash drive creation and boot behaviour =
 
+== Error while partitioning drive ==
+
+This is a generic top level error which can happen for many reasons. You will need to look at the log to determine the actual error, which may be some of the ones listed below:
+
 == Error [0x00000005] Access is denied ==
 
 If you are seeing <code>[0x00000005] Access is denied</code> during USB drive creation, it means that something '''external''' to Rufus is preventing it from accessing the drive, and '''YOU''' will need to figure out what it is. For a start, you can take a look at the [[FAQ#wiki-Incompatible_Software|list of software Rufus is not compatible with]], bearing in mind that this list in far from being exhaustive.
