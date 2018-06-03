@@ -320,7 +320,7 @@ If you see these issues, it's probably time to purchase a new USB flash drive, b
 
 == Antivirus X reports that Rufus contains malware! ==
 
-'''IMPORTANT NOTE (2018.06.03)''': We are aware that Windows Defender has recently started reporting that rufus-3.0 may contain malware (<code>Trojan:Win32/Plutruption!ARXep</code>), and we are [https://www.microsoft.com/en-us/wdsi/submission/e475c9e2-10e5-4d7d-8b0c-8f368c71ae72 currently working with Microsoft] to remove this false positive from their virus definition database.
+'''IMPORTANT NOTE (2018.06.03)''': We are aware that Windows Defender has recently started reporting that rufus-3.0 may contain malware (<code>Trojan:Win32/Plutruption!ARXep</code>), and we are currently working with Microsoft (submission ID e475c9e2-10e5-4d7d-8b0c-8f368c71ae72) to remove this false positive from their virus definition database.
 
 Unless a '''human employee''' from the company that makes Antivirus X actually confirms the report, I'm just going to ignore ''yet another false-positive report'' and point you to this entry without further explanation.
 
