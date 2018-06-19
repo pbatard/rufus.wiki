@@ -541,9 +541,11 @@ The installation should now proceed as expected.
 
 ==== Using an UEFI bootable ISO based on grub, all I get is the grub prompt ====
 
-This can happen if you chose <tt>GPT partition scheme for UEFI computer</tt> in the Partition scheme dropdown, and <tt>part_gpt</tt> module was not included in grub when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]).
+This can happen if the people who created the ISO '''chose''' not to add FAT32 module support in the GRUB bootloader they use for UEFI boot (for instance, the Manjaro distro maintainers are currently [https://bugs.manjaro.org/#ticket/zoom/17934 doing just that], which is '''VERY BAD PRACTICE'''), because they are relying a bit too much on the kludge that is ISOHybrid and of course, Rufus tries to reuse the crippled bootloader that they included on the ISO...
 
-In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>, and the grub.efi boot should work as expected.
+In this case, as Rufus '''explicitly''' advises you to do if you find that copying files in ''ISO-mode'' doesn't work properly, you can try recreating the USB and select ''DD-mode'' when prompted. Or you can voice your concerns directly to to the distro maintainers, so that they include FAT32 support in their GRUB EFI bootloader, as this is what they should have done from the start.
+
+Alternatively, you may also run into issues when booting a drive that was partitioned as GPT if the distro maintainers also '''chose''' not to include the <tt>part_gpt</tt> module when running <tt>grub-mkimage</tt> (See [https://help.ubuntu.com/community/UEFIBooting#Install_GRUB2_in_.28U.29EFI_systems here]). In this case, you need to select <tt>MBR partition scheme for UEFI computer</tt>, and the grub.efi boot should work as expected.
 
 === openSUSE and derivatives (Mandriva, etc) ===
 
