@@ -388,6 +388,16 @@ Formatting a drive, and even more so altering its boot record, '''is''' a privil
 If unprivileged users had the ability to perform it, then the first malicious application ran as a non-elevated user could do all sorts of nasty things. It doesn't matter whether the drive is an USB flash drive or a system disk, the same restrictions apply.<br />
 As such, you '''must''' have the right to run applications with elevated privileges (i.e. Administrator rights) if you run Rufus, and '''no''', it is not possible to create a version of Rufus that doesn't require elevation / can run as a non-administrative user.
 
+== Why doesn't Rufus list external HDDs by default? ==
+
+If you used Rufus and have an external USB HDD enclosure plugged in, you may have noticed that Rufus does not list it by default. Instead it only seems to list flash drives.
+
+The reason for that is '''by design''', because we expect that a large number of people will have backup media plugged in to their computer, with valuable backup data on it, and, especially if they aren't tech-savvy, it would be very easy for them to make a mistake and select that backup drive for erasing instead of the USB Flash Drive they just plugged, resulting in a loss of data that they didn't want to lose.
+
+As a result, Rufus has an extended detection mechanism that is designed to prevent the listing of USB HDDs, as those drives are unlikely to be used by the vast majority of people to create bootable drives. Of course, you can still list those external HDDs if you know what you are doing, by checking the relevant option under ''Advanced drive properties''. But this feature is not something that is enabled by default.
+
+And while I do understand that, if you are an advanced user, it may sound like an inconvenience not to have all external drives listed by default, especially since that is what other similar applications may choose to do, please remember that, as a developer I'd still much rather inconvenience a few people, by not letting them erase the data they want, than inconvenience others by allowing them to erase data they don't want to erase. 
+
 == Why can Rufus not see my network shares? ==
 
 This is because, since it is a formatting utility, Rufus needs to run with administrative credentials, and, by default, Windows considers the Administrator and your regular user as two completely different entities. Therefore, for security reasons, it will not carry over the network shares you have. You will actually see the exact same behaviour, for instance, if you try to run notepad as Administrator. If you do that, and try to access a text file that resides on one of your usual network shares, you will find that they are missing too.
