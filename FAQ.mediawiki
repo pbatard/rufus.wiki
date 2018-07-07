@@ -691,8 +691,8 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 
 == Incompatible Hardware ==
 
-* [http://www.lexar.com/support/jumpdrive-secure-faqs Lexar JumpDrive Secure USB device]
-* PNY 16GB Retract USB (and some other PNY drives). This is due to a '''buggy''' firmware from PNY, and is not a Rufus issue. You may be able to recover your drive using either [http://www.pny.com/support/technical-support/usb-flash-drives/16gb-retract-usb-firmware this] or [http://www.pny.com.tw/index.php?cls=2&mode=download this] tool.
+* Lexar JumpDrive Secure USB device
+* PNY 16GB Retract USB (and some other PNY drives). This is due to a '''buggy''' firmware from PNY, and it is not a Rufus issue. You may be able to recover your drive using [https://www.pny.com.tw/index.php?cls=2&mode=download this] tool.
 
 == Incompatible Software ==
 
