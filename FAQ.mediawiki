@@ -559,11 +559,7 @@ Alternatively, you may also run into issues when booting a drive that was partit
 
 === Manjaro ===
 
-Won't boot properly unless you use <code>DD</code> mode (Remember that prompt '''which you ignored''' after pressing the START button, where Rufus asked you whether you wanted to write in <code>ISO</code> or <code>DD</code> mode, and advised you that, if you tried <code>ISO</code> mode and it didn't work, then you should retry creating the USB in <code>DD</code> mode? No? Too bad, coz it was there to help '''YOU''' for precisely this situation!).
-
-This is because, as many other distro packagers, the Manjaro people placed a bit too much faith into ISOHybrid, and conveniently ignored that some people will want to boot in UEFI mode by copying the ISO content to a FAT32 file system... so they didn't bother adding a FAT32 driver to GRUB.
-
-We have reported this issue on the [https://bugs.manjaro.org/#ticket/zoom/17934 Manjaro bug tracker] months ago, since it we know it is '''exceedingly''' easy to fix, but they haven't done anything on that yet...
+See the note above.
 
 === openSUSE and derivatives (Mandriva, etc) ===
 
