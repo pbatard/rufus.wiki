@@ -1,0 +1,114 @@
+== Introduction ==
+
+== Creating a new translation ==
+
+This option is not available at this stage.
+
+== Editing a translation ==
+
+'''IMPORTANT: Starting with version 3.2 you should no longer edit <code>rufus.loc</code> directly but use Pollock and Poedit instead'''
+
+# Make sure you have Poedit installed in the default location. If you don't have Poedit installed, download it from [https://poedit.net/download here].
+# Download the latest `pollock.exe` from https://rufus.ie/trans/.
+# Save it to the directory that you will use to carry out your translation work. Be mindful that Pollock might erase any previous translation files and data that exists '''without any warning'''.
+# Launch Pollock and follow the instructions on screen.
+# Edit and test your translation. When done, simply close Poedit. Pollock should prompt you if you want to e-mail the <code>.po</code> file. Select Yes.
+# E-mail the <code>.po</code> file and congratulate yourself on a job well done. ;)
+
+== Testing a translation ==
+
+The following provides a series of tests I '''strongly''' advise you to run, in that order, to ensure that most of the elements of the UI are tested for a translation:
+
+=== Main dialog ===
+
+* Select FAT32 as the file system, select FreeDOS for the boot type and click Start. 
+** Pay attention to the Warning that says that all data will be erased. Ensure that it is properly translated.
+* Run the same test as above, but check the ''Bad blocks'' checkbox. Let the bad blocks check run for a while and check that the message on the status bar is correct. Then click Cancel, and confirm that you get an ''Operation Cancelled'' message in your language.
+* Click on the white arrow besides ''Format Option''. The advanced options will be displayed. Confirm that they look OK.
+* If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/localization/menu_c32_test.iso <code>menu_c32_test.iso</code>] (Don't worry - it's only 120 KB). Make sure you uncheck the bad blocks checkbox and click on the ISO icon to select that <code>menu_c32_test.iso</code> file. If you click Start, you should get the ''Obsolete menu.c32'' dialog. Confirm that your translation is correct and select ''Yes'' to download the file.
+* You will now see the 'ISOHybrid image detected' dialog. Confirm that your text is properly translated for this message and leave 'Write in ISO Image mode' selected, then click OK.
+* Select either OK or Cancel on the 'ALL DATA WILL BE DESTROYED' dialog.
+* Select NTFS as the file system, select ISO for the boot type, and then click on the ISO icon but click Cancel on the ISO selection dialog and click Start. You should get a ''No ISO image selected'' dialog, that you can check.
+* Press the cheat-mode combinations (Alt-Something) listed [https://github.com/pbatard/rufus/wiki/FAQ#Power_keysCheat_modes here] and have a look at the message on the status bar for each of those. The ones with enabled/disabled can be pressed multiple times. At the very least you should issue the Alt-R combination to delete all registry settings.
+* Quit Rufus and restart it. Because you use ''Alt-R'' above, you should get the initial dialog about allowing the check for update. Pay special attention to this dialog as this is usually the first one people will see. You can use ''Alt-R'' and exit Rufus at any time, if you want to test that dialog again.
+* If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/localization/Windows%20To%20Go.iso <code>Windows To Go.iso</code>] (356 KB). This should enable the display of the Windows To Go options on the main dialog. Note that since this is a dummy image, attempt to create a bootable flash drive with it will fail.
+* I also encourage you to test the creation of a Windows based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
+* Also make sure that you check each dropdown, including the one in the advanced options.
+hav
+=== Log dialog ===
+
+* Click the ''Log'' button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. The log content itself will always be in English, regardless of your language.
+* Make sure the title is translated if needed (<code>t IDD_LOG "Some translation"</code>)
+* '''Note:''' For a ''right-to-left'' translation, you will find that the content of the log will still be displayed as a ''left-to-right'' control (i.e. left aligned text, scrollbar on the right). This is intentional as the content of the log is meant to be 100% in English.
+
+=== About dialog ===
+
+* Click the ''About'' button from the Main dialog
+* Besides all the other elements, make sure a line such as ''English translation: John Smith'' is being displayed (<code>MSG_176</code>) under ''Copyright © 2011-2013 Pete Batard / Akeo''. I '''insist''' on giving you credit for your work!!
+* The text in the ''Additional Copyrights'' is not translatable, and for a ''right-to-left'' translation, you will also find that the content is displayed in full ''left-to-right'' mode. This is intentional.
+* Make sure the title is translated.
+
+=== License ===
+
+* From the ''About'' dialog, click the ''License'' button.
+* Make sure the title and the ''Close'' button are translated
+* The GPLv3 license is not translatable, and is always displayed ''left-to-right'' mode. This is intentional.
+
+=== Update Check ===
+
+* If you haven't done so, go back to the main dialog and press ''Alt-Y'' to force the update check to succeed, then go back to the ''About'' dialog.
+* From the ''About'' dialog, click the ''Updates'' button.
+* Make sure you check each dropdown as well as the title.
+* Click ''Check Now''. The update check should succeed and the ''New Version'' dialog will be displayed.
+
+=== New Rufus Version ===
+
+* Before testing this, you need to enable the "Force update" setting. This is done by pressing ''Alt-Y'' on the Main dialog. You '''must''' see a message telling you that ''Force Update'' is enabled.
+* If you have seen the message, then you should click ''About'' &rarr; ''Updates'' &rarr; ''Check Now''.
+* After Rufus contacts the update server, and because "Force update" is enabled, you should see the new version dialog.
+* Ensure that all elements are properly translated, then click download and save the new version.
+* Pay attention to the ''Download'' button, which should change to ''Launch'' after the download is complete.
+* Also pay attention to the various message appearing on the status bar during this operation (remember that you can also open the Log to view them.
+
+=== Other checks ===
+
+* While a Rufus application is already running try to launch it again. You should get a translated message indicating that no 2 Rufus applications can run at the same time.
+* (Optional) If you have a Windows 7 or later ISO, start a format operation using it, and then cancel when Rufus starts to write the <code>sources\install.wim</code> file. This will display the warning about blocking operation (<code>MSG_080</code>).
+
+If you go through all of the above, then you should have all the important features of your translation covered.
+
+
+== Translating the Rufus Homepage ==
+
+To translate the Rufus Homepage ([https://rufus.akeo.ie]):
+* '''Before''' you begin, please send an <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">e-mail</a> indicating the language you are interested in translating so that I can tell you if somebody else already volunteered a translation for the same language. I'd rather not have you waste your time if somebody else is already working on it.
+* Download and install the latest version of [https://poedit.net/download Poedit].
+* Download the Rufus Homepage POT file [https://rufus.akeo.ie/locale/index.pot index.pot].
+* Launch Poedit.
+* Click on the button: ''Create new translation &mdash; Take an existing PO file or POT template and create a new translation from it.''.
+* When prompted, select the <tt>index.pot</tt> you just downloaded.
+* Select your language (using the primary location for your region, e.g. for French, you would use <tt>fr_FR</tt>).
+* Translate the strings, making sure to preserve the various HTML markup (e.g.: <tt>&lt;a %s&gt;</tt>, <tt>&lt;b&gt;</tt>, <tt>&amp;ndash;</tt>, etc.). Please make sure NOT to add extra spaces, especially on the closing tags (for instance it's <tt>&lt;\a&gt;</tt>, NOT <tt>&lt;\ a&gt;</tt>).
+* Save the file under the name ''index'', and <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the generated <tt>index.po</tt> and <tt>index.mo</tt>.<br />'''IMPORTANT:''' Please make sure you send me the <code>.po</code> and '''NOT''' the <code>.pot</code>.
+
+=== Additional notes ===
+
+Please make sure you pay attention to the "Notes for translators" as they may provide additional information.
+
+Once you have provided me with a translation, and I have applied it to the site, it is always a '''good idea''' to copy/paste the whole content of the translated webpage into a text editor (Word, etc.) and use the spell check to check for typos. Also note that one the translation has been applied, you will always find the most up to date copy of your <tt>index.po</tt> and <tt>index.mo</tt> in the [https://rufus.akeo.ie/locale/] directory from the site. For instance, the <tt>index.po</tt> for French can be found under [https://rufus.akeo.ie/locale/fr/LC_MESSAGES/].
+
+Finally, as the web page gets updated with new content, the translation may need to be updated as well. This is very easy to do however:  Just open the latest <tt>index.po</tt>, then download the current <tt>[https://rufus.akeo.ie/locale/index.pot index.pot]</tt> and then go to ''Catalog'' &rarr; ''Update from POT file'' and select the updated <tt>index.pot</tt>. Poedit will then let you know the strings that need to be edited. I will of course alert you when an update may be required.
+
+=== Editing an existing homepage translation ===
+
+If you want to edit an existing homepage translation:
+* Download and install the latest version of [https://poedit.net/download Poedit].
+* Navigate to [https://rufus.akeo.ie] and select the language you want to edit in the menu (even if the page was already displayed in the language you want). The URL will change to something like <tt>https://rufus.akeo.ie/?locale=xy_XY</tt>
+* Remember the <tt>xy</tt> part and now navigate to [https://rufus.akeo.ie/locale/]. You will see a bunch of directories, including an <tt>xy</tt> one.
+* Now navigate down to this directory until you find the files <tt>index.po</tt> and <tt>index.mo</tt>. Download both these files to your computer.
+* Launch Poedit, select ''Edit a Translation'' and open the <tt>index.po</tt> file you just downloaded (or if you set Poedit to automatically open <tt>.po</tt> files, double click on it).
+* It's also usually a good idea to reapply the current <tt>.pot</tt> at this stage by:
+** Downloading the very latest [https://rufus.akeo.ie/locale/index.pot index.pot] (just click this link and select ''Save As'' in your browser
+** Going to ''Catalog'' &rarr; ''Update from POT file'' and select the <tt>index.pot</tt> you just saved
+* Edit the translation and save it, then sen <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the updated <tt>index.po</tt> and <tt>index.mo</tt>.
+
