@@ -9,7 +9,7 @@ This option is not available at this stage.
 '''IMPORTANT: Starting with version 3.2 you should no longer edit <code>rufus.loc</code> directly but use Pollock and Poedit instead'''
 
 # Make sure you have Poedit installed in the default location. If you don't have Poedit installed, download it from [https://poedit.net/download here].
-# Download the latest `pollock.exe` from https://rufus.ie/trans/.
+# Download the latest <code>pollock.exe</code> from https://rufus.ie/loc/.
 # Save it to the directory that you will use to carry out your translation work. Be mindful that Pollock might erase any previous translation files and data that exists '''without any warning'''.
 # Launch Pollock and follow the instructions on screen.
 # Edit and test your translation. When done, simply close Poedit. Pollock should prompt you if you want to e-mail the <code>.po</code> file. Select Yes.
