@@ -72,14 +72,14 @@ This option is no longer available at this stage, as we consider that we have no
 
 '''IMPORTANT: Starting with version 3.2 you should no longer edit <code>rufus.loc</code> directly but use Pollock and Poedit instead, as advised below.'''
 
-# Make sure you have Poedit installed in the default location. If you don't have Poedit installed, download it [https://poedit.net/download here].
-# Download the latest <code>pollock-x.y.exe</code> from https://rufus.ie/locale/.
-# Save it to the directory that you will use to carry out your translation work. Be mindful that Pollock might erase any previous translation files and data that exists '''without any warning'''.
+# Make sure you have Poedit installed in the default location. If you don't have Poedit installed, download it from [https://poedit.net/download here].
+# Download the latest <code>pollock.exe</code> from [https://rufus.ie/locale/pollock.exe here].
+# Save it to the directory that you will use to carry out your translation work. Be mindful that Pollock might erase any previous translation files and data that exists there.
 # Launch Pollock and follow the instructions on screen. Entries that require editing should be highlighted in orange in the right part of Poedit.
-# Edit and test your translation. When done, simply close Poedit. Pollock should prompt you if you want to e-mail the <code>.po</code> file. Select Yes.
+# Edit and test your translation. When done, simply close Poedit. Pollock should prompt you if you want to e-mail the <code>.po</code> file.
 # E-mail the <code>.po</code> file and congratulate yourself on another job well done... ;)
 
-'''IMPORTANT''' Do not bother translating a message if it's the same as the English version (e.g. "OK", "Start", "Windows to Go", etc.), as the translation will simply be removed, and you won't see it the next time you edit your language.
+'''NOTE''' Do not bother translating a message if it's the same as the English version (e.g. "OK", "Start", "Windows to Go", etc.), as the translation will not be preserved for the next time you edit your language. In other words, you should leave entries blank if they don't need to be translated.
 
 == Testing a translation ==
 
