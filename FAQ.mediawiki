@@ -290,6 +290,16 @@ Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4
 Alternatively, you can simply hit [[FAQ#wiki-Power_keysCheat_modes|Alt-F]].<br />
 Note however that formatting non flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
+== Help, I formatted the wrong drive by mistake! How do I recover it? ==
+
+First of all, even if it may sound harsh, I can only hope that this mishap will help teach you a good lesson about maybe paying a bit more attention to the prompts applications such as Rufus do display, to make sure you don't format the wrong drive by mistake. Especially, Rufus does ''explicitly'' lists the name of the device/partition it is going to format in a big '''WARNING''' message, to help you confirm that this is, really, the one you want to erase. Therefore, if you chose not to pay enough attention to the dialog telling you which device was about to be erased, any lose any data as a result, the blame is entirely yours. Rufus does what it can to ensure that you don't format an important drive by mistake (by never listing internal drives, or not listing USB HDDs by default), but there's only so much it can do to prevent you from erasing the wrong drive.
+
+The second bad news is that, unless you are very lucky, there is no easy way to recover your data if you let Rufus start its drive creation process. This is because the first thing Rufus does is erase all existing partition tables, to recreate a brand new one, and right after that, Rufus also creates a new file system on the new partition(s). What this means then is that you are always going to lose all partition and file system records, which are crucial to being able to perform data recovery. And there is a huge difference between trying to recovering a drive, where a few sectors have been damaged at random, and a drive where important sectors, such as the file system/partition ones, have been overwritten with new data. Once that data has been overwritten, it is gone forever, with no possibility of restoring it.
+
+Your only hope of recovering '''some''' data then, provided you didn't write an image, or ran a bad blocks check, or used the slow format method (which will ALL overwrite sectors sequentially, and therefore leave you with no hope of recovering any of the data that was on the sectors that were written over), is if you are '''very lucky''' and if the data you want was outside the areas Rufus wrote over. In that case, you may be able to use some file system recovery tools to see if you can reconstruct some of the existing files and restore them.
+
+Now, since these recovery tools change all the time, and forensic recovery is way beyond the scope of what this FAQ is meant to help you with, if you require further advice or help, then you will have to ask recovery experts, knowing that, because this is a very specialized domain (which is also why we can't help you further on that topic), their kind of expertise won't come cheap...
+
 == Help, Rufus damaged my flash drive! ==
 
 '''No, it didn't.'''
