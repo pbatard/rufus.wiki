@@ -17,6 +17,16 @@ It also upgrades Syslinux from 5.10 to 6.03, which is much bigger in size.
 
 Considering this, the size increase is actually quite minimal for the amount of new features that were integrated.
 
+=== Where to manually copy the Syslinux/GRUB files, if Rufus can't download them ===
+
+First of all, one thing you need to be aware is that, even if Rufus cannot download additional GRUB or Syslinux files (no internet connection, etc.), it does come with an internal version of these files which it will try to use as a fallback, so the first thing you should try is go through the whole creation process and test it.
+
+Especially, now that most Linux distributions have upgraded to Syslinux 6.03, and considering that Rufus does embed generic Syslinux 6.03 files, the remote download from our servers is mostly there as a '''safety measure''', in case a distribution has added some very custom patches on top of Syslinux that they really won't be able to boot with otherwise, which I am not aware any of the major distributions (Debian, Arch, Ubuntu, etc.) has ever done.
+
+This means that, in most cases, even if Rufus cannot download the Syslinux/GRUB files, that doesn't mean it won't be able to create a bootable USB.
+
+Now, if you really want to have the files locally, this is different story.
+
 == Windows To Go ==
 
 === Why do I need Windows 8 or later to create a Windows To Go drive? ===
