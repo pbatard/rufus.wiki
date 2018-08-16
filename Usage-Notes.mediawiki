@@ -75,13 +75,13 @@ You either have to use a more recent version of Windows (the latest updates of W
 
 In the log, Rufus will tell you whether the drive you use is FIXED or REMOVABLE, in the line that starts with "Disk type;" with something like:
 
-<code>Found USB 3.0 device 'SanDisk Extreme USB Device' (0781:5580)
+<pre>Found USB 3.0 device 'SanDisk Extreme USB Device' (0781:5580)
 1 device found
 No volume information for drive 0x85
-Disk type: Removable, Disk size: 16GB, Sector size: 512 bytes</code>
+Disk type: Removable, Disk size: 16GB, Sector size: 512 bytes</pre>
 
 or
 
-<code>Found VHD device 'Microsoft Virtual Disk'
+<pre>Found VHD device 'Microsoft Virtual Disk'
 1 device found
-Disk type: FIXED, Disk size: 8GB, Sector size: 512 bytes</code>
+Disk type: FIXED, Disk size: 8GB, Sector size: 512 bytes</pre>
