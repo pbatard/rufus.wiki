@@ -77,7 +77,6 @@ In the log, Rufus will tell you whether the drive you use is FIXED or REMOVABLE,
 
 <pre>Found USB 3.0 device 'SanDisk Extreme USB Device' (0781:5580)
 1 device found
-No volume information for drive 0x85
 Disk type: Removable, Disk size: 16GB, Sector size: 512 bytes</pre>
 
 or
