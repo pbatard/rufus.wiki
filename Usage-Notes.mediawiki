@@ -62,3 +62,26 @@ Due to an antiquated boot process that they are too scared to change (namely hid
 === What's the deal with the EFI system partition on Windows To Go GPT drives? ===
 
 The UEFI specs '''hint''' (but aren't entirely explicit) that a FAT32 partition should be used for FIXED media to boot stuff in EFI mode. And indeed, Windows To Go will not boot on GPT drives unless you installed BCD on a FAT formatted EFI system partition (which should be created '''without a label'''!). But then that means you are restricted with the FAT32 minimum partition size, which is tied to the minimum cluster size that you can create a FAT32 FS with which itself is tied to the disk sector size. This means for instance that, for a 4k drive, you must create a ~300MB EFI system partition if you want to be able to format it as FAT32.
+
+=== What's the deal with FIXED/REMOVABLE drive? ===
+
+If you are trying to use an older version of Windows for Windows To Go, you may have gotten a message from Rufus telling you that it was unlikely to boot due to your drive being of 'REMOVABLE' type.
+
+The FIXED/REMOVABLE attribute is a property of the flash drive you are using. Most USB HDD drivers have the FIXED attribute whereas most USB Flash drives have the REMOVABLE attribute. And as the message should have indicated, this is not something that software can change or work around, it is a hardware feature of the drive you use.
+
+Microsoft designed older versions of Windows '''not''' to boot from a REMOVABLE drive, so that is why, if Rufus detects that you are installing Windows To Go on a drive with the REMOVABLE attribute, it will warn you that this will probably not work.
+
+You either have to use a more recent version of Windows (the latest updates of Windows 10 don't care whether the drive is FIXED or REMOVABLE for booting), or you need to find a drive with the FIXED attribute to use with Rufus.
+
+In the log, Rufus will tell you whether the drive you use is FIXED or REMOVABLE, in the line that starts with "Disk type;" with something like:
+
+<code>Found USB 3.0 device 'SanDisk Extreme USB Device' (0781:5580)
+1 device found
+No volume information for drive 0x85
+Disk type: Removable, Disk size: 16GB, Sector size: 512 bytes</code>
+
+or
+
+<code>Found VHD device 'Microsoft Virtual Disk'
+1 device found
+Disk type: FIXED, Disk size: 8GB, Sector size: 512 bytes</code>
