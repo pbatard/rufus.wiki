@@ -49,12 +49,6 @@ Moreover, the Microsoft WIM API requires the <code>install.wim</code> image to b
 
 Yes. But as explained above, you will only be able to create a Windows 7 To Go drive in Rufus is you run it on Windows 8 or later.
 
-=== What partition type and target should I use when creating a Windows To Go UFD ===
-
-* If you want _Restricted_ Boot (a.k.a. Secure Boot), you should use GPT for UEFI. This will create a drive that can only be booted on an UEFI computer, in UEFI mode, and that uses a boot chain that should be signed by Microsoft all the way. Note that this mode '''definitely''' requires a FIXED USB drive.
-* If you want dual BIOS + UEFI boot, you should use MBR for BIOS + UEFI. This mode also allows you to use a REMOVABLE USB drive (though I have had ZERO success booting from REMOVABLE - Only FIXED drives seem to work with Windows To Go).
-* If you want to boot in UEFI mode, but don't care about Secure Boot and want minimize the wastage incurred by the MSR and EFI partitions (as well as try your luck with a REMOVABLE UFD), you should use MBR for UEFI.
-
 === What's the deal with the MSR on Windows To Go GPT drives? ===
 
 Due to an antiquated boot process that they are too scared to change (namely hiding stuff in the hope users won't notice it), Microsoft requires '''every''' GPT drive that Windows will run from to have an MSR, so we follow suit. Note that Windows '''installation''' GPT media don't have this requirement (since they don't run Windows but merely install it). Read more about MSR [https://msdn.microsoft.com/en-us/library/windows/hardware/dn640535%28v=vs.85%29.aspx#gpt_faq_what_disk_require_msr here].
