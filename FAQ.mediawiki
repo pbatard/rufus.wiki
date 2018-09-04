@@ -681,6 +681,7 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Alt</code>-<code>Y</code> (v2.18 or later) - Force the check for update to be successful:<br/>This is only useful if you are working on a translation and want to check the content of the check for update dialog.<br/>
 * <code>Alt</code>-<code>X</code> - (v3.0 or later) Delete the <code>NoDriveTypeAutorun</code> key on exit:<br/>This key is used to disable Windows popup messages when an USB drive is plugged in. Rufus does modify it through the use of Local Group Policies. This is only really useful if the app crashed.<br/>
 * <code>Alt</code>-<code>Z</code> (v2.6 or later) - Zap (zero) the whole target device.<br/>
+* <code>Ctrl</code><code>Alt</code>-<code>Z</code> (v3.2 or later) - "Fast" Zap (zero) the whole target device. The difference with the above is that this "Fast" version tries not to re-write blocks that have already been zeroed. This is only useful if you have a drive that has already been zeroed, with a read speed that is much higher than its write speed, as this incurs an additional block read, which, depending of the circumstances, might make the zeroing much slower...<br/>
 * <code>Alt</code>-<code>.</code>* (v2.3 or later) - Enable verbose USB enumeration debugging.<br/>
 * <code>Alt</code>-<code>,</code> (v2.5 or later) - Disable exclusive locking of the USB drive.<br/>
 
