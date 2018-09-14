@@ -283,6 +283,14 @@ My priority with Rufus is and remains to avoid any possibility of data loss, eve
 
 = General Application Behaviour =
 
+== Help, how do I restore my USB to how it was before I created a bootable drive? ==
+
+So, you created a bootable drive, possibly with a DD image, and now Windows no longer seems to see it, or it reports that its capacity is much smaller than it actually is. And now you want to "restore" it to a state where you could just use it to copy files, with Windows recognizing the drive and letting you use its full capacity.
+
+Well, what you '''really''' want to do is "restore" your drive to ''non-bootable'' state. And, '''of course''' Rufus has a very prominent way to allow you to do that.
+
+See the ''Boot selection'' dropdown in Rufus? The one that has a ''Non bootable'' entry? Well, if you select that option, and then pick whatever you want for the file system, then Rufus will happily "restore" your media to something Windows will recognize, with full capacity, and that you can use again to transfer files. That's all there is to it.
+
 == Help, my USB drive is not detected! ==
 
 Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4 or earlier)/'''List USB Hard Drives''' (v1.4.0 or later) option in the advanced options panel. To display the advanced options panel, just click on the white triangle next to Format Options.<br />
