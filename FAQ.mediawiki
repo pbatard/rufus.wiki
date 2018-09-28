@@ -730,6 +730,7 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [https://www.piriform.com/defraggler Defraggler]
 * [https://www.eset.com/int/home/antivirus ESET Anti Virus], '''if''' ''device control'' is enabled.
 * [https://explorerplusplus.com/ Explorer++]
+* [https://www.gdatasoftware.com/antivirus-for-windows G DATA Antivirus], [https://superuser.com/a/1353317/286681 when ''behavior monitor'' is enabled].
 * [http://www.genie9.com/business/genie_timeline_pro/overview.aspx Genie Timeline Backup Pro]
 * [https://www.talosintelligence.com/mbrfilter MBR Filter]
 * [http://openhardwaremonitor.org/ Open Hardware Monitor]
