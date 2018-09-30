@@ -226,7 +226,7 @@ But hey, since I am really getting a lot of flak about this, feel free to tell m
 
 Finally, after having spent '''the best part of 5 years''' dealing with making USBs bootable, as well as repeatedly coming up with [https://github.com/pbatard/uefi-ntfs innovative] and [https://github.com/pbatard/rufus/tree/master/res/mbr advanced] ways to ease some of the major USB boot process pain points, I hope I can be trusted to have acquired some insight on how things can and will go wrong, if you try to cram everything and anything into a single place, and why I feel entitled to tell you that you are genuinely better off NOT using multiboot...
 
-== Do you plan to port Rufus to Linux/OS X/Some other OS? ==
+== Do you plan to port Rufus to Linux/Mac OS/Some other OS? ==
 
 '''No'''.
 
