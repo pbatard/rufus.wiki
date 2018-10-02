@@ -58,11 +58,11 @@ Of course, we apply the same alertness and proactive approach with regards to th
 
 == Executable signature ==
 
-Rufus is digitally signed using both SHA-1 and SHA-256, which should make it impossible for someone to compromise the server and replace a download executable with a malicious version without being detected.
+Rufus is digitally signed using SHA-256, which should make it impossible for someone to compromise the server and replace a download executable with a malicious version without being detected.
 
 It needs to be pointed out that this is also the reason why it doesn't make any sense to provide MD5 or SHA hashes of the Rufus executables on the website, as hashes are '''already''' part of the signature and are automatically verified by Windows, every time the application launches.
 
-Also, the combined use of a digital signature with an application that is fully Open Source makes it exceedingly easy to demonstrate, '''with proof''', whether the application contains something nefarious. So if you see reports such as ''"OMG, Antivirus X classified Rufus as a trojan!!!"'', with little evidence to substantiate this claim, whereas it IS exceedingly very easy to compile a version from source and then compare it with the official one to highlight alleged malicious differences, you can almost certainly dismiss such as claim as either another [https://en.wikipedia.org/wiki/False_positives_and_false_negatives#False_positive_error false positive] or mere [https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt FUD].
+Also, the combined use of a digital signature with an application that is fully Open Source makes it exceedingly easy to demonstrate, '''with proof''', whether the application contains something nefarious. So if you see reports such as ''"OMG, Antivirus X classified Rufus as a trojan!!!"'', with little evidence to substantiate this claim, whereas it IS very easy to compile a version from source and then compare it with the official one to highlight alleged malicious differences, you can almost certainly dismiss such as claim as either another [https://en.wikipedia.org/wiki/False_positives_and_false_negatives#False_positive_error false positive] or mere [https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt FUD].
 
 == Update signature ==
 
@@ -143,4 +143,4 @@ At any rate, if you are a security conscious user, you'll probably want to check
 
 == Reproducible Builds ==
 
-We don't have reproducible builds implemented yet, primarily due to time constraints. But we are considering implementing those when we have the time to look into it.
+Reproducible builds should be available starting with the release of Rufus 3.4. This means that, if you have installed the same MinGW toolchain as the one we used for compilation, then you should be able to easily verify that the executable payload we produced is identical, bit for bit, to the one you can produce on your machine, further demonstrating that nothing nefarious could have been added to the official binary you downloaded from the website.
