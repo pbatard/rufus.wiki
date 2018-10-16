@@ -22,7 +22,7 @@ Mostly because I found that I really can't stand proprietary software and grew t
 Let me ask you this then: Would you pay $0.99/€0.99 for a utility that simply creates bootable USBs?<br/>
 Or would you just pick one of the many free alternatives?
 
-Heck, even '''I''' would not pay $0.99/€0.99 for this, despite being accurately aware of the cost associated with its development.
+Heck, even '''I''' would not pay $0.99/€0.99 for this, despite being acutely aware of the cost associated with its development.
 
 So, even if I could try to cash in on the success of Rufus, I see it better to try to benefit millions of users, by providing a free application, instead of just a few thousands with a paid one.
 
