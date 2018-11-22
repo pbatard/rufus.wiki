@@ -230,7 +230,7 @@ And again, since it's only a temporary measure, once you have started installing
 
 To get the best results from Rufus with Windows images, you should <u>ALWAYS</u> try to use it with a genuine, '''UNMODIFIED''' retail Windows ISO, as these are the only images we can officially support. Especially, there are just too many ways a bootable Windows ISO can be rendered unbootable by trying to modify it, and, if you do value security, you also should understand that, unless you have validated that the ISO you are using is a genuine Microsoft retail ISO, you might as well consider that it is riddled with all sort of malware. As a matter of fact, this is also why we discourage the use of Media Creation Tool (MCT) generated ISO with Rufus, as MCT produced ISOs are reconstructed ISOs, that are different for each usage of the tool, and therefore can not even be validated for corruption.
 
-If you want to install Windows in a '''safe''' and ''trusted''' manner, you should therefore aim at getting your hands on a genuine Windows retail ISO that you can then validate to be genuine with the help of Rufus.
+If you want to install Windows in a '''safe''' and '''trusted''' manner, you should therefore aim at getting your hands on a genuine Windows retail ISO that you can then validate to be genuine with the help of Rufus.
 
 The way to accomplish this is very easy:
 
