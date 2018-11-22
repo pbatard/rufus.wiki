@@ -197,7 +197,7 @@ Now, the only thing you may find is that you may have to '''temporarily''' disab
 
 == Why do I need to disable Secure Boot to use UEFI:NTFS? ==
 
-Also known as: ''"Because it says 'Secure', surely it shouldn't be disabled, ever!!!"''
+Also known as: ''"Surely, because it says 'Secure', it shouldn't be disabled, ever!!!"''
 
 First, you might want to realise that a name is just that, '''a name''', and that it's not because someone slaps a big ''"Secure"'' sticker onto a product or software, that it suddenly makes it any more secure. For instance, you may call the [https://en.wikipedia.org/wiki/ROT13 ROT13] encryption algorithm "secure encryption" all you want, it still doesn't make it an actual secure means of encrypting data...
 
