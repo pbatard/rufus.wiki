@@ -75,6 +75,12 @@ As such, to prevent the possibility of someone having compromised the download s
 
 This, we believe, ensures that, no matter what happens, users can not be tricked into running a false update, that could compromise their system.
 
+== Overall download signature verification ==
+
+Furthermore, starting with version 3.2, everything (and I '''do''' mean everything) Rufus downloads from its server(s), is digitally signed with a unique key (which is different from the one used for the executable digital signature) and validated through PKI (in other words, the Rufus binary includes a public key that matches the private key we used to sign server content, and uses it to confirm that whatever it downloads has not been tampered with). This validation is applied to things like GRUB or Syslinux binaries (and it therefore goes on top of the Hash Database validation -- see below), as well as the text file that indicates whether a new version is available and where to download it.
+
+If a downloaded file is found to have failed this overall signature validation, it is automatically deleted.
+
 = General application behaviour =
 
 == Data Collection and User Consent ==
@@ -138,6 +144,8 @@ If instead, you were to see a ✗, it means one of a following:
 * Someone has tapped your connection and is doing something very nasty with the files your are downloading.
 
 At any rate, if you are a security conscious user, you'll probably want to check if there are any ✗'s in your log and decide for yourself whether you want to proceed...
+
+Also, it needs to be pointed out that this Hash DB serves a different purpose than the signature validation being enacted when downloading content from the Rufus servers (see above). The signature validation aims at confirming that the '''remote''' content has not been tampered with, whereas the Hash DB aims at confirming that the '''local'' content has not been tampered with either. The reason both are needed is because one could very well imagine a malicious program running on someone's computer that alters content that has already been downloaded and validated. Therefore, to protect against both remote and local attacks, we need the double validation mechanism.
 
 = Other =
 
