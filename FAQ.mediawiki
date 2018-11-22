@@ -193,7 +193,7 @@ Therefore, with this being said, and if you had actually bothered to '''try''', 
 # The above does allow to boot images that contain files larger than 4 GB
 # You should trust Rufus when it allows you to select a specific file system, even in ''GPT for UEFI'' mode
 
-Now, the only thing you may find is that you may have to '''temporarily''' disable Secure Boot to be able to boot from NTFS. But if you baulk at the idea of even temporarily disable Secure Boot, then I strong invite you to read the next entry,
+Now, the only thing you may find is that you may have to '''temporarily''' disable Secure Boot to be able to boot from NTFS. But if you baulk at the idea of even temporarily disable Secure Boot, then I strongly invite you to read the next entry,
 
 == Why do I need to disable Secure Boot to use UEFI:NTFS? ==
 
