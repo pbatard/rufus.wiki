@@ -226,6 +226,20 @@ So, now that you understand what ''Secure Boot'' is really about, and how Rufus 
 
 And again, since it's only a temporary measure, once you have started installing your OS, you can re-enable ''Secure Boot''.
 
+== How can I validate that the Windows ISO I am using is a genuine retail version? ==
+
+To get the best results from Rufus with Windows images, you should <u>ALWAYS</u> try to use it with a genuine, '''UNMODIFIED''' retail Windows ISO, as these are the only images we can officially support. Especially, there are just too many ways a bootable Windows ISO can be rendered unbootable by trying to modify it, and, if you do value security, you also should understand that, unless you have validated that the ISO you are using is a genuine Microsoft retail ISO, you might as well consider that it is riddled with all sort of malware. As a matter of fact, this is also why we discourage the use of Media Creation Tool (MCT) generated ISO with Rufus, as MCT produced ISOs are reconstructed ISOs, that are different for each usage of the tool, and therefore can not even be validated for corruption.
+
+If you want to install Windows in a '''safe''' and ''trusted''' manner, you should therefore aim at getting your hands on a genuine Windows retail ISO that you can then validate to be genuine with the help of Rufus.
+
+The way to accomplish this is very easy:
+
+1. Open your Windows ISO in Rufus and click the <code>(✓)</code> button just before the <code>SELECT</code> button
+2. This will compute the MD5, SHA-1 and SHA-256 checksums (Note: Because of the nature of checksumming operations, if you have a CPU with 4 cores or more, it does '''not''' take longer for Rufus to compute 3 checksums in parallel as it would take it to compute one, which is why there is no real cost associated with computing 3 instead of one). The one you are interested in is the SHA-1, so copy it
+3. Go to https://msdn.rg-adguard.net/public.php and enter the SHA-1 you just copied (e.g. <code>bee211937f3ed11606590b541b2f5b97237ac09d</code>) into the search box, and click the search button
+4. If you do get a result (For the SHA-1 above, that would be <code>Windows 10 (consumer edition), version 1809 (Updated Sept 2018) (x64) - DVD (English)</code>), then it means that your ISO is a genuine retail Microsoft ISO, and that it has not been altered in any way.
+5. If, on the other hand, you do not get any result, then it means that the ISO you are trying to use is either corrupted, or has been altered (maliciously or not), and it is not a genuine Microsoft retail ISO. You should therefore try to steer away from using it, and instead try to locate a genuine ISO.
+
 = Planned Features =
 
 == Do you plan to add multiboot support? ==
