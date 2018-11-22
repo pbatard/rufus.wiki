@@ -145,6 +145,7 @@ If instead, you were to see a ✗, it means one of a following:
 
 At any rate, if you are a security conscious user, you'll probably want to check if there are any ✗'s in your log and decide for yourself whether you want to proceed...
 
+
 Also, it needs to be pointed out that this Hash DB serves a different purpose than the signature validation being enacted when downloading content from the Rufus servers (see above). The signature validation aims at confirming that the '''remote''' content has not been tampered with, whereas the Hash DB aims at confirming that the '''local''' content has not been tampered with either. The reason both are needed is because one could very well imagine a malicious program running on someone's computer that alters content that has already been downloaded and validated. Therefore, to protect against both remote and local attacks, we need the double validation mechanism.
 
 = Other =
