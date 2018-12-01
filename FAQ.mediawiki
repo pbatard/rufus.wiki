@@ -170,13 +170,13 @@ Since version 1.4.7, Rufus can be used with Microsoft Virtual Hard Drives (VHD o
 Note that a VHD will not be unmounted on reboot. If you want to remount it after a reboot, you can follow the same steps as above, making sure to point to your existing <code>.vhd</code> file.
 Also, if you want unmount a VHD without having to reboot, you should right click on the VHD disk in ''Disk Manager'', and select ''Detach VHD''.
 
-== Why is the Windows To Go media creation so slow? ==
+== Why is the Windows To Go media creation process so slow? ==
 
-Ask Microsoft... ;)
+Short version: Ask Microsoft... ;)
 
-Windows To Go media creation requires the applying of a WIM image, and to do just that, we use the '''native''' WIM API support from the Windows (which, by the way, is the reason why we only support retail Windows ISO when creating Windows to Go drive, as, in typical Microsoft fashion, the native WIM API is somehow incompatible with later version of the WIM format Microsoft has been trying to use with the Media Creation Tool ISOs, when these are not using <code>.esd</code>).
+Long version: The Windows To Go media creation process requires "applying" a WIM image to said media, and to do just that, we use the '''native''' WIM API support from Windows (which, by the way, is the reason why we only support retail Windows ISO when creating Windows to Go drive, as, in typical Microsoft fashion, the native WIM API is somehow incompatible with later version of the WIM format Microsoft has been trying to use with the Media Creation Tool ISOs, when these are not using <code>.esd</code>).
 
-Unfortunately, it appears that Microsoft did not bother optimizing their code, because the application of a WIM image is indeed excruciatingly slow compared to what would be expected from archive extraction, which means that either the WIM format as a whole, or the WIM extraction code, was very poorly designed.
+Unfortunately, it appears that Microsoft did not really bother optimizing their code there, because the application of a WIM image is indeed excruciatingly slow compared to what can be expected from regular archive extraction. In other words, the fact that applying a WIM image is so slow means that either the WIM format as a whole, or the WIM extraction code, has been very poorly designed by Microsoft.
 
 Now, none of the alternative of using an external library (such as wimlib) or crafting our own code seem to applicable as workarounds, as adding a wimlib dependency would greatly increase the size of the application all for the sake of optimizing a feature that not that many people use (and, if the issue is with the WIM format being poorly designed, it wouldn't help that much anyway), and crafting our own code for WIM image application is definitely something we would prefer avoid spending time on, when this would require a lot of it, and we do have features, for which there is no native API we can use, that we would still like to add to Rufus, and therefore, that have much higher priority in terms of development work we should invest time for.
 
