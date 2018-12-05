@@ -617,7 +617,7 @@ The reason why you have to use these methods, when all they really do is retriev
 
 ==== BSODs with Windows To Go drives created from Windows 10 1809 ISOs ====
 
-Unfortunately, it looks like deleting user documents is not the only quality issue that Microsoft let slip through with the 1809 update. It also happens that they included a new version of the <code>WppRecorder.sys<code> driver that has a major bug when you are trying to run Windows from a media that is accessed through USB. If you do so, and depending on the media being used, you may experience Blue Screen Of Death (BSOD) on boot, with error code: <code>DRIVER UNLOADED WITHOUT CANCELLING OPERATION</code> against <code>WppRecorder.sys<code>.
+Unfortunately, it looks like deleting user documents is not the only quality issue that Microsoft let slip through with the 1809 update. It also happens that they included a new version of the <code>WppRecorder.sys</code> driver that has a major bug when you are trying to run Windows from a media that is accessed through USB. If you do so, and depending on the media being used, you may experience Blue Screen Of Death (BSOD) on boot, with error code: <code>DRIVER UNLOADED WITHOUT CANCELLING OPERATION</code> against <code>WppRecorder.sys</code>.
 
 If you want to run Windows 10 1809 as a Windows to Go drive, you should therefore replace <code>C:\Windows\System32\Drivers\WppRecorder.sys</code> from your media with an earlier version, such as the one you can find from Windows 10 1803.
 
