@@ -615,6 +615,16 @@ Note that you can download '''retail''' official Windows 10 ISOs, that are compa
 
 The reason why you have to use these methods, when all they really do is retrieve a direct download link to the official retail ISOs from Microsoft's servers, is that Microsoft has taken the incredibly damaging decision to '''prevent''' visitors that are already running Windows 10 from downloading Windows 10 ISOs, even though using a retail official Windows 10 ISO is the '''only''' safe way to guarantee that your ISO hasn't been corrupted (or worse, infected with malware), through SHA-1 validation. On the other hand, because the Media Creation Tool always reconstructs a '''custom''' ISO, it leaves you with absolutely no way of knowing whether that ISO may contain corrupted content, which is incredibly '''UNSAFE''' when it is meant to install an Operating System...
 
+==== BSODs with Windows To Go drives created from Windows 10 1809 ISOs ====
+
+Unfortunately, it looks like deleting user documents is not the only quality issue that Microsoft let slip through with the 1809 update. It also happens that they included a new version of the <code>WppRecorder.sys<code> driver that has a major bug when you are trying to run Windows from a media that is accessed through USB. If you do so, and depending on the media being used, you may experience Blue Screen Of Death (BSOD) on boot, with error code: <code>DRIVER UNLOADED WITHOUT CANCELLING OPERATION</code> against <code>WppRecorder.sys<code>.
+
+If you want to run Windows 10 1809 as a Windows to Go drive, you should therefore replace <code>C:\Windows\System32\Drivers\WppRecorder.sys</code> from your media with an earlier version, such as the one you can find from Windows 10 1803.
+
+Note that, while we do understand that you prefer to see this driver replaced automatically by Rufus, the fact that Rufus must support more than the intel x86 architectures when it comes to Windows To Go drive creation (for instance Rufus will happily let you create an ARM64 Windows To Go drive if you have the relevant ISO), and that only Microsoft has the legal rights to distribute the driver binary means that, no, we cannot embed a "working" version of that file in Rufus which we would replace the problematic driver with during the drive creation. And even trying to replace the driver with the local system version (if it exists) can be problematic, as it requires the Windows To Go creation process being conducted from a version of Windows that is not already running 1809, with the same architecture as the target, and that provides a driver that has been validated to be compatible with Windows 10 1809...
+
+Instead, we recommend that you either use 1803 to create Windows To Go drive, or wait for the next feature release of Windows 10, where Microsoft will hopefully have fixed this bug.
+
 === GRUB ===
 
 ==== Using an UEFI bootable ISO based on grub, all I get is the grub prompt ====
