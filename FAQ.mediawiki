@@ -376,21 +376,22 @@ If the above still isn't enough to convince you, then maybe the following will: 
 
 There is usually one very simple reason for that: You created the drive without knowing whether the system you are trying to boot is BIOS or UEFI based, and you didn't pay attention to what ''Target system'' was set to in Rufus.
 
-This cannot be stressed enough: '''You must <b>IMPERATIVELY</b> know whether the system you are trying to boot is BIOS or UEFI based'''.
+This cannot be stressed enough: '''You must <b>IMPERATIVELY</b> know whether the system you are trying to boot is BIOS or UEFI based &mdash; This is not something anybody else can "guess" for you.'''
+Any attempt to skip the part where you determine whether the computer you are trying to boot is BIOS or UEFI based '''will''' result in boot headaches, <u>exactly</u> like the one who got you to be directed to this entry. So please understand that figuring this very important information '''before''' you attempt to create a bootable drive is not something you should ignore.
 
-There are two types of firmwares a PC can use for boot, that are (mostly) incompatible with one another and that are called "BIOS" and "UEFI".
+Basically, There are two types of firmwares a PC can use for boot, that are (mostly) incompatible with one another and that are called "BIOS" and "UEFI".
 
-Every PC in existence is based on one or the other system. Generally, an older system (typically pre 2005) will use BIOS whereas a more recent system will use UEFI, but this is not a general rule, and, again, you '''MUST''' find out from your PC manufacturer's documentation whether your PC is BIOS or UEFI based. Please mark my words here: failure to determine whether the computer you are trying to boot is BIOS or UEFI based will only result in boot headaches, <u>exactly</u> like the one who got you to be directed to this entry, as well as shooting in the dark.
+Every single PC in existence is based on one or the other system. Typically, older systems (usually pre-2005) would use BIOS whereas a more recent system would use UEFI, but this is not a general rule, and, again, you '''MUST''' find out from your PC manufacturer's documentation whether your PC is BIOS or UEFI based. 
 
-Because neither Rufus nor anybody else can "guess" whether the target system you are trying to boot is BIOS or UEFI, you are expected to have figured out this information on your own, prior to attempting to create a boot drive.
+Because neither Rufus nor anybody else can "guess" whether the target system you are trying to boot is BIOS or UEFI, you are expected to have this information when you create the boot drive, so that you can select the appropriate options.
 
-Once you know that, then the process of ensuring that your drive will boot is very simple: You just need to make sure that the ''Target system'' option in Rufus is set to the option that's relevant for you which is either ''BIOS'' (or possibly ''BIOS (or UEFI-CSM)'' which is the same, and, as the tooltip indicates, is not the same as UEFI) or ''UEFI''.
+Once you have that, then the process of ensuring that your drive will boot is very simple: You just need to make sure that the ''Target system'' option in Rufus is set to the option that's relevant for you which is either ''BIOS'' (or possibly ''BIOS (or UEFI-CSM)'' which is the same, and, as the tooltip indicates, is not the same as UEFI) or ''UEFI''.
 
 Note that you may have to change the _Partition scheme_ option to be able to set the ''Target system'' to what you need.
 
 Once you have set ''Target system'' to the type of system used by the PC you are trying to boot (which again, is not something Rufus can "guess" for you and therefore that you need to figure out on your own), you should be good to go.
 
-Note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot.
+Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
 
 == Rufus can't detect/format my drive and reports that it is read-only or contains no media ==
 
