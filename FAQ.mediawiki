@@ -372,6 +372,26 @@ Besides standard hardware failure, Windows detection issues can also be fairly c
 
 If the above still isn't enough to convince you, then maybe the following will: Currently, Rufus is downloaded more than 3 million times every month, to format a very wide range of USB flash drives. Yet I receive extremely few reports from people believing that Rufus damaged their drive (less than 1 or 2 per month at worst), and reports of such issues are [https://github.com/pbatard/rufus/issues?state=closed very public], so it's not like I could really hide them, even if I wanted to! This 1 or 2 in a million is pretty much what one expects from coincidental failures, that would have happened regardless of whether someone was using Rufus or not. This should therefore be a good indication that Rufus '''is''' safe to use. If you still need more (especially, if you need to be convinced that, even if there is a major bug, Rufus does not actually have the possibility to send a "self-destruct" command on the USB bus), I might also suggest you read [https://github.com/pbatard/rufus/issues/313#issuecomment-322045700 this].
 
+== Help, I created a Windows installation drive but it doesn't boot! ==
+
+There is usually one very simple reason for that: You created the drive without knowing whether the system you are trying to boot is BIOS or UEFI based, and you didn't pay attention to what ''Target system'' was set to in Rufus.
+
+This cannot be stressed enough: '''You must <b>IMPERATIVELY</b> know whether the system you are trying to boot is BIOS or UEFI based'''.
+
+There are two types of firmwares a PC can use for boot, that are (mostly) incompatible with one another and that are called "BIOS" and "UEFI".
+
+Every PC in existence is based on one or the other system. Generally, an older system (typically pre 2005) will use BIOS whereas a more recent system will use UEFI, but this is not a general rule, and, again, you '''MUST''' find out from your PC manufacturer's documentation whether your PC is BIOS or UEFI based. Please mark my words here: failure to determine whether the computer you are trying to boot is BIOS or UEFI based will only result in boot headaches, <u>exactly</u> like the one who got you to be directed to this entry, as well as shooting in the dark.
+
+Because neither Rufus nor anybody else can "guess" whether the target system you are trying to boot is BIOS or UEFI, you are expected to have figured out this information on your own, prior to attempting to create a boot drive.
+
+Once you know that, then the process of ensuring that your drive will boot is very simple: You just need to make sure that the ''Target system'' option in Rufus is set to the option that's relevant for you which is either ''BIOS'' (or possibly ''BIOS (or UEFI-CSM)'' which is the same, and, as the tooltip indicates, is not the same as UEFI) or ''UEFI''.
+
+Note that you may have to change the _Partition scheme_ option to be able to set the ''Target system'' to what you need.
+
+Once you have set ''Target system'' to the type of system used by the PC you are trying to boot (which again, is not something Rufus can "guess" for you and therefore that you need to figure out on your own), you should be good to go.
+
+Note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot.
+
 == Rufus can't detect/format my drive and reports that it is read-only or contains no media ==
 
 I'm afraid your device is most likely dead.
