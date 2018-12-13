@@ -385,7 +385,7 @@ Every single PC in existence is based on one or the other system. Typically, old
 
 Because neither Rufus nor anybody else can "guess" whether the target system you are trying to boot is BIOS or UEFI, you are expected to have this information when you create the boot drive, so that you can select the appropriate options.
 
-Once you have that, then the process of ensuring that your drive will boot is very simple: You just need to make sure that the ''Target system'' option in Rufus is set to the option that's relevant for you which is either ''BIOS'' (or possibly ''BIOS (or UEFI-CSM)'' which is the same, and, as the tooltip indicates, is not the same as UEFI) or ''UEFI''.
+Once you have that, then the process of ensuring that your drive will boot is very simple: You just need to make sure that the ''Target system'' option in Rufus is set to the option that's relevant for you which is either ''BIOS'' (or possibly "''BIOS (or UEFI-CSM)''" which is the same, but, as the tooltip indicates, is not something that will work with UEFI unless you have enabled CSM) or ''UEFI''.
 
 Note that you may have to change the ''Partition scheme'' option to be able to set the ''Target system'' to what you need.
 
