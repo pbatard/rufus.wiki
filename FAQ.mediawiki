@@ -379,7 +379,7 @@ There is usually one very simple reason for that: You created the drive without 
 This cannot be stressed enough: '''You must <b>IMPERATIVELY</b> know whether the system you are trying to boot is BIOS or UEFI based &mdash; This is not something anybody else can "guess" for you.'''
 Any attempt to skip the part where you determine whether the computer you are trying to boot is BIOS or UEFI based '''will''' result in boot headaches, <u>exactly</u> like the one who got you to be directed to this entry. So please understand that figuring this very important information '''before''' you attempt to create a bootable drive is not something you should ignore.
 
-Basically, There are two types of firmwares a PC can use for boot, that are (mostly) incompatible with one another and that are called "BIOS" and "UEFI".
+Basically, there are two types of firmwares a PC can use for boot, that are (mostly) incompatible with one another and that are called "BIOS" and "UEFI".
 
 Every single PC in existence is based on one or the other system. Typically, older systems (usually pre-2005) would use BIOS whereas a more recent system would use UEFI, but this is not a general rule, and, again, you '''MUST''' find out from your PC manufacturer's documentation whether your PC is BIOS or UEFI based. 
 
