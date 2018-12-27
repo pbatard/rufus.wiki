@@ -818,3 +818,4 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan] and some other versions of Trend Anti Virus.
 * [http://www.uwe-sieber.de/usbdlm_e.html USB Drive Letter Manager] (USBLDM)
 * [https://technet.microsoft.com/en-us/library/ff356869.aspx Windows' ReadyBoost] (if enabled on the drive you are trying to format)
+* [ext2fsd.com Ext2fsd] (Only sometimes)
