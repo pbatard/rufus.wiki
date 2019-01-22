@@ -817,6 +817,7 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [http://www.real.com/resources/category/realplayer-cloud/ RealPlayer Cloud]
 * [https://home.sophos.com/ Sophos Antivirus] '''if''' you have [https://community.sophos.com/kb/en-us/64174 Peripheral Control Policy] set to disable access to USB storage devices.
 * [https://www.sophos.com/en-us/lp/endpoint.aspx Sophos Endpoint Protection]
+* [https://www.sophos.com/en-us/products/intercept-x.aspx Sophos Intercept-X] (Starting to get the trend yet? In short: '''Don't''' use Sophos)
 * [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan] and some other versions of Trend Anti Virus.
 * [http://www.uwe-sieber.de/usbdlm_e.html USB Drive Letter Manager] (USBLDM)
 * [https://technet.microsoft.com/en-us/library/ff356869.aspx Windows' ReadyBoost] (if enabled on the drive you are trying to format)
