@@ -151,6 +151,8 @@ But there's nothing fancy or mysterious about this method - software like Busybo
 
 == How do I create a VHD drive to use with Rufus? ==
 
+=== Creating and using a VHD from scratch ===
+
 Since version 1.4.7, Rufus can be used with Microsoft Virtual Hard Drives (VHD or VHDX). What you do with a VHD is really up to you (I am '''not''' going to provide any advice on that), but, since I sometime ask people encountering an issue to also test with a VHD, here is how you can create one to use with Rufus, provided that you are using Windows 7 or later:
 
 * Open ''Computer Management'', by going to ''Control Panel'' &rarr; ''Administrative Tools''. Note that if you don't see ''Administrative Tools'' in ''Control Panel'', you may first have to click on the ''System and Security'' category.
@@ -169,6 +171,13 @@ Since version 1.4.7, Rufus can be used with Microsoft Virtual Hard Drives (VHD o
 
 Note that a VHD will not be unmounted on reboot. If you want to remount it after a reboot, you can follow the same steps as above, making sure to point to your existing <code>.vhd</code> file.
 Also, if you want unmount a VHD without having to reboot, you should right click on the VHD disk in ''Disk Manager'', and select ''Detach VHD''.
+
+=== Saving an existing drive to VHD ===
+
+Alternatively, if what you are really interested in is create a backup of a physical bootable drive you have created, so that you can restore it to another (or the same) drive using Rufus later on, you can achieve that very simply by:
+
+1. Clicking ''Show advanced drive properties'' in Rufus
+2. Clicking the "Save" icon that appears next to the selected drive
 
 == Why is the Windows To Go media creation process so slow? ==
 
