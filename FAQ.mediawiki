@@ -176,8 +176,8 @@ Also, if you want unmount a VHD without having to reboot, you should right click
 
 Alternatively, if what you are really interested in is create a backup of a physical bootable drive you have created, so that you can restore it to another (or the same) drive using Rufus later on, you can achieve that very simply by:
 
-1. Clicking ''Show advanced drive properties'' in Rufus
-2. Clicking the "Save" icon that appears next to the selected drive
+# Clicking ''Show advanced drive properties'' in Rufus
+# Clicking the "Save" icon that appears next to the selected drive
 
 == Why is the Windows To Go media creation process so slow? ==
 
