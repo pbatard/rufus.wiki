@@ -42,7 +42,7 @@ This means that, even if the main Rufus developer's machine were to be compromis
 
 Oh, and of course, as a source version control software, git offers anyone the ability to quickly and effortlessly duplicate the whole source tree, along with the full history of how each line of the code came into existence, to help confirm that, if there exist elements of code that may look out of place at first glance, these can be validated as having been inserted as part of a genuine feature, and not with alternate motives in mind.
 
-== GitHub 2FA and signed commits ==
+== GitHub verified commits and 2FA ==
 
 Obviously, since we are using GitHub to host our git repository, we are also making use of all the security feature it provides, including:
 
