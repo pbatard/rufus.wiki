@@ -42,6 +42,14 @@ This means that, even if the main Rufus developer's machine were to be compromis
 
 Oh, and of course, as a source version control software, git offers anyone the ability to quickly and effortlessly duplicate the whole source tree, along with the full history of how each line of the code came into existence, to help confirm that, if there exist elements of code that may look out of place at first glance, these can be validated as having been inserted as part of a genuine feature, and not with alternate motives in mind.
 
+== GitHub 2FA and signed commits ==
+
+Obviously, since we are using GitHub to host our git repository, we are also making use of all the security feature it provides, including:
+
+* Only enabling access to our GitHub account through '''physical''' 2FA (i.e. not through phone validation, which is known to be prone to be hacked, but instead through a dedicated 2FA hardware device). This means that, even if someone were to somehow read our account password, they still wouldn't be able to access our account as they would still need to '''steal''' a physical device, which we would immediately find out.
+* As can been seen from our [https://github.com/pbatard/rufus/commits/master recent list of commits], making sure that all our commits are verified through digital signatures (GPG), using a key that is of course completely different from anything else that is associated with either our GitHub account or the Digital Signature key used for Rufus.
+* '''Enforcing''' that, on the master branch, only Verified commits can ever be pushed, which means that, for someone to be able to push a malicious release of Rufus that would go undetected, they would have to steal at least 6 completely different passwords and/or private keys (including one physical), before they could be in a position to do so...
+
 == Static analysis ==
 
 When it comes to ensuring that the application code it up to the highest security standards, Rufus also makes uses of [https://scan.coverity.com/ Coverity] as well as the Visual Studio static analysis tool, to help identify potential security issues. For reference, you can find the latest Coverity report for the project [https://scan.coverity.com/projects/pbatard-rufus here].  While it needs to be pointed out that, due to its single-user nature, identifying things such as buffer overflows is not as critical in Rufus as it is for a web application (since it's not potentially going to allow a malicious remote user to compromise a server or access other people's data), Rufus still does take the safety of user data seriously, and, as the report does confirm, we are committed to identifying and fixing any valid bug reported by the various analysis tools we have at our disposal.
