@@ -353,7 +353,7 @@ Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4
 Alternatively, you can simply hit [[FAQ#wiki-Power_keysCheat_modes|Alt-F]].<br />
 Note however that formatting non flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
-== Help, I don't have an ISO download button! ==
+== Help, I don't see the ISO download button! ==
 
 If you are using Rufus 3.5 or later, you may have heard that it allows you to download ISO images and that a 'DOWNLOAD' button will appear alongside the 'SELECT' button (i.e. 'SELECT' becomes a split button with a menu that allows you to swicth between selecting an image and downloading an image).
 
