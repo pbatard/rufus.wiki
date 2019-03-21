@@ -24,7 +24,7 @@ This, in turn, should give you greater trust that, because it is not possible fo
 
 Finally, this also means that, should Rufus development cease altogether, you will never be stranded, as you would be with a closed source proprietary application (or a semi-open source application that still relies on closed source components), since the first developer interested can pick up the work exactly where it stopped and release updated versions of Rufus should they choose to. Barring the digital signature (which is only there to establish trust, and not restrict the use of the application), any new binaries being published in this fashion behave exactly the same as if they had been published by the original developer, without any restrictions.
 
-== Use of Open Source tools to produce the executable ==
+== Use of Open Source tools ==
 
 While, for convenience, most of the development and testing of Rufus is accomplished through the use of Microsoft Visual Studio, which is a '''closed source''' IDE (Integrated Development Environment), '''all''' of the Rufus executables we publish are produced using [http://www.mingw.org/ MinGW]/[https://gcc.gnu.org/ gcc], which are Free Software toolchains. This means that both Rufus, as well as the components that it embeds are produced using tools that can be verified for integrity.
 
@@ -106,6 +106,24 @@ At this stage we also feel that, because we mentioned the loaded "data collectio
 When it comes to the local behaviour of the Rufus application itself, one of our prime goals is to ensure that you don't voluntary or involuntarily lose data that you didn't mean to lose. As such, there are various behaviours being employed in the code to try to ensure that, even if there is a bug, it shouldn't be possible for Rufus to start formatting a system disk by mistake (such as your <code>C:</code> drive), and further more, we also make sure that we limit the number of drives that are listed by default to only the ones we can readily identify as USB flash drives, virtual drives, or memory cards (with users having to explicitly perform an action if they want to expand that list). For instance, we also try to differentiate USB flash drives from USB hard drives, to prevent the possibility of an external backup drive being formatted, if both such a drive and a flash drive are being plugged at the same time.
 
 We do understand that such restrictive behaviour is somewhat different from what other similar application might choose to do. However, we believe that slightly inconveniencing some users as a result, by preventing them to perform an operation they wish to do (such as formatting any drive), is better than inconveniencing other users, by too easily allowing them to perform an operation they do not wish to do (such as reformatting a system drive).
+
+== Remote script execution ==
+
+Starting with Rufus 3.5, a new feature was introduced that enabled the download of ISO images from the application.
+
+Because this is mostly geared towards the download of Windows retail ISOs, for which Microsoft adds a lot of hurdles to access (hurdles that may change altogether from one day to the next) and which are updated on semi-frequent basis, we decided that using a static function call in Rufus, that Microsoft could render obsolete on a whim even if we tried to be smart about it and fetch something like remote JSON data to populate the various versions of Windows, was not for the best and that the best approach was to provide that feature through a [https://github.com/pbatard/Fido PowerShell script].
+
+This, we see, is the only way to insure that we'll always have enough '''flexibility''' to address, at very short notice, whatever new hurdle Microsoft wants to throw at people who just want to access retail Windows ISO download links.
+
+However, we do understand that some people might rightfully be very concerned at the idea of having an application downloading and then running a PowerShell script from a remote server, even more so as it is doing so in elevated fashion (which we also need to do to prevent issues arising from the use of Internet Explorer as the script's browser engine).
+
+To alleviate these concerns, we will detail exactly what we have done to ensure that you can always rest assured that the script is not going to try to do anything malicious behind your back:
+
+1. As you will have come to expect, the script is fully Open Source and publicly available from the [https://github.com/pbatard/Fido Fido project repository]. As such it can easily be validated not to do anything malicious or not to contain reported vulnerabilities that would need to be addressed.
+2. Even as we do use a server link on https://rufus.ie to point to the specific release of the Fido script Rufus should download (as provided by the text file https://rufus.ie/Fido.ver), we do validate that the URL we retrieve from the server begins with https://github.com/pbatard/Fido, to ensure that only file that comes from the official project can ever be downloaded.
+3. Furthermore, we also validate that the script we download is signed with a digital signature (RSA 256, for which only a single person has access to the private key, private key which is of course protected by a strong password and does not reside on '''any''' remote server, not even as a cloud backup), and, unless we find that the signature can be validated with the corresponding public key that is embedded in Rufus, the script is immediately deletes the download.
+4. We also do '''not''' save the download script anywhere on disk during Rufus operations. The script only ever resides in memory which means that, even if the user machine is compromised, an attack vector such as [https://en.wikipedia.org/wiki/Time_of_check_to_time_of_use TOCTOU] can not be used to alter the script.
+5. Finally, because we do understand that, even with all the above safeties in place, some people may still bark at the idea of having an application download and execute a remote PowerShell script, you should note that the ISO download feature is only enabled '''if''' the 'Check for updates' is also enabled in the Rufus settings (and on first usage, Rufus prompts the user whether they want to enable the update check or not, rather than default to enable as many other applications do), as we consider that a person who chose not to enable update checks from our servers most likely also doesn't want execution of a remote script. This means that, if 'Check for update' is disabled, the script is never even accessed and none of the above needs to apply.
 
 == GDPR ==
 
