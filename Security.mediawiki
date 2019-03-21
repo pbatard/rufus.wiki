@@ -109,7 +109,7 @@ We do understand that such restrictive behaviour is somewhat different from what
 
 == Remote script execution ==
 
-Starting with Rufus 3.5, a new feature was introduced that enabled the download of ISO images from the application.
+Starting with Rufus 3.5, a new feature was introduced that enables the download of ISO images from the application.
 
 Because this is mostly geared towards the download of Windows retail ISOs, for which Microsoft adds a lot of hurdles to access (hurdles that may change altogether from one day to the next) and which are updated on semi-frequent basis, we decided that using a static function call in Rufus, that Microsoft could render obsolete on a whim even if we tried to be smart about it and fetch something like remote JSON data to populate the various versions of Windows, was not for the best and that the best approach was to provide that feature through a [https://github.com/pbatard/Fido PowerShell script].
 
