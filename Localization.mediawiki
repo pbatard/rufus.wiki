@@ -76,6 +76,7 @@ This option is no longer available at this stage, as we consider that we have no
 # Download the latest <code>pollock.exe</code> from [https://rufus-web.akeo.ie/locale/pollock.exe here].
 # Save it to the directory that you will use to carry out your translation work. Be mindful that Pollock might erase any previous translation files and data that exists there.
 # Launch Pollock and follow the instructions on screen. Entries that require editing should be highlighted in orange in the right part of Poedit.
+# Make sure you have a look at the [https://github.com/pbatard/rufus/blob/master/res/loc/ChangeLog.txt Translation Changelog] that lists all the changes that occurred between the existing version of the translation and the one you are updating to. Especially, the Changelog may contains details on how you can proceed to display the new messages from within the application.
 # Edit and test your translation. When done, simply close Poedit. Pollock should prompt you if you want to e-mail the <code>.po</code> file.
 # E-mail the <code>.po</code> file and congratulate yourself on another job well done... ;)
 
