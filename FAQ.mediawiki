@@ -297,7 +297,7 @@ Then again, Rufus is Free Software, so if anybody wants to try to port it to ano
 
 '''Yes.'''
 
-It is being added for the Rufus 3.6 release [https://github.com/pbatard/rufus/issues/691 enhancement].
+It is being added for the Rufus 3.6 release (As per [https://github.com/pbatard/rufus/issues/691 this enhancement]).
 
 == Do you plan to add commandline support? ==
 
