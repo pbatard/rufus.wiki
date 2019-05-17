@@ -247,6 +247,16 @@ So, now that you understand what ''Secure Boot'' is really about, and how Rufus 
 
 And again, since it's only a temporary measure, once you have started installing your OS, you can re-enable ''Secure Boot''.
 
+== How do I disable Secure Boot? ==
+
+Unless you are using one of the a 32-bit ARM systems that Microsoft tried to introduce a few years ago (and that produced so much backlash that manufacturers have since abandonned the idea of producing such systems), ''Secure Boot'' can '''always''' be disabled for UEFI boot.
+
+Most of the time, this is as simple as going into your "BIOS" settings and toggling a "Secure Boot" option, however, some manufacturers might make that process a bit more difficult than others. Therefore, to help you identify how you can effectively disable ''Secure Boot'' on hardware where this operation isn't entirely straightforward, you can also refer to the non-exhaustive list below:
+
+=== Acer hardware ===
+
+On some Acer platforms, a ''Secure boot'' toggle is present but may be greyed out unless you have set an administrative password for your "BIOS". The solution then is to add a password to enter the BIOS. Then you should be able to disable ''Secure Boot''.
+
 == How can I validate that a Windows ISO is a genuine retail version? ==
 
 To get the best results from Rufus with Windows images, you should <u>ALWAYS</u> try to use it with a genuine, '''UNMODIFIED''' retail Windows ISO, as these are the only images we can officially support. Especially, there are just too many ways a bootable Windows ISO can be rendered unbootable by trying to modify it, and, if you do value security, you also should understand that, unless you have validated that the ISO you are using is a genuine Microsoft retail ISO, you might as well consider that it is riddled with all sort of malware. As a matter of fact, this is also why we discourage the use of Media Creation Tool (MCT) generated ISO with Rufus, as MCT produced ISOs are reconstructed ISOs, that are different for each usage of the tool, and therefore can not even be validated for corruption.
