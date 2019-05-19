@@ -350,8 +350,10 @@ My priority with Rufus is and remains to avoid any possibility of data loss, eve
 
 == Help, my USB drive is not detected! ==
 
-Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4 or earlier)/'''List USB Hard Drives''' (v1.4.0 or later) option in the advanced options panel. To display the advanced options panel, just click on the white triangle next to Format Options.<br />
-[[images/list_hdd.gif|none|frame|List HDDs]]<br />
+Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4 or earlier)/'''List USB Hard Drives''' (v1.4.0 or later) option in the advanced options.
+
+[[images/list_hdd.gif|none|frame|List HDDs]]
+
 Alternatively, you can simply hit [[FAQ#wiki-Power_keysCheat_modes|Alt-F]].<br />
 Note however that formatting non flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
