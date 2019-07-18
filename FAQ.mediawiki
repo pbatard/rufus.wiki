@@ -244,7 +244,7 @@ Therefore, even with ''Secure Boot'' disabled, you can actually have some good l
 
 So, now that you understand what ''Secure Boot'' is really about, and how Rufus tries to secure its bootloader creation process (because if ''Secure Boot'' can misappropriate "secure" in its name, then I don't see why I shouldn't), then you should really understand how there is no increased risk associated with temporarily disabling ''Secure Boot'', as long as you are using legitimate installation media.
 
-And again, since it's only a temporary measure, once you have started installing your OS, you can re-enable ''Secure Boot''.
+And again, since it's only a temporary measure, once you have finished installing your OS, you can re-enable ''Secure Boot''.
 
 == How do I disable Secure Boot? ==
 
