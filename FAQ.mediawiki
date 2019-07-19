@@ -793,7 +793,7 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Alt</code>-<code>S</code> - Disable size limits:<br />By default, Rufus will not copy ISOs that are larger in size than the target USB drive. If this is enabled, the size checks are disabled.<br/>
 * <code>Alt</code>-<code>T</code>* (v2.3 or later) - Preserve timestamps when extracting ISO content.<br/>
 * <code>Alt</code>-<code>U</code>* (v1.4.7 or later) - Use '''PROPER''' units when displaying sizes, instead of the whole Kibi/Gibi nonsense.<br/>
-* <code>Alt</code>-<code>V</code> (v3.6 or later) - Use [https://docs.microsoft.com/en-us/windows/win32/vds/virtual-disk-service-portal VDS] for partitioning and formatting '''[EXPERIMENTAL]''' (or, from v2.3 to v2.18, save selected device to '''UNCOMPRESSED''' VHD).<br/>
+* <code>Alt</code>-<code>V</code>* (v3.6 or later) - Use [https://docs.microsoft.com/en-us/windows/win32/vds/virtual-disk-service-portal VDS] for partitioning and formatting '''[EXPERIMENTAL]''' (or, from v2.3 to v2.18, save selected device to '''UNCOMPRESSED''' VHD).<br/>
 * <code>Alt</code>-<code>W</code>* (v2.0 or later) - Enable VMWare disk detection.<br/>
 * <code>Alt</code>-<code>Y</code> (v2.18 or later) - Force the check for update to be successful:<br/>This is only useful if you are working on a translation and want to check the content of the check for update dialog.<br/>
 * <code>Alt</code>-<code>X</code> - (v3.0 or later) Delete the <code>NoDriveTypeAutorun</code> key on exit:<br/>This key is used to disable Windows popup messages when an USB drive is plugged in. Rufus does modify it through the use of Local Group Policies. This is only really useful if the app crashed.<br/>
