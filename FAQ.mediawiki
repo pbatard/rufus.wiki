@@ -128,7 +128,7 @@ I can only express my sincerest thanks to all the people who contributed to thes
 | '''[https://github.com/pbatard/rufus/commit/716dad8a8e61b607e7f81ebb235ae92b2160ba3d Vietnamese]'''
 |}
 
-== What about the languages that aren't listed above? ==
+=== What about the languages that aren't listed above? ===
 
 While I originally planned to support languages that aren't listed above through downloadable additional 'loc' files, due to the need of keeping translations up to date, as well as the time and effort this maintenance effectively requires, I have decided that multiplying language support beyond the ones above wasn't in the best interest of anybody (as it would take precious time away from fixing issues or adding new features).
 
