@@ -803,6 +803,7 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Ctrl</code><code>Alt</code>-<code>Z</code> (v3.2 or later) - "Fast" Zap (zero) the whole target device. The difference with the above is that this "Fast" version tries not to re-write blocks that have already been zeroed. This is only useful if you have a drive that has already been zeroed, with a read speed that is much higher than its write speed, as this incurs an additional block read, which, depending of the circumstances, might make the zeroing much slower...<br/>
 * <code>Alt</code>-<code>.</code>* (v2.3 or later) - Enable verbose USB enumeration debugging.<br/>
 * <code>Alt</code>-<code>,</code> (v2.5 or later) - Disable exclusive locking of the USB drive.<br/>
+* <code>Alt</code> (v3.7 or later) - Can be used on '''some''' operations to swicth between percent completed/transfer speed/time remaining.
 
 == Registry settings ==
 
