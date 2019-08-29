@@ -19,17 +19,17 @@ Considering this, the size increase is actually quite minimal for the amount of 
 
 === Where to manually copy the Syslinux/GRUB files, if Rufus can't download them ===
 
-First of all, one thing you need to be aware is that, even if Rufus cannot download additional GRUB or Syslinux files (no internet connection, etc.), it does come with an internal version of these files which it will try to use as a fallback, so the first thing you should try is go through the whole creation process and test it.
+First of all, one thing you need to be aware is that, even if Rufus cannot download additional GRUB or Syslinux files (no internet connection, etc.), it should be able to fall back to using the internal version of these files, which are embedded with the application, as a fallback. So, regardless of the messages you got when trying to download GRUB/Syslinux files, you should still try to go through the whole creation process and test it.
 
 Especially, now that most Linux distributions have upgraded to Syslinux 6.03, and considering that Rufus does embed generic Syslinux 6.03 files, the remote download from our servers is mostly there as a '''safety measure''', in case a distribution has added some very custom patches on top of Syslinux that they really won't be able to boot with otherwise, which I am not aware any of the major distributions (Debian, Arch, Ubuntu, etc.) has ever done.
 
-This means that, in most cases, even if Rufus cannot download the Syslinux/GRUB files, that doesn't mean it won't be able to create a bootable USB.
+This means that, in most cases, even if Rufus cannot download the Syslinux/GRUB files, it may still be able to create a bootable USB regardless.
 
-Now, if you really want to have the files locally, the first thing you need to be aware is that you cannot simply try to replicate the directory structure that exists on our server locally (from the [https://github.com/pbatard/rufus-web/tree/gh-pages/files <code>files/</code>] repository), and hope that it will work, because it won't. This is because the local directory structure needs to match the '''custom''' version string that is used by the ISO bootloader, and almost all distributions, as well as releases of the same distribution, use a different '''custom''' version identifier.
+If, on the other hand, you still can't create the drive in Rufus, or find that it doesn't boot as expected, and want to use your own local files, one thing you will find out is that you cannot simply try to replicate the directory structure that exists on our server locally (from the [https://github.com/pbatard/rufus-web/tree/gh-pages/files <code>files/</code>] repository) in the hope that it will "just" work, because it won't. The reason for that is that the local directory structure must also match the '''custom''' version string that is used by the ISO bootloader, and almost all distributions, as well as releases of the same distribution, use a different '''custom''' version identifier.
 
-Thus, so that we are able to use a custom Syslinux or GRUB bootloader once we have downloaded it, without interfering with distros that can use the regular one we want to have local directories that match the custom version from the ISO.
+Thus, in order to use a custom Syslinux or GRUB bootloader once Rufus has downloaded it, without interfering with distros that can use the regular one, we want to have local directories that match the custom version from the ISO.
 
-What this means is that, to manually copy of bootloader that can be used with your ISO, you will need to follow the steps from the example below (which is done against the Ubuntu 18.04):
+What this means is that, to manually copy one of the GRUB/Syslinux bootloaders for use with your ISO, you need to follow the steps from the example below (which is done against the Ubuntu 18.04, so you will need to customize them for yours):
 
 # Open the ISO in Rufus and look at the log. You will see something like <code>Detected Syslinux version: 6.03/20171017 (from '/isolinux/isolinux.bin')</code>
 # The part before the slash gives you the main version you should use, so, because this is Syslinux, you first need to create a <code>syslinux-6.03\</code> directory in a <code>rufus_files\</code> directory that exists at the same level as the place where you have your Rufus executable.
