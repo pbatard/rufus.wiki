@@ -134,7 +134,7 @@ While I originally planned to support languages that aren't listed above through
 
 Now, this doesn't mean that you can not create and provide your own 'rufus.loc', for additional languages, as Rufus will happily use any 'rufus.loc' file that resides in the same directory as the application, to provide additional translations. Just that, if you do, you will have to handle the distribution and support of these '''unofficial''' files yourself.
 
-== Why aren't log messages translated? ==
+=== Why aren't log messages translated? ===
 
 The log's prime purpose is to help '''me''', the developer, troubleshoot the application when users encounter an issue. And to be able to do that, I need to be able to understand what appears in it.
 
