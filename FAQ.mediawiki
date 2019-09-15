@@ -308,7 +308,11 @@ Then again, Rufus is Free Software, so if anybody wants to try to port it to ano
 
 '''Yes.'''
 
-It is being added for the Rufus 3.6 release (As per [https://github.com/pbatard/rufus/issues/691 this enhancement]).
+It is being added for the Rufus 3.6 release (As per [https://github.com/pbatard/rufus/issues/691 this enhancement]) and should be fully working in Rufus 3.8.
+
+Note however that, because of [https://bugs.launchpad.net/ubuntu/+source/casper/+bug/1489855 Ubuntu bug 1489855], persistence will only work '''if you use Ubuntu 18.10 or later'''. Any earlier version will simply not work with persistence.
+
+On the other hand, [https://www.debian.org/CD/live/ Debian Live 10.0 and later] should work with persistence out of the box, provided that you use Rufus 3.8 or later. 
 
 == Do you plan to add command line support? ==
 
