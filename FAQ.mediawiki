@@ -535,14 +535,13 @@ As a software user, I too prefer to use software that is [http://en.wikipedia.or
 As such, initially, I was planning to make Rufus opt-in always.
 However, I got requests from people redistributing Rufus NOT to prompt the user with regards to connecting to the internet, on account that some people would be confused by the question.
 
-How could I solve this dilemma then? Simple:
-If you look at [http://rufus.akeo.ie/downloads/] you'll see there are actually 2 versions of the latest Rufus version, one called <code>rufus-#.#.exe</code> (as well as the corresponding the portable version) and the other called <code>rufus.exe</code>. They are essentially the same binary file (<code>rufus.exe</code> is actually just a symbolic link to the first one on the web server). However, when Rufus starts, it checks for the name of its executable, and if it finds that it is called "rufus.exe", it does not display the question on whether a user wants to check for update, and enables that check automatically.
+How could I solve this dilemma then? Simple: When Rufus starts, it checks for the name of its executable, and if it finds that it is called "rufus.exe", it does not display the question on whether a user wants to check for update, and enables that check automatically.
 
 On the other hand, if you launch <code>rufus-#.#.exe</code> (or any version of Rufus that isn't named <code>rufus.exe</code>), you '''will''' be prompted on whether you want to enable the check for updates, in which case you have the option to disable it altogether, as well as find more information about the information we collect.
 
-If by any chance you downloaded <code>rufus.exe</code> (or accepted the prompt without realizing it), and want to disable the update check you can one of the following:
-# Go to ''About'' &rarr; ''Updates'' and set the ''Check for updates:'' dropdown to disabled
-# Press <code>Alt-R</code> in Rufus: You should get a message that states <code>Application registry keys successfully deleted</code> (since we need to write some information in the registry for the update check as well). Then if you exit Rufus and launch it again (as long as you are not launching <code>rufus.exe</code> but <code>rufus#something.exe</code>), you will see the initial opt-in prompt and have an opportunity to refuse. 
+This allows people who really want to make Rufus available without having users being bombarded by a prompt on first use to simply rename the application to <code>rufus.exe</code>.
+
+And of course, if you did come across an application called <code>rufus.exe</code>, or you renamed it yourself, but would like to disable update checks, you can easily override the initial choice by going to the settings.
 
 == Does Rufus create/modify registry keys? ==
 
