@@ -699,7 +699,9 @@ See the note above.
 
 === Ubuntu and derivatives (Mint, etc) ===
 
-With persistence enabled (i.e. if you created the media and set the persistent partition size to something else than 0) I am getting the following during boot:
+==== mount: mounting /cow on /root failed: Invalid argument ====
+
+If you created a media with persistence enabled (i.e. if you created the media and set the persistent partition size to something else than 0), you may find that you are getting the following during boot:
 <pre>
 BusyBox v1.27.2 (Ubuntu 1:1.27.2-2ubuntu3) built-in shell (ash)
 Enter 'help' for a list of built-in commands.
@@ -708,7 +710,7 @@ Enter 'help' for a list of built-in commands.
 overlay mount failed
 </pre>
 
-This is because almost all Ubuntu derivatives are plagued with [https://bugs.launchpad.net/ubuntu/+source/casper/+bug/1489855 bug #1489855] that prevents the OS from being able to mount a persistent partition that resides on the same media as the one it booted from. This is a major Linux/casper bug that, unfortunately, has remained uncorrected for years, therefore almost all releases that use casper to mount a persistent partition are affected. Especially, this currently applies to both Ubuntu 18.04 LTS and Ubunut 19.04, as well as Mint.
+This is because almost all Ubuntu derivatives are currently plagued with [https://bugs.launchpad.net/ubuntu/+source/casper/+bug/1489855 bug #1489855] that prevents the OS from being able to mount a persistent partition that resides on the same media as the one it booted from. This is a major Linux/casper bug that, unfortunately, has remained uncorrected for years, therefore almost all releases that use casper to mount a persistent partition are affected. Especially, this currently applies to both Ubuntu 18.04 LTS and Ubunut 19.04, as well as Mint.
 
 Your only option here is to either use the pre-release of Ubuntu 19.10, where the bug has finally been patched, which you can download from [http://cdimage.ubuntu.com/daily-live/current/ here], or use a distro that doesn't rely on casper for persistence (such as [https://www.debian.org/CD/live/ Debian Live]) or disable persistence altogether.
 
