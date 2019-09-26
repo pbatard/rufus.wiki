@@ -768,6 +768,8 @@ If this directory does not exist (which will produce a '''benign''' error in the
 
 Therefore, unless you actually experience an issue with Syslinux during boot, you shouldn't assume that the messages you see in the log mean that there exists an issue with the Syslinux/GRUB downloads. As long as the drive boots, there really is nothing special about these "errors".
 
+Finally, in case you are having issues with your internet connectivity (corporate filtering, etc.), you may want to see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Where_to_manually_copy_the_SyslinuxGRUB_files_if_Rufus_cant_download_them this entry from the Usage Notes].
+
 == How can I remove the "Press any key to boot from USB" prompt? ==
 
 First of all, a little reminder as to why this prompt is here in the first place.
