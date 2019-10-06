@@ -368,7 +368,7 @@ So, you created a bootable drive, possibly with a DD image, and now Windows no l
 
 Well, what you '''really''' want to do is "restore" your drive to ''non-bootable'' state. And, '''of course''' Rufus has a very prominent way to allow you to do that.
 
-See the ''Boot selection'' dropdown in Rufus? The one that has a ''Non bootable'' entry? Well, if you select that option, and then pick whatever you want for the file system, then Rufus will happily "restore" your media to something Windows will recognize, with full capacity, and that you can use again to transfer files. And it will also remove any extra partition it created, such as the UEFI:NTFS one. That's all there is to it.
+See the ''Boot selection'' dropdown in Rufus? The one that has a ''Non bootable'' entry? Well, if you select that option, and pick whatever you want for the file system, then Rufus will happily "restore" your media to something Windows will recognize, with full capacity, and that you can use again to transfer files. And it will also remove any extra partition it created, such as the UEFI:NTFS one. That's all there is to it.
 
 == Help, I don't see the ISO download button! ==
 
