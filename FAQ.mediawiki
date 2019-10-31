@@ -364,7 +364,7 @@ Note however that formatting non-flash USB drives, such as USB HDDs, is not offi
 
 == Help, how do I restore my USB to how it was before I created a bootable drive? ==
 
-So, you created a bootable drive, possibly with a DD image, and now Windows no longer seems to see it, or it reports that its capacity is much smaller than it actually is. And now you want to "restore" it to a state where you could just use it to copy files, with Windows recognizing the drive and letting you use its full capacity.
+So, you created a bootable drive, possibly with a DD image, and now Windows no longer seems to see it, or it reports that its capacity is much smaller than it actually is, or it has some weird extra partitions that you don't want. And now you want to "restore" it to a state where you could just use it to copy files, with Windows recognizing the drive and letting you use its full capacity.
 
 Well, what you '''really''' want to do is "restore" your drive to ''non-bootable'' state. And, '''of course''' Rufus has a very prominent way to allow you to do that.
 
