@@ -256,7 +256,11 @@ Most of the time, this is as simple as going into your "BIOS" settings and toggl
 
 === Acer hardware ===
 
-On some Acer platforms, a ''Secure boot'' toggle is present but may be greyed out unless you have set an administrative password for your "BIOS". The solution then is to add a password to enter the BIOS. Then you should be able to disable ''Secure Boot''.
+On some Acer platforms, a ''Secure Boot'' toggle is present but may be greyed out unless you have set an administrative password for your "BIOS". The solution then is to add a password to enter the BIOS. Then you should be able to disable ''Secure Boot''.
+
+=== Other hardware ===
+
+You may find some hints on how to disable ''Secure Boot'' for other platform by checking out this [http://www.rodsbooks.com/efi-bootloaders/secureboot.html#disable link from Rod Smith's website] (which also contains excellent information bout ''Secure Boot'' and UEFI in general).
 
 == How can I validate that a Windows ISO is a genuine retail version? ==
 
