@@ -100,7 +100,7 @@ The following provides a series of tests you can run to ensure that most of the 
 * If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/loc/test/windows_to_go.iso <code>Windows To Go.iso</code>] (356 KB). This should enable the display of the Windows To Go options on the main dialog. Note that since this is a dummy image, attempt to create a bootable flash drive with it will fail.
 * I also encourage you to test the creation of a Windows based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
 * Also make sure that you check each dropdown, including the one in the advanced options.
-hav
+
 === Log dialog ===
 
 * Click the ''Log'' button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. The log content itself will always be in English, regardless of your language.
