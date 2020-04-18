@@ -15,7 +15,7 @@ A few reasons:
 
 == Why did you create Rufus? ==
 
-Mostly because I found that I really can't stand proprietary software and grew tired of seeing everybody use the trusted, yet old and limited [http://h30499.www3.hp.com/t5/Business-PCs-Compaq-Elite-Pro/Where-on-hp-com-can-I-download-HPUSBFW-exe/td-p/2343149 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting challenge, so I just went for it. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
+Mostly because I found that I really can't stand proprietary software and grew tired of seeing everybody use the trusted, yet old and limited [https://support.hp.com/ie-en/document/c02715961 HPUSBFW] formatting utility. Reverse Engineering that tool to create a Free Software clone seemed like an interesting challenge, so I just went for it. For additional background info, see [http://pete.akeo.ie/2011/12/rufus-dos-bootable-usb-formatting.html here].
 
 == Why don't you sell Rufus? ==
 
@@ -691,7 +691,7 @@ Instead, we recommend that you either use 1803 to create a Windows To Go drive o
 
 ==== Using an UEFI bootable ISO based on grub, all I get is the grub prompt ====
 
-This can happen if the people who created the ISO '''chose''' not to add FAT32 module support in their GRUB EFI bootloader (for instance, the Manjaro distro maintainers are currently [https://bugs.manjaro.org/#ticket/zoom/17934 doing just that], which is '''VERY BAD PRACTICE'''), because they are relying a bit too much on the kludge that is ISOHybrid. Of course, since Rufus tries to use as much of the original ISO as it can, if the distro maintainers decide to use a crippled bootloader and completely ignore the '''de-facto''' way of booting a UEFI ISO, which is to copy all its content, as-is, onto a FAT32 drive, then you will encounter issues...
+This can happen if the people who created the ISO '''chose''' not to add FAT32 module support in their GRUB EFI bootloader (for instance, the Manjaro distro maintainers are currently doing just that, which is '''VERY BAD PRACTICE'''), because they are relying a bit too much on the kludge that is ISOHybrid. Of course, since Rufus tries to use as much of the original ISO as it can, if the distro maintainers decide to use a crippled bootloader and completely ignore the '''de-facto''' way of booting a UEFI ISO, which is to copy all its content, as-is, onto a FAT32 drive, then you will encounter issues...
 
 In this case, as Rufus '''explicitly''' advises you to do if you find that copying files in ''ISO-mode'' doesn't work properly, you can try recreating the USB and select ''DD-mode'' when prompted. Or you can voice your concerns directly to to the distro maintainers, so that they include FAT32 support in their GRUB EFI bootloader, as this is what they should have done from the start.
 
@@ -879,7 +879,7 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
 * [https://www.paragon-software.com/home/extfs-windows-pro/ Paragon ExtFS for Windows] / [https://www.paragon-software.com/home/hfs-windows/ Paragon HFS+ for Windows]
 * [http://www.real.com/resources/category/realplayer-cloud/ RealPlayer Cloud]
-* [https://home.sophos.com/ Sophos Antivirus] '''if''' you have [https://community.sophos.com/kb/en-us/64174 Peripheral Control Policy] set to disable access to USB storage devices.
+* [https://home.sophos.com/ Sophos Antivirus] '''if''' you have https://docs.sophos.com/central/Customer/help/en-us/central/Customer/concepts/ConfigureDeviceControl.html Peripheral Control Policy] set to disable access to USB storage devices.
 * [https://www.sophos.com/en-us/lp/endpoint.aspx Sophos Endpoint Protection]
 * [https://www.sophos.com/en-us/products/intercept-x.aspx Sophos Intercept-X] (Starting to get the trend yet? In short: '''Don't''' use Sophos)
 * [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan] and some other versions of Trend Anti Virus.
