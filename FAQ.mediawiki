@@ -266,9 +266,9 @@ You may find some hints on how to disable ''Secure Boot'' for other platform by 
 
 To get the best results from Rufus with Windows images, you should <u>ALWAYS</u> try to use it with a genuine, '''UNMODIFIED''' retail Windows ISO, as these are the only images we can officially support. Especially, there are just too many ways a bootable Windows ISO can be rendered unbootable by trying to modify it, and, if you do value security, you also should understand that, unless you have validated that the ISO you are using is a genuine Microsoft retail ISO, you might as well consider that it is riddled with all sort of malware. As a matter of fact, this is also why we discourage the use of Media Creation Tool (MCT) generated ISO with Rufus, as MCT produced ISOs are reconstructed ISOs, that are different for each usage of the tool, and therefore can not even be validated for corruption.
 
-If you want to install Windows in a '''safe''' and '''trusted''' manner, you should, therefore, aim at getting your hands on a genuine Windows retail ISO that you can then validate to be genuine with the help of Rufus.
+If you want to install Windows in a '''safe''' and '''trusted''' manner, you should, therefore, aim at getting your hands on a genuine Windows retail ISO that you can then validate to be genuine with the help of Rufus. And of course, please keep in mind that any recent version of Rufus has the capability to download an official Windows retail ISO through the  <code>SELECT</code>/</code>DOWNLOAD</code> split button.
 
-The way to accomplish this is very easy:
+The way to validate that your image is genuine and not corrupted is very easy:
 
 # Open your Windows ISO in Rufus and click the <code>(✓)</code> button just before the <code>SELECT</code> button
 # This will compute the MD5, SHA-1 and SHA-256 checksums (Note: Because of the nature of checksumming operations, if you have a CPU with 4 cores or more, it does '''not''' take longer for Rufus to compute 3 checksums in parallel as it would take it to compute one, which is why there is no real cost associated with computing 3 instead of one). The one you are interested in is the SHA-1, so copy it
