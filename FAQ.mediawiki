@@ -453,7 +453,7 @@ If you are looking at this entry, it's because you got a screen similar to this 
 
 [[images/legacy_boot.png|none|frame|Error screenshot for "BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA"]]
 
-With some text similar to:
+With text similar to:
 
               ╔════════════════════════════════════════════════╗
               ║                                                ║
