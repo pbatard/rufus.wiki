@@ -455,7 +455,7 @@ If you are looking at this entry, it's because you got a screen similar to this 
 
 With text similar to:
 
-              ╔════════════════════════════════════════════════╗
+ <nowiki>              ╔════════════════════════════════════════════════╗
               ║                                                ║
               ║   ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA   ║
               ║                                                ║
@@ -473,7 +473,7 @@ With text similar to:
                * Partition scheme -> MBR.
                * Target system -> BIOS (...)
              o OR Erase the whole drive in Rufus by selecting:
-               * Boot Type -> Non bootable
+               * Boot Type -> Non bootable</nowiki>
 
 This basically mean that you created a boot media that can only work on UEFI systems in pure UEFI mode, and your system is either not using UEFI at all (BIOS-based) or is using UEFI in Legacy mode rather than "pure" UEFI mode.
 
