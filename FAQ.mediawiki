@@ -475,11 +475,6 @@ With some text similar to:
              o OR Erase the whole drive in Rufus by selecting:
                * Boot Type -> Non bootable
 
-             Note: You may also see this message if you installed a new
-             OS and your computer is unable to boot that OS in UEFI mode.
-
-             Please remove this media and press any key to reboot
-
 This basically mean that you created a boot media that can only work on UEFI systems in pure UEFI mode, and your system is either not using UEFI at all (BIOS-based) or is using UEFI in Legacy mode rather than "pure" UEFI mode.
 
 You therefore need to apply one of the 3 options described in the message with are:
