@@ -447,6 +447,48 @@ Once you have set ''Target system'' to the type of system used by the PC you are
 
 Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
 
+== ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
+
+If you are looking at this entry, it's because you got a screen similar to this one:
+
+[[images/legacy_boot.png|none|frame|Error screenshot for "BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA"]]
+
+With some text similar to:
+
+              ╔════════════════════════════════════════════════╗
+              ║                                                ║
+              ║   ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA   ║
+              ║                                                ║
+              ╚════════════════════════════════════════════════╝
+
+             This drive was created by Rufus [https://rufus.ie].
+
+             It can boot in UEFI mode only but you are trying to
+             boot it in BIOS/Legacy mode. THIS WILL NOT WORK!
+
+             To remove this message you need to do ONE of the following:
+             o If this computer supports UEFI, go to your UEFI settings
+               and lower or disable the priority of CSM/Legacy mode.
+             o OR Recreate the drive in Rufus and use:
+               * Partition scheme -> MBR.
+               * Target system -> BIOS (...)
+             o OR Erase the whole drive in Rufus by selecting:
+               * Boot Type -> Non bootable
+
+             Note: You may also see this message if you installed a new
+             OS and your computer is unable to boot that OS in UEFI mode.
+
+             Please remove this media and press any key to reboot
+
+This basically mean that you created a boot media that can only work on UEFI systems in pure UEFI mode, and your system is either not using UEFI at all (BIOS-based) or is using UEFI in Legacy mode rather than "pure" UEFI mode.
+
+You therefore need to apply one of the 3 options described in the message with are:
+# If you are using a UEFI system, make sure Legacy BIOS is not the default
+# If you are '''not''' using a UEFI system, make sure you recreate the media in Rufus with ''Target system'' set to ''BIOS...''
+# Remove the bootloader altogether and recreate the media as non-bootable.
+
+If you got the message after creating a Windows bootable drive, you may also want to read the previous entry. 
+
 == Antivirus X reports that Rufus contains malware! ==
 
 Unless a '''human employee''' from the company that makes Antivirus X actually confirms the report, I'm just going to ignore ''yet another false-positive report'' and point you to this entry without further explanation.
