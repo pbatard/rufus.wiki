@@ -668,6 +668,10 @@ The steps then are as follows:
 # In this case, the content of the root drive doesn't seem to contain the DOS files. However the <tt>SeaTools.ima</tt> file looks interesting, as it appears to be a virtual disk image. Let's open it with 7-zip (just double click on the file):<br/>[[images/seatools_2.png|none|frame|SeaTools.ima content]]
 # That's more like it! These are DOS files, so you can try extracting them to the root of the bootable USB you created with Rufus (overwriting existing files if needed) and see how it goes...
 
+=== OpenBSD ===
+
+ISO images for OpenBSD are unsupported due to the boot method used.  Use the installXX.fs or cdXX.fs images instead, these will be written in DD mode and will work on supported USB drives.
+
 == I'm using ISO X, but after it boots, I'm encountering problem Y ==
 
 === Preamble ===
