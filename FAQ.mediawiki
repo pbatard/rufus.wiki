@@ -863,7 +863,7 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Alt</code>-<code>N</code> (v1.4.4 or later) - Enable compression when creating an NTFS drive. <br/>You may have to play with <code>Alt-S</code> to disable size checks when using this feature. Also, bear in mind that NTFS file compression is not possible on drives that have a larger cluster size than 4K (which Rufus will '''NOT''' check). Finally, if you use this '''unsupported''' option, you are '''100% on your own!'''<br/>
 * <code>Alt</code>-<code>O</code> (v2.12 or later) - Dump ISO image:<br />Dumps the first '''compatible''' optical media Rufus finds to an ISO image. If you use this and it works, great! If it doesn't, '''you are 100% on your own!'''<br/>
 * <code>Alt</code>-<code>Q</code>* (v2.11 or later) -Toggle file indexing:<br />Toggle the file indexing attribute (“Allow files on this drive to have contents indexed in addition to file properties”) for the file systems that support it. Note that starting with Rufus 3.0, file indexing is disabled by default.<br/>
-* <code>Alt</code>-<code>R</code> (v1.3.0 or later) - Erase registry keys:<br />Remove all registry keys that were created by Rufus.<br/>
+* <code>Alt</code>-<code>R</code> (v1.3.0 or later) - Erase registry keys:<br />Remove all registry keys that were created by Rufus (under <code>HKEY_CURRENT_USER\SOFTWARE\Akeo Consulting\Rufus</code>).<br/>
 * <code>Alt</code>-<code>S</code> - Disable size limits:<br />By default, Rufus will not copy ISOs that are larger in size than the target USB drive. If this is enabled, the size checks are disabled.<br/>
 * <code>Alt</code>-<code>T</code>* (v2.3 or later) - Preserve timestamps when extracting ISO content.<br/>
 * <code>Alt</code>-<code>U</code>* (v1.4.7 or later) - Use '''PROPER''' units when displaying sizes, instead of the whole Kibi/Gibi nonsense.<br/>
@@ -875,7 +875,7 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Ctrl</code><code>Alt</code>-<code>Z</code> (v3.2 or later) - "Fast" Zap (zero) the whole target device. The difference with the above is that this "Fast" version tries not to re-write blocks that have already been zeroed. This is only useful if you have a drive that has already been zeroed, with a read speed that is much higher than its write speed, as this incurs an additional block read, which, depending of the circumstances, might make the zeroing much slower...<br/>
 * <code>Alt</code>-<code>.</code>* (v2.3 or later) - Enable verbose USB enumeration debugging.<br/>
 * <code>Alt</code>-<code>,</code> (v2.5 or later) - Disable exclusive locking of the USB drive.<br/>
-* <code>Alt</code> (v3.7 or later) - Can be used on '''some''' operations to swicth between percent completed/transfer speed/time remaining.
+* <code>Alt</code> (v3.7 or later) - Can be used on '''some''' operations to switch between percent completed/transfer speed/time remaining.
 
 == Registry settings ==
 
