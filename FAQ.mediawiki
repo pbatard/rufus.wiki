@@ -477,6 +477,8 @@ With text similar to:
 
 This basically mean that you created a boot media that can only work on UEFI systems in pure UEFI mode, and your system is either not using UEFI at all (BIOS-based) or is using UEFI in Legacy mode rather than "pure" UEFI mode.
 
+This may also happen is you used Rufus to create a media as a bootable drive (e.g. NVMe SSD through a USB adapter) and then forgot to reset it to non-bootable before using it in a computer that is booting is legacy mode.
+
 You therefore need to apply one of the 3 options described in the message with are:
 * If you are using a UEFI system, make sure Legacy BIOS is not the default
 * If you are '''not''' using a UEFI system, make sure you recreate the media in Rufus with ''Target system'' set to ''BIOS...''
