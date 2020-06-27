@@ -175,4 +175,4 @@ If you want to edit an existing homepage translation:
 * It's also usually a good idea to reapply the current <tt>.pot</tt> at this stage by:
 ** Downloading the very latest [https://rufus-web.akeo.ie/locale/index.pot index.pot] (just click this link and select ''Save As'' in your browser
 ** Going to ''Catalog'' &rarr; ''Update from POT file'' and select the <tt>index.pot</tt> you just saved
-* Edit the translation and save it, then sen <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the updated <tt>index.po</tt> and <tt>index.mo</tt>.
+* Edit the translation and save it, then <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the updated <tt>index.po</tt> and <tt>index.mo</tt>.
