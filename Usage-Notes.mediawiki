@@ -19,9 +19,9 @@ Considering this, the size increase is actually quite minimal for the amount of 
 
 === Where to manually copy the Syslinux/GRUB files, if Rufus can't download them ===
 
-First of all, one thing you need to be aware is that, even if Rufus cannot download additional GRUB or Syslinux files (no internet connection, etc.), it should be able to fall back to using the internal version of these files, which are embedded with the application, as a fallback. So, regardless of the messages you got when trying to download GRUB/Syslinux files, you should still try to go through the whole creation process and test it.
+First of all, one thing you need to be aware is that, even if Rufus cannot download additional GRUB or Syslinux files (no internet connection, etc.), it should be able to fall back to using the internal version of these files, which are embedded with the application. So, regardless of the messages you got when trying to download GRUB/Syslinux files, if Rufus offers you the option, you should still attempt to go through the whole creation process and see if that works for you.
 
-Especially, now that most Linux distributions have upgraded to Syslinux 6.03, and considering that Rufus does embed generic Syslinux 6.03 files, the remote download from our servers is mostly there as a '''safety measure''', in case a distribution has added some very custom patches on top of Syslinux that they really won't be able to boot with otherwise, which I am not aware any of the major distributions (Debian, Arch, Ubuntu, etc.) has ever done.
+Especially, now that most Linux distributions have upgraded to Syslinux 6.04, and considering that Rufus does embed generic Syslinux 6.04 files, the remote download from our servers is mostly there as a '''safety measure''', in case a distribution has added some very custom patches on top of Syslinux that they really won't be able to boot with otherwise, which I am not aware any of the major distributions (Debian, Arch, Ubuntu, etc.) has ever done.
 
 This means that, in most cases, even if Rufus cannot download the Syslinux/GRUB files, it may still be able to create a bootable USB regardless.
 
