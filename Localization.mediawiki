@@ -75,8 +75,8 @@ This option is no longer available at this stage, as we consider that we have no
 # Make sure you have Poedit installed in the default location. If you don't have Poedit installed, download it from [https://poedit.net/download here].
 # Download the latest <code>pollock.exe</code> from [https://rufus-web.akeo.ie/locale/pollock.exe here].
 # Save it to the directory that you will use to carry out your translation work. Be mindful that Pollock might erase any previous translation files and data that exists there.
-# Launch Pollock and follow the instructions on screen. Entries that require editing should be highlighted in orange in the right part of Poedit.
-# Make sure you have a look at the [https://github.com/pbatard/rufus/blob/master/res/loc/ChangeLog.txt Translation Changelog] that lists all the changes that occurred between the existing version of the translation and the one you are updating to. Especially, the Changelog may contains details on how you can proceed to display the new messages from within the application.
+# Launch Pollock and follow the instructions on the screen. Entries that require editing should be highlighted in orange in the right part of Poedit.
+# Make sure you have a look at the [https://github.com/pbatard/rufus/blob/master/res/loc/ChangeLog.txt Translation Changelog] that lists all the changes that occurred between the existing version of the translation and the one you are updating to. Especially, the Changelog may contain details on how you can proceed to display the new messages from within the application.
 # Edit and test your translation. When done, simply close Poedit. Pollock should prompt you if you want to e-mail the <code>.po</code> file.
 # E-mail the <code>.po</code> file and congratulate yourself on another job well done... ;)
 
@@ -89,27 +89,27 @@ The following provides a series of tests you can run to ensure that most of the 
 === Main dialog ===
 
 * Select FAT32 as the file system, select FreeDOS for the boot type and click Start. 
-** Pay attention to the Warning that says that all data will be erased. Ensure that it is properly translated.
+** Pay attention to the warning that says that all data will be erased. Ensure that it is properly translated.
 * Run the same test as above, but check the ''Bad blocks'' checkbox. Let the bad blocks check run for a while and check that the message on the status bar is correct. Then click Cancel, and confirm that you get an ''Operation Cancelled'' message in your language.
 * Click on the ''Show advanced drive properties'' and ''Show advanced format Option''. The advanced options will be displayed. Confirm that they look OK.
 * If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/loc/test/menu_c32_test.iso <code>menu_c32_test.iso</code>] (Don't worry - it's only 120 KB). Select that <code>menu_c32_test.iso</code> file. If you click START, you should get the ''Obsolete menu.c32'' dialog. Confirm that your translation is correct and select ''Yes'' to download the file.
 * You will now see the 'ISOHybrid image detected' dialog. Confirm that your text is properly translated for this message and leave 'Write in ISO Image mode' selected, then click OK.
 * Select either OK or Cancel on the 'ALL DATA WILL BE DESTROYED' dialog.
 * Press the cheat-mode combinations (Alt-Something) listed [https://github.com/pbatard/rufus/wiki/FAQ#Power_keysCheat_modes here] and have a look at the message on the status bar for each of those. The ones with enabled/disabled can be pressed multiple times. At the very least you should issue the Alt-R combination to delete all registry settings.
-* Quit Rufus and restart it. Because you use ''Alt-R'' above, you should get the initial dialog about allowing the check for update. Pay special attention to this dialog as this is usually the first one people will see. You can use ''Alt-R'' and exit Rufus at any time, if you want to test that dialog again.
-* If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/loc/test/windows_to_go.iso <code>Windows To Go.iso</code>] (356 KB). This should enable the display of the Windows To Go options on the main dialog. Note that since this is a dummy image, attempt to create a bootable flash drive with it will fail.
-* I also encourage you to test the creation of a Windows based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
+* Quit Rufus and restart it. Because you use ''Alt-R'' above, you should get the initial dialog about allowing the check for updates. Pay special attention to this dialog as this is usually the first one people will see. You can use ''Alt-R'' and exit Rufus at any time if you want to test that dialog again.
+* If you haven't done so already, download the [https://github.com/pbatard/rufus/raw/master/res/loc/test/windows_to_go.iso <code>Windows To Go.iso</code>] (356 KB). This should enable the display of the Windows To Go options on the main dialog. Note that since this is a dummy image, an attempt to create a bootable flash drive with it will fail.
+* I also encourage you to test the creation of a Windows-based and Linux based bootable ISO of your choice, as well as trying to open a non-bootable ISO, for completion of the main dialog test.
 * Also make sure that you check each dropdown, including the one in the advanced options.
 
 === Log dialog ===
 
 * Click the ''Log'' button on the Main dialog. There are only 3 buttons that should be translated, so it should be easy to check. The log content itself will always be in English, regardless of your language.
 * Make sure the title is translated if needed (<code>t IDD_LOG "Some translation"</code>)
-* '''Note:''' For a ''right-to-left'' translation, you will find that the content of the log will still be displayed as a ''left-to-right'' control (i.e. left aligned text, scrollbar on the right). This is intentional as the content of the log is meant to be 100% in English.
+* '''Note:''' For a ''right-to-left'' translation, you will find that the content of the log will still be displayed as a ''left-to-right'' control (i.e. left-aligned text, scrollbar on the right). This is intentional as the content of the log is meant to be 100% in English.
 
 === About dialog ===
 
-* Click the (i) button from the Main dialog
+* Click the (i) button from the main dialog
 * Besides all the other elements, make sure a line such as ''English translation: John Smith'' is being displayed (<code>MSG_176</code>) under ''Copyright © 2011-2018 Pete Batard / Akeo''. I '''insist''' on giving you credit for your work!!
 * The text in the ''Additional Copyrights'' is not translatable, and for a ''right-to-left'' translation, you will also find that the content is displayed in full ''left-to-right'' mode. This is intentional.
 * Make sure the title is translated.
@@ -117,8 +117,8 @@ The following provides a series of tests you can run to ensure that most of the 
 === License ===
 
 * From the ''About'' dialog, click the ''License'' button.
-* Make sure the title and the ''Close'' button are translated
-* The GPLv3 license is not translatable, and is always displayed ''left-to-right'' mode. This is intentional.
+* Make sure the title and the ''Close'' button is translated
+* The GPLv3 license is not translatable and is always displayed ''left-to-right'' mode. This is intentional.
 
 === Update Check ===
 
