@@ -117,7 +117,7 @@ The following provides a series of tests you can run to ensure that most of the 
 === License ===
 
 * From the ''About'' dialog, click the ''License'' button.
-* Make sure the title and the ''Close'' button is translated
+* Make sure the title and the ''Close'' button are translated
 * The GPLv3 license is not translatable and is always displayed ''left-to-right'' mode. This is intentional.
 
 === Update Check ===
