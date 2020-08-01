@@ -494,7 +494,7 @@ The reason for that is, every single release of Rufus, one of the various Antivi
 
 This means that, if you want me to pay heed to your report that Rufus contains malware, I'm gonna ask you to forward an actual e-mail from a '''human person''' working for your security solution, that confirms that this is not another false positive and that provides actual technical details about the malware. If not, I will just point you to this and ignore your report.
 
-You may also want to read [http://robert.ocallahan.org/2017/01/disable-your-antivirus-software-except.html?m=1 this].
+You may also want to read [[Security|this]].
 
 == Why does Rufus need to delete all partitions/volumes when creating a drive? ==
 
