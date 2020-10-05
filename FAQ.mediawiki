@@ -572,7 +572,7 @@ However, Rufus user '''Jim Woodring''' indicates that, if you really need to, yo
 
 == Why doesn't Rufus recommend DD mode over ISO mode for ISOHybrid images? Surely DD is better! ==
 
-Congratulations. If you are coming to this FAQ with the idea that DD mode has no drawbacks, then you have drunk the ISOhybrid kool aid, which has been a '''massive plague''' for people who are effectively trying to ensure that users can actually [https://bugs.launchpad.net/ubuntu/+source/casper/+bug/1895131 create a bootable drive in the best possible condition], without being constrained to the shortcomings of a ''"one method to rule them all"'' fallacy.
+Congratulations. If you are coming to this FAQ with the idea that DD mode has no drawbacks, then you have drunk the ISOhybrid kool aid, which has been a [https://bugs.launchpad.net/ubuntu/+source/casper/+bug/1895131 '''massive plague'''] for people who are effectively trying to ensure that users can actually create a bootable drive in the best possible condition, without being constrained to the shortcomings of a ''"one method to rule them all"'' fallacy.
 
 And here, I hear you protesting: ''"But <code>dd</code> is a lot faster than copying individual files, and it enables the use of a native Linux file system as well as an ESP, plus it makes sure that the resulting drive is a bit for bit copy of the one created by the person who produced the ISO. How could this not objectively be the better option???"''
 
