@@ -946,7 +946,7 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [http://www.pandasecurity.com/homeusers/downloads/usbvaccine/ Panda USB vaccine]
 * [https://www.paragon-software.com/home/extfs-windows-pro/ Paragon ExtFS for Windows] / [https://www.paragon-software.com/home/hfs-windows/ Paragon HFS+ for Windows]
 * [http://www.real.com/resources/category/realplayer-cloud/ RealPlayer Cloud]
-* [https://home.sophos.com/ Sophos Antivirus] '''if''' you have [https://docs.sophos.com/central/Customer/help/en-us/central/Customer/concepts/ConfigureDeviceControl.html Peripheral Control Policy] set to disable access to USB storage devices.
+* [https://home.sophos.com/ Sophos Antivirus] '''if''' you have [https://docs.sophos.com/central/Customer/help/en-us/central/Customer/concepts/ConfigureDeviceControl.html Peripheral Control Policy] set to disable access to USB storage devices. But even if you don't have Peripheral Control Policy set, you'll probably experience [https://github.com/pbatard/rufus/issues/1597#issuecomment-723462063 very slow startup times].
 * [https://www.sophos.com/en-us/lp/endpoint.aspx Sophos Endpoint Protection]
 * [https://www.sophos.com/en-us/products/intercept-x.aspx Sophos Intercept-X] (Starting to get the trend yet? In short: '''Don't''' use Sophos)
 * [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan] and some other versions of Trend Anti Virus.
