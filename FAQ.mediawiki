@@ -70,7 +70,11 @@ This is also the reason why when Rufus downloads an update, it always picks the 
 
 Now, if you're still confused about what the above means, then you should probably just use the standard version of Rufus. Portability is really '''ONLY''' for people who need to work with an application on '''multiple computers''', and want to have their settings preserved as they do so. If that doesn't apply to you, then you should download the regular version.
 
-You may also want to read the following entry: [[FAQ#How_comes_the_portable_and_regular_versions_are_binary_identical|How comes the portable and regular versions are binary identical?]]
+=== How comes the portable and regular versions are binary identical? ===
+
+That's because the way Rufus detects whether it should run in portable or regular mode is by checking the '''file name''' of the executable. The way it works is like this: if the file name contains the letter <code>p</code>, then the code will run in portable mode. And if there is no <code>p</code>, then regular mode is used. As a matter of fact, on the web server, the download for the portable version is just a symbolic link to the regular version, with a <code>p</code> added to the name, so of course the binaries will always be identical.
+
+But there's nothing fancy or mysterious about this method - software like Busybox has been doing this for years and you shouldn't freak out, or tell me that there an issue with the downloads, on account that the size and content of the portable and regular version of Rufus are exactly the same. There exist many ways to make the exact same executable behave in completely different manners, through external factors, such as its file name...
 
 == What languages are natively supported by Rufus? ==
 
@@ -141,12 +145,6 @@ The log's prime purpose is to help '''me''', the developer, troubleshoot the app
 Therefore, I very much want all of the log messages to be in English always. Otherwise, I won't be able to help users who don't use Rufus in English!
 
 If you are an advanced user, you can, of course, use the log to find additional information with regards to what Rufus is doing, but, because this is not targeted at regular users, this data is not meant to be localized and you will be expected to understand English if you want to use the log.
-
-== How comes the portable and regular versions are binary identical? ==
-
-That's because the way Rufus detects whether it should run in portable or regular mode is by checking the '''file name''' of the executable. The way it works is like this: if the file name contains the letter <code>p</code>, then the code will run in portable mode. And if there is no <code>p</code>, then regular mode is used. As a matter of fact, on the web server, the download for the portable version is just a symbolic link to the regular version, with a <code>p</code> added to the name, so of course the binaries will always be identical.
-
-But there's nothing fancy or mysterious about this method - software like Busybox has been doing this for years and you shouldn't freak out, or tell me that there an issue with the downloads, on account that the size and content of the portable and regular version of Rufus are exactly the same. There exist many ways to make the exact same executable behave in completely different manners, through external factors, such as its file name...
 
 == How do I create a VHD drive to use with Rufus? ==
 
