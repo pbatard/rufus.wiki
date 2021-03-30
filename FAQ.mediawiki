@@ -574,7 +574,7 @@ Finally, when using GPT as a partition scheme, using <code>dd</code> to write an
 
 The above often results in a first time experience, for Windows users who are trying to try or transition to Linux, that can be very subpar and it is very unfortunate, though not entirely surprising, that Linux maintainers have so far been turning a deaf hear to the plight of said users, by disimissing these issues as something unfamiliar users should just "plow through", on account of treating ISOHybrids as a mere DD image (which is what the Manjaro and PopOS maintainers currently do) making their own lives so much easier...
 
-Still, because we do believe that Windows users should have the best experience when creating a bootable drive, and not be confronted with something very unexpected that will leave them at best inconvenienced and at worst believing that their drive was "broken", thus, where possible, we will continue to recommend ISO mode over DD mode in Rufus
+Still, because we do believe that Windows users should have the best experience when creating a bootable drive, and not be confronted with something very unexpected that will leave them at best inconvenienced and at worst believing that their drive is "broken", where possible we will continue to recommend ISO mode over DD mode in Rufus (while obviously still giving the '''choice''' to users who wish to do to to write their ISOHybrid in DD mode).
 
 == Rufus connects to the internet, but I never allowed it to - why? ==
 
