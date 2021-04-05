@@ -568,7 +568,7 @@ Well, unfortunately for you, [https://old.reddit.com/r/linuxquestions/comments/j
 
 Furthermore, whereas pretty much any OS provides native tools to '''easily''' create a FAT32 partition onto a USB drive, and extract ISO content onto it (which, if you have a UEFI system, should be more than enough to create a bootable drive, provided that the image creators did their job properly), so that you shouldn't even have to use a utility like Rufus, using <code>dd</code> for copying an image requires a little more involvement and, if you are using it manually, can lead to dramatic mishaps (<code>dd</code> is not also called [https://en.wikipedia.org/wiki/Dd_(Unix)#History '''D'''isk '''D'''estroyer] by mistake), which are a lot less likely to happen when using file extraction mode.
 
-Oh, and you can of course forget about adding any extra content or using a bootable drive for data on Windows, if it was written in DD mode.
+Oh, and you can of course forget about adding any extra content (such as, say, proprietary Wifi firmware binaries, which you may need to load in order for your platform to have connectivity during installation) or using a bootable drive for data on Windows, if it was written in DD mode.
 
 Finally, when using GPT as a partition scheme, using <code>dd</code> to write an ISOhybrid image will imediately result in a "broken" drive, on account that the backup GPT table will not be written where it should (in the very last 33 sectors of the drive) unless you use a drive that is the exact same size as the image, which is never ever the case. This means that, should a UEFI firmware be pedantic (and some are!), it may very well choose not to boot the drive altogether, on account that the GPT is broken. So much for DD mode being a panacea!
 
