@@ -46,7 +46,7 @@ Of course, with all this being said, remember that Rufus is 100% Open Source. So
 
 == How many people use Rufus? ==
 
-As of 2018.01.01, Rufus gets downloaded more than 3 million times each month (!).
+As of 2018.01.01, Rufus gets downloaded between 1 to 3 million times each month (!).
 
 All in all, I estimate that, ever since Rufus was first released in 2012, it has been used by more than 100 million people, and counting...
 
