@@ -696,13 +696,15 @@ All this to say that, in most circumstances, you will need to see with the maker
 
 This being said, here are a few items that may be helpful to you with that respect:
 
-=== Windows XP, Windows Vista, Windows 7 (NO LONGER SUPPORTED) ===
+=== Windows ===
+
+==== Windows XP, Windows Vista, Windows 7 (NO LONGER SUPPORTED) ====
 
 Please don't ask for support regarding Windows XP, Windows Vista or Windows 7 installations, or even regarding running Rufus on these platforms. Because they have been retired by Microsoft, and supporting Windows 10 and Windows 11 already takes more than enough of my time, ''' I simply don't have the scope to support these versions of Windows any longer'''.
 
 If you want support, then I will kindly ask that you use a version of Windows that is actively supported by Microsoft. Thank you.
 
-=== Setup was unable to create a new system partition or locate an existing system partition ===
+==== Setup was unable to create a new system partition or locate an existing system partition ====
 
 This seems to happen only with '''some''' USB Flash Drives on some platforms, for reasons that only Microsoft knows.
 
@@ -717,18 +719,14 @@ Here is what you should do to work around this issue:
 
 The installation should now proceed as expected.
 
-=== Windows To Go ===
+==== Windows To Go ====
 
 * As of Rufus 2.0, ''Windows To Go'' is only available if you are running Rufus on Windows 8 or later. If you are running Rufus on Windows 7 or earlier, the option will not be offered (though you can create ''Windows To Go'' drives from Windows 7 ISOs if you run Rufus on Windows 8 or later).
 * To create your ''Windows To Go'' drive, you should try to use a version of Windows that it at least the same version as the one of the ISO you are trying to create a ''To Go'' drive from. This means that, if you want to create a ''Windows 8.1 To Go'' drive, you should run Rufus on Windows 8.1, Windows 10, or a later version of Windows. Trying to create a ''Windows 8.1 To Go'' drive on Windows 8.0, for instance, is '''unsupported''' and will likely result in errors during creation.
 * The ''Windows To Go'' option may not be available with all Windows images, '''especially the ones created with the Windows 10 Media Creation Tool'''. This is because Microsoft tools can create ISOs containing an <code>install.wim</code> that is '''incompatible''' with Microsoft's own WIM extraction APIs (which is what Rufus uses). If that is the case, you will see a line in the log that states:<br/><code>Note: This WIM version is NOT compatible with Windows To Go</code>.
 * For more technical details on how ''Windows To Go'' is currently implemented in Rufus, see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Windows_To_Go here].
 
-Note that you can download '''retail''' official Windows 10 ISOs, that are compatible with Windows To Go & Rufus, by either following [https://pureinfotech.com/download-windows-10-iso-without-media-creation-tool/ these steps] or, if that looks too complicated for you, by downloading and running [https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-iso-download-tool this utility].
-
-The reason why you have to use these methods, when all they really do is retrieve a direct download link to the official retail ISOs from Microsoft's servers, is that Microsoft has taken the incredibly damaging decision to '''prevent''' visitors that are already running Windows 10 from downloading Windows 10 ISOs, even though using a retail official Windows 10 ISO is the '''only''' safe way to guarantee that your ISO hasn't been corrupted (or worse, infected with malware), through SHA-1 validation. On the other hand, because the Media Creation Tool always reconstructs a '''custom''' ISO, it leaves you with absolutely no way of knowing whether that ISO may contain corrupted content, which is incredibly '''UNSAFE''' when it is meant to install an Operating System...
-
-==== BSODs with Windows To Go drives created from Windows 10 1809 ISOs ====
+===== BSODs with Windows To Go drives created from Windows 10 1809 ISOs =====
 
 Unfortunately, it looks like deleting user documents is not the only quality issue that Microsoft let slip through with the 1809 update. It also happens that they included a new version of the <code>WppRecorder.sys</code> driver that has a major bug when you are trying to run Windows from a media that is accessed through USB. If you do so, and depending on the media being used, you may experience Blue Screen Of Death (BSOD) on boot, with error code: <code>DRIVER UNLOADED WITHOUT CANCELLING OPERATION</code> against <code>WppRecorder.sys</code>.
 
