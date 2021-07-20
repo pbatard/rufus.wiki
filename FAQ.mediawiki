@@ -696,15 +696,13 @@ All this to say that, in most circumstances, you will need to see with the maker
 
 This being said, here are a few items that may be helpful to you with that respect:
 
-=== Windows XP, Windows Vista (NO LONGER SUPPORTED) ===
+=== Windows XP, Windows Vista, Windows 7 (NO LONGER SUPPORTED) ===
 
-Please don't ask for support regarding Windows XP or Windows Vista installations, or even regarding running Rufus on Windows XP or Windows Vista, '''these platforms are no longer supported'''.
+Please don't ask for support regarding Windows XP, Windows Vista or Windows 7 installations, or even regarding running Rufus on these platforms. Because they have been retired by Microsoft, and supporting Windows 10 and Windows 11 already takes more than enough of my time, ''' I simply don't have the scope to support these versions of Windows any longer'''.
 
 If you want support, then I will kindly ask that you use a version of Windows that is actively supported by Microsoft. Thank you.
 
-=== Windows 7, 8, 10 ===
-
-==== Setup was unable to create a new system partition or locate an existing system partition ====
+=== Setup was unable to create a new system partition or locate an existing system partition ===
 
 This seems to happen only with '''some''' USB Flash Drives on some platforms, for reasons that only Microsoft knows.
 
