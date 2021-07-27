@@ -544,11 +544,11 @@ As such, you '''must''' have the right to run applications with elevated privile
 
 == Why doesn't Rufus list external HDDs by default? ==
 
-If you used Rufus and have an external USB HDD enclosure plugged in, you may have noticed that Rufus does not list it by default. Instead, it only seems to list flash drives.
+If you used Rufus and have an external USB HDD or USB SSD enclosure plugged in, you may have noticed that Rufus does not list it by default. Instead, it only seems to list flash drives.
 
-The reason for that is '''by design''', because we expect that a large number of people will have backup media plugged in to their computer, with valuable backup data on it, and, especially if they aren't tech-savvy, it would be very easy for them to make a mistake and select that backup drive for erasing instead of the USB Flash Drive they just plugged, resulting in a loss of data that they didn't want to lose.
+The reason for that is '''by design''', because we expect that a large number of people will have backup media plugged in to their computer, with valuable backup data on it, and, especially if they aren't tech-savvy, it would be very easy for them to make a mistake and select that backup drive for erasing instead of the generic USB Flash Drive they just plugged, resulting in a loss of data that they didn't want to lose.
 
-As a result, Rufus has an extended detection mechanism that is designed to prevent the listing of USB HDDs, as those drives are unlikely to be used by the vast majority of people to create bootable drives. Of course, you can still list those external HDDs if you know what you are doing, by checking the relevant option under ''Advanced drive properties''. But this feature is not something that is enabled by default.
+As a result, Rufus has an extended detection mechanism that is designed to prevent the listing of USB HDDs and SSDs, as those drives are unlikely to be used by the vast majority of people to create bootable drives. Of course, you can still list those external drives if you know what you are doing, by checking the relevant option under ''Advanced drive properties''. But this feature is not something that is enabled by default.
 
 And while I do understand that, if you are an advanced user, it may sound like an inconvenience not to have all external drives listed by default, especially since that is what other similar applications may choose to do, please remember that, as a developer I'd still much rather inconvenience a few people, by not letting them erase the data they want, than inconvenience others by allowing them to erase data they don't want to erase. 
 
