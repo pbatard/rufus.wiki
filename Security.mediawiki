@@ -74,6 +74,16 @@ It needs to be pointed out that this is also the reason why it doesn't make any 
 
 Also, the combined use of a digital signature with an application that is fully Open Source makes it exceedingly easy to demonstrate, '''with proof''', whether the application contains something nefarious. So if you see reports such as ''"OMG, Antivirus X classified Rufus as a trojan!!!"'', with little evidence to substantiate this claim, whereas it IS very easy to compile a version from source and then compare it with the official one to highlight alleged malicious differences, you can almost certainly dismiss such as claim as either another [https://en.wikipedia.org/wiki/False_positives_and_false_negatives#False_positive_error false positive] or mere [https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt FUD].
 
+== Tamper-proof signed executable ==
+
+Further to the above, starting with Rufus 3.15, the executables we digitally sign are the ones produced by the automated GitHub Actions processes, which means that '''you''' can validate that there is simply no possibility that we may have secretly tampered with it locally.
+
+For instance, if you take the signed <code>rufus-3.15.exe</code> we publish, remove its digital signature completely (<code>signtool.exe remove /s rufus-3.15.exe</code>), make sure the PE Checksum is zeroed (this is required because <code>signtool.exe</code> always updates the PE Checksum, whereas MinGW generated executables always have it set to zero) and check its SHA-256, you will find that it is <code>6af9c13b5414d96cce4d3b27fb9f8387f48b3f4ba3113daa224b01fd1e3a792d</code> which is the exact same SHA-256 as [https://github.com/pbatard/rufus/runs/3229854842?check_suite_focus=true the one that is displayed as part of the public build process].
+
+This means that you can be '''absolutely''' certain that the executable you got was built from the exact source we publish, with no possibility that non-public code was added behind the scenes. In other words, Rufus is [https://en.wikipedia.org/wiki/WYSIWYG WYSIWYG]: What you see (from the public code) is what you get. No more. No less.
+
+Note that one exception to the rule above are the binaries we produce for the Windows Store version of Rufus, which we compile locally on account that it's currently much more convenient to do so and also because all Windows Store binaries are vetted by Microsoft before publishing anyway. But we may also look into using the GitHub Actions binaries for the Windows Store package in the future...
+
 == Update signature ==
 
 Rufus does have an auto-update feature, which may download and run a new version. Thus, one thing that also needs to be considered, especially because Rufus is an application that needs to run elevated, is that it should not just blindly trust an update it just downloaded, even if it is from its own server, and run it. This is because there is no guarantee that someone many not be intercepting your communications and inserting their own malicious data.
