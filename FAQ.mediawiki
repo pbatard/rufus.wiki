@@ -217,7 +217,7 @@ Now, the only thing you may find is that you may have to '''temporarily''' disab
 
 == Why do I need to disable Secure Boot to use UEFI:NTFS? ==
 
-Note: If you are installing Windows 11, please see [[FAQ#Windows_11_and_Secure_Boot|the relevant entry below]].
+'''Note:''' If you are installing Windows 11, please see [[FAQ#Windows_11_and_Secure_Boot|the relevant entry below]].
 
 Also known as: ''"Surely, because it says 'Secure', it shouldn't be disabled, ever!!!"''
 
