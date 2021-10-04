@@ -702,7 +702,7 @@ This being said, here are a few items that may be helpful to you with that respe
 
 ==== Windows 11 and Secure Boot ====
 
-Please note that, while we are currently working on making Rufus (or more specifically UEFI:NTFS) compatible with Secure Boot, and while you may have heard that one of Windows 11's requirements is that Secure Boot should be enabled, '''it is perfectly possible to install Windows 11, while satisfying its Secure Boot requirement, since Secure Boot only needs to be enabled AFTER the first reboot'''.
+Please note that, while we are currently working on making Rufus (or more specifically UEFI:NTFS) compatible with Secure Boot, and while you may have heard that one of Windows 11's requirements is that Secure Boot should be enabled, '''it is perfectly possible to install Windows 11 with Rufus, while satisfying its Secure Boot requirement, since Secure Boot only actually needs to be enabled AFTER the first reboot'''.
 
 In other words, when installing Windows 11, you can temporarily disable Secure Boot for the first boot, and then re-enable it on reboot, after Windows setup has copied the initial files because, despite what you may think, Windows does not require Secure Boot to be enabled when it's for booting the USB media.
 
