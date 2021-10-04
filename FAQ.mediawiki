@@ -217,6 +217,8 @@ Now, the only thing you may find is that you may have to '''temporarily''' disab
 
 == Why do I need to disable Secure Boot to use UEFI:NTFS? ==
 
+Note: If you are installing Windows 11, please see[[FAQ#Windows_11|the relevant entry below]].
+
 Also known as: ''"Surely, because it says 'Secure', it shouldn't be disabled, ever!!!"''
 
 First, you might want to realise that a name is just that, '''a name''', and that it's not because someone slaps a big ''"Secure"'' sticker onto a product or software, that it suddenly makes it any more secure. For instance, you may call the [https://en.wikipedia.org/wiki/ROT13 ROT13] encryption algorithm "secure encryption" all you want, it still doesn't make it an actual secure means of encrypting data...
@@ -697,6 +699,22 @@ All this to say that, in most circumstances, you will need to see with the maker
 This being said, here are a few items that may be helpful to you with that respect:
 
 === Windows ===
+
+==== Windows 11 ====
+
+Please note that, while we are currently working on making Rufus (or more specifically UEFI:NTFS) compatible with Secure Boot, and while you may have heard that one of Windows 11's requirements is that Secure Boot should be enabled, '''it is perfectly possible to install Windows 11, while satisfying its Secure Boot requirement, since Secure Boot only needs to be enabled AFTER the first reboot'''.
+
+In other words, when installing Windows 11, you can temporarily disable Secure Boot for the first boot, and then re-enable it on reboot, after Windows setup has copied the initial files because, despite what you may think, Windows does not require Secure Boot to be enabled when it's for booting the USB media.
+
+That's because a typically the Windows install process is as follows:
+
+1. System boots USB media into the Windows preliminary/initial file copy installer '''[NO SECURE BOOT REQUIRED]''' This basically copies the actual Windows installer and sources for the installation onto the target disk.
+2. Once initial file copy has been carried out, system reboots and boots the actual installer on the target disk '''[YOU SHOULD RE-ENABLE SECURE BOOT HERE]'''
+3. Windows installer proceeds to the actual Windows installation in a Secure Boot enabled environment.
+
+Thus, it makes little difference whether Secure Boot was enabled or disable for the initial USB boot, because the system will have rebooted in between, and it's only from that second boot that the Secure Boot status becomes relevant.
+
+Therefore, you can safely disable Secure Boot, as Rufus advertises, and then re-enable it later on.
 
 ==== Windows XP, Windows Vista, Windows 7 (NO LONGER SUPPORTED) ====
 
