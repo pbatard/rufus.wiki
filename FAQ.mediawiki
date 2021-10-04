@@ -217,7 +217,7 @@ Now, the only thing you may find is that you may have to '''temporarily''' disab
 
 == Why do I need to disable Secure Boot to use UEFI:NTFS? ==
 
-Note: If you are installing Windows 11, please see[[FAQ#Windows_11|the relevant entry below]].
+Note: If you are installing Windows 11, please see [[FAQ#Windows_11_and_Secure_Boot|the relevant entry below]].
 
 Also known as: ''"Surely, because it says 'Secure', it shouldn't be disabled, ever!!!"''
 
@@ -700,7 +700,7 @@ This being said, here are a few items that may be helpful to you with that respe
 
 === Windows ===
 
-==== Windows 11 ====
+==== Windows 11 and Secure Boot ====
 
 Please note that, while we are currently working on making Rufus (or more specifically UEFI:NTFS) compatible with Secure Boot, and while you may have heard that one of Windows 11's requirements is that Secure Boot should be enabled, '''it is perfectly possible to install Windows 11, while satisfying its Secure Boot requirement, since Secure Boot only needs to be enabled AFTER the first reboot'''.
 
