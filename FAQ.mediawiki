@@ -708,9 +708,9 @@ In other words, when installing Windows 11, you can '''TEMPORARILY''' disable Se
 
 That's because a typically the Windows install process is as follows:
 
-# System boots USB media into the Windows preliminary/initial file copy installer '''<nowiki>[</nowiki>NO SECURE BOOT REQUIRED<nowiki>]</nowiki>''' This basically copies the actual Windows installer and sources for the installation onto the target disk.
-# Once initial file copy has been carried out, system reboots and boots the actual installer on the target disk '''<nowiki>[</nowiki>YOU SHOULD RE-ENABLE SECURE BOOT HERE<nowiki>]</nowiki>'''
-# Windows installer proceeds to the actual Windows installation in a Secure Boot enabled environment.
+# System boots USB media into the Windows preliminary/initial file copy installer '''<nowiki>[</nowiki>NO SECURE BOOT REQUIRED<nowiki>]</nowiki>'''<br/>This basically applies a generic unconfigured Windows image, taken from for the installation media, onto a target disk/partition selected by the user.
+# Once this initial file copy has been carried out, the system reboots and boots into the actual installation and configuration process on the target disk '''<nowiki>[</nowiki>YOU SHOULD RE-ENABLE SECURE BOOT HERE<nowiki>]</nowiki>'''
+# The formal Windows installer then proceeds to the actual Windows installation in a Secure Boot enabled environment.
 
 Thus, it makes little difference whether Secure Boot was enabled or disable for the initial USB boot, because the system will have rebooted in between, and it's only from that second boot that the Secure Boot status becomes relevant.
 
