@@ -682,7 +682,7 @@ The steps then are as follows:
 
 === OpenBSD ===
 
-ISO images for OpenBSD are unsupported due to the boot method used.  Use the installXX.fs or cdXX.fs images instead, these will be written in DD mode and will work on supported USB drives.
+ISO images for OpenBSD are unsupported due to the boot method used. Use the <code>###.img</code> images instead. These will be written in DD mode and work on supported USB drives.
 
 == I'm using ISO X, but after it boots, I'm encountering problem Y ==
 
