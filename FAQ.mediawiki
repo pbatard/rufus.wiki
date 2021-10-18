@@ -724,7 +724,9 @@ Please don't ask for support regarding Windows XP, Windows Vista or Windows 7 in
 
 The last version of Rufus that runs on Windows XP is version 2.18, which you can download [https://rufus.ie/downloads/ here].
 
-If you want support, then I will kindly ask that you use a version of Windows that is actively supported by Microsoft. Thank you.
+Recent versions of Rufus '''may''' still run on Windows 7, but since I am no longer testing these systems, you might experience various issues, especially if you are not running a fully up to date version of Windows 7.
+
+If you want support, I will kindly ask that you use a version of Windows that is actively supported by Microsoft. Thank you.
 
 ==== Setup was unable to create a new system partition or locate an existing system partition ====
 
