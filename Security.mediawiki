@@ -175,7 +175,7 @@ Starting with Rufus 3.5, a new feature was introduced that enables the download 
 
 Because this is mostly geared towards the download of Windows retail ISOs, for which Microsoft adds a lot of hurdles to access (hurdles that may change altogether from one day to the next) and which are updated on semi-frequent basis, we decided that using a static function call in Rufus, that Microsoft could render obsolete on a whim even if we tried to be smart about it and fetch something like remote JSON data to populate the various versions of Windows, was not for the best and that the best approach was to provide that feature through a [https://github.com/pbatard/Fido PowerShell script].
 
-This, we see, is the only way to insure that we'll always have enough '''flexibility''' to address, at very short notice, whatever new hurdle Microsoft wants to throw at people who just want to access retail Windows ISO download links.
+This, we see, is the only way to insure that we'll always have enough '''flexibility''' to address, at very short notice, whatever new hurdle Microsoft wants to throw at people who just want to access retail Windows ISO download links, as well as ensure that Rufus users do get updated download links, the same day as a new version of Windows is officially released, without having to update the Rufus application itself.
 
 However, we do understand that some people might rightfully be very concerned at the idea of having an application downloading and then running a PowerShell script from a remote server, even more so as it is doing so in elevated fashion (which we also need to do to prevent issues arising from the use of Internet Explorer as the script's browser engine).
 
