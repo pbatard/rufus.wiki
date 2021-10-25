@@ -347,7 +347,7 @@ If I were to list internal drives, I'm pretty sure I would immediately start to 
 
 My priority with Rufus is and remains to avoid any possibility of data loss, even if minimal. As such, if you want to format internal drives, I will respectfully ask that you use another method.
 
-== Do you plan to remove all Windows 11 installation restrictions? ==
+== Do you plan to remove other Windows 11 installation restrictions? ==
 
 '''No'''
 
