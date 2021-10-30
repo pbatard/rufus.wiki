@@ -355,6 +355,8 @@ Rufus 3.17 and later allow you to install Windows 11 on platforms that don't mee
 
 However, whereas it is also possible to bypass the 4 GB minimum RAM requirement and 64 GB minimum disk requirement (and possibly other requirements) using the <code>BypassRAMCheck</code> and <code>BypassStorageCheck</code> keys, we are '''not''' planning to add those to Rufus, as we mostly agree with Microsoft on the other requirements, and consider that, if we made them easy to bypass in Rufus, users would likely run into unresolvable issues, such as low performance, crashes, or inability to install updates.
 
+Oh, and whereas some people (on user forums) have suggested the existence of a <code>BypassCPUCheck</code> key, we have seen '''ABSOLUTELY NO CONCRETE EVIDENCE''' that this key actually exists or does anything.
+
 Thus, rather than facilitate the installation of Windows 11 on platforms where users are likely to experience problems, we will kindly ask that people, who think they have a valid reason to want to bypass these restrictions, use the usual trick of pressing <code>Shift</code>-<code>F10</code> during Windows setup to open a commandline prompt, and then use <code>regedit</code> to add these keys themselves.
 
 = General Application Behaviour =
