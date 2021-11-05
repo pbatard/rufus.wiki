@@ -463,7 +463,7 @@ So you have two choices:
 * Actually boot from the USB media created by Rufus and perform a clean installation of Windows (not an upgrade)
 * Create the <code>AllowUpgradesWithUnsupportedTPMOrCPU</code> registry key as documented [https://support.microsoft.com/en-us/windows/ways-to-install-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e here] if you want to perform an upgrade.
 
-But again, it needs to be stressed out that, if all you want is run <code>setup.exe</code> from the ISO, you should just mount the ISO in Windows, by right clicking on it and not use Rufus, as the purpose of Rufus is to create media that you are actually going to '''boot'' from, and the installation check bypass feature only applies then.
+But again, it needs to be stressed out that, if all you want is run <code>setup.exe</code> from the ISO, you should just mount the ISO in Windows, by right clicking on it and not use Rufus, as the purpose of Rufus is to create media that you are actually going to '''boot''' from, and the installation check bypass feature only applies then.
 
 == ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
 
