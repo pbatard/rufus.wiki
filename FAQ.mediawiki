@@ -457,7 +457,7 @@ That's because you are trying to perform an '''upgrade''' instead of booting the
 
 Rufus is designed for anything else but to create '''bootable''' media. Especially, it is not designed to be used to perform an upgrade of Windows by running the <code>setup.exe</code> from the ISO, because you don't actually need Rufus to create an installation media then. Instead, all you need to do is right click the ISO in Windows and then select ''Open With'' &rarr; ''File Explorer'' to mount it.
 
-So, unless you are '''actually''' booting from the media you created, the TPM and Secure Boot bypassed applied by Rufus will not work, because the bypass of the Windows 11 installation restrictions enacted by Rufus '''only applied for the installation checks that are performed when actually booting the media, NOT the installation checks that are performed when running <code>setup.exe</code> from a running Windows installation'''.
+So, unless you are '''actually''' booting from the media you created, the TPM and Secure Boot bypassed applied by Rufus will not work, because the bypass of the Windows 11 installation restrictions enacted by Rufus are '''only applied for the installation checks that are performed when booting from the media, and NOT for the installation checks that are performed when running <code>setup.exe</code> from within Windows'''.
 
 So you have two choices:
 * Actually boot from the USB media created by Rufus and perform a clean installation of Windows (not an upgrade)
