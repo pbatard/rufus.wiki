@@ -455,13 +455,15 @@ Finally, please note that, if you are booting from a UEFI system, you may also h
 
 That's because you are trying to perform an '''upgrade''' instead of booting the media to perform a clean installation of Windows.
 
-Rufus is designed to create '''bootable''' media and you shouldn't really use Rufus if what you actually want to do is perform an upgrade of Windows by running the <code>setup.exe</code> from the ISO. Unless you are '''actually''' booting from the media you created, the TPM and Secure Boot bypassed applied by Rufus will not work, because they are not designed for anything else but to bypass the Windows 11 installation restrictions '''that are applied when actually booting the media'''.
+Rufus is designed for anything else but to create '''bootable''' media. Especially, it is not designed to be used to perform an upgrade of Windows by running the <code>setup.exe</code> from the ISO, because you don't actually need Rufus to create an installation media then. Instead, all you need to do is right click the ISO in Windows and then select ''Open With'' &rarr; ''File Explorer'' to mount it.
+
+So, unless you are '''actually''' booting from the media you created, the TPM and Secure Boot bypassed applied by Rufus will not work, because the bypass of the Windows 11 installation restrictions enacted by Rufus '''only applied for the installation checks that are performed when actually booting the media, NOT the installation checks that are performed when running <code>setup.exe</code> from a running Windows installation'''.
 
 So you have two choices:
 * Actually boot from the USB media created by Rufus and perform a clean installation of Windows (not an upgrade)
 * Create the <code>AllowUpgradesWithUnsupportedTPMOrCPU</code> registry key as documented [https://support.microsoft.com/en-us/windows/ways-to-install-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e here] if you want to perform an upgrade.
 
-But again, it needs to be stressed out that, if all you want is run <code>setup.exe</code> from the ISO, you should just mount the ISO in Windows, by right clicking on it, and you should not use Rufus, as the purpose of Rufus is to create media that you are actually going to '''boot'' from, and therefore, all the advanced feature Rufus provides will not apply unless you reset your PC and boot from that media.
+But again, it needs to be stressed out that, if all you want is run <code>setup.exe</code> from the ISO, you should just mount the ISO in Windows, by right clicking on it and not use Rufus, as the purpose of Rufus is to create media that you are actually going to '''boot'' from, and the installation check bypass feature only applies then.
 
 == ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
 
