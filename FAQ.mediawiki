@@ -451,7 +451,7 @@ Once you have set ''Target system'' to the type of system used by the PC you are
 
 Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
 
-== I created an extended installation media to bypass TPM 2.0, but it still says my PC doesn't support Windows 11! ==
+== Help, I created an extended media to bypass TPM, but it still says my PC doesn't support Windows 11! ==
 
 That's because you are trying to perform an '''upgrade''' instead of booting the media to perform a clean installation of Windows.
 
