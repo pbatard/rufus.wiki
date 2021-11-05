@@ -451,6 +451,18 @@ Once you have set ''Target system'' to the type of system used by the PC you are
 
 Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
 
+== I created an extended installation media to bypass TPM 2.0, but it still says my PC doesn't support Windows 11! ==
+
+That's because you are trying to perform an '''upgrade''' instead of booting the media to perform a clean installation of Windows.
+
+Rufus is designed to create '''bootable''' media and you shouldn't really use Rufus if what you actually want to do is perform an upgrade of Windows by running the <code>setup.exe</code> from the ISO. Unless you are '''actually''' booting from the media you created, the TPM and Secure Boot bypassed applied by Rufus will not work, because they are not designed for anything else but to bypass the Windows 11 installation restrictions '''that are applied when actually booting the media'''.
+
+So you have two choices:
+* Actually boot from the USB media created by Rufus and perform a clean installation of Windows (not an upgrade)
+* Create the <code>AllowUpgradesWithUnsupportedTPMOrCPU</code> registry key as documented [https://support.microsoft.com/en-us/windows/ways-to-install-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e here] if you want to perform an upgrade.
+
+But again, it needs to be stressed out that, if all you want is run <code>setup.exe</code> from the ISO, you should just mount the ISO in Windows, by right clicking on it, and you should not use Rufus, as the purpose of Rufus is to create media that you are actually going to '''boot'' from, and therefore, all the advanced feature Rufus provides will not apply unless you reset your PC and boot from that media.
+
 == ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
 
 If you are looking at this entry, it's because you got a screen similar to this one:
