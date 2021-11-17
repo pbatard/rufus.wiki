@@ -274,7 +274,7 @@ The way to validate that your image is genuine and not corrupted is very easy:
 
 # Open your Windows ISO in Rufus and click the <code>(✓)</code> button that you can see in the UI right beside the <code>SELECT</code> button
 # This will compute the MD5, SHA-1 and SHA-256 checksums (Note: Because of the nature of checksumming operations, if you have a CPU with 4 cores or more, it does '''not''' take longer for Rufus to compute 3 checksums in parallel as it would take it to compute one, which is why there is no real cost associated with computing 3 instead of one). The one you are interested in is the SHA-1, so copy it
-# Go to https://msdn.rg-adguard.net/public.php and enter the SHA-1 you just copied (e.g. <code>bee211937f3ed11606590b541b2f5b97237ac09d</code>) into the search box, and click the search button
+# Go to https://sha1.rg-adguard.net and enter the SHA-1 you just copied (e.g. <code>bee211937f3ed11606590b541b2f5b97237ac09d</code>) into the search box, and click the search button
 # If you do get a result (For the SHA-1 above, that would be <code>Windows 10 (consumer edition), version 1809 (Updated Sept 2018) (x64) - DVD (English)</code>), then it means that your ISO is a genuine retail Microsoft ISO, and that it has not been altered in any way.
 # If, on the other hand, you do not get any result, then it means that the ISO you are trying to use is either corrupted, or has been altered (maliciously or not), and it is not a genuine Microsoft retail ISO. You should, therefore, try to steer away from using it, and instead try to locate a genuine ISO.
 
