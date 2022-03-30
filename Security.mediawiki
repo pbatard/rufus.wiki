@@ -36,7 +36,7 @@ Another exception is the version of Rufus published in the Microsoft App Store, 
 
 Rufus uses <code>git</code> as its Version Control System.
 
-While this makes it convenient for anybody to access and verify the source (through the [https://github.com/pbatard/rufus github project]) it also makes it next to impossible for a malicious developer to try to insert a nefarious code change without being detected, as, through its use of hashes, <code>git</code> has an inherent built in security mechanism that prevents anyone from replacing old code without being noticed.
+While this makes it convenient for anybody to access and verify the source (through the [https://github.com/pbatard/rufus GitHub project]) it also makes it next to impossible for a malicious developer to try to insert a nefarious code change without being detected, as, through its use of hashes, <code>git</code> has an inherent built in security mechanism that prevents anyone from replacing old code without being noticed.
 
 This means that, even if the main Rufus developer's machine were to be compromised, it still wouldn't be possible from someone to add something malicious to the existing code, without being detected.
 
@@ -58,7 +58,7 @@ When it comes to ensuring that the application code it up to the highest securit
 
 During development, we also try to keep up to date with new threats that might be relevant for Rufus, by keeping alert to Windows applications vulnerability reports.
 
-For instance, when it was recently exposed that there could exist a vulnerability with using the default Windows mechanisms of loading of DLLs, if a user had been tricked to previously download a malicious DLL into their general download folder, we took the steps of adding explicit code in Rufus to alleviate that risk. 
+An example of this is when it was exposed that there could exist a vulnerability with using the default Windows mechanisms of loading of DLLs. If a user had been tricked to previously download a malicious DLL into their general download folder, we took the steps of adding explicit code in Rufus to alleviate that risk. 
 
 Of course, we apply the same alertness and proactive approach with regards to the Rufus web server, and will continue to do so for any threats that we deem relevant.
 
@@ -80,7 +80,7 @@ For instance, if you take the signed <code>rufus-3.15.exe</code> we publish, rem
 
 This means that you can be '''absolutely''' certain that the executable you got was built from the exact source we publish, with no possibility that "hidden" code was added behind the scenes into what was then signed and uploaded. In other words, Rufus is [https://en.wikipedia.org/wiki/WYSIWYG WYSIWYG]: What you see (from the public source) is what you get. No more. No less.
 
-And this also means that, should you hear any dramatic report of Rufus allegedly containing malware, trojans or conducting spurious actions behind the scenes, you can simply ask whoever is reporting it: ''"Where are those alleged malicious actions supposed to happen in the code? Considering that there exists '''irrefutable proof''' that the executable you analysed was produced directly from the '''public''' GitHub code, you should be able to pinpoint in said code whatever you think is malicious, as it simply cannot have come from anything else but the code found on GitHub... If, however, you cannot do that, then it can only mean that your analysis is incorrect"''.
+And this also means that, should you hear any dramatic report of Rufus allegedly containing malware or trojans, or conducting spurious actions behind the scenes, you can simply ask whoever is reporting it: ''"Where are those alleged malicious actions supposed to happen in the code? Considering that there exists '''irrefutable proof''' that the executable you analysed was produced directly from the '''public''' GitHub code, you should be able to pinpoint in said code whatever you think is malicious, as it simply cannot have come from anything else but the code found on GitHub... If, however, you cannot do that, then it can only mean that your analysis is incorrect"''.
 
 == Update signature ==
 
@@ -91,7 +91,7 @@ As such, to prevent the possibility of someone having compromised the download s
 # Validate that the download has a digital signature and that it is valid
 # Check that the name for the digital signature is one that we expect (since it would be very difficult for someone to fake our identity for digital signatures, without being detected by the certification authority).
 
-This, we believe, ensures that, no matter what happens, users can not be tricked into running a false update, that could compromise their system.
+We believe this ensures that no matter what happens, users cannot be tricked into running a false update that could compromise their system.
 
 == Overall download signature verification ==
 
@@ -119,13 +119,13 @@ We do understand that such restrictive behaviour is somewhat different from what
 
 == GDPR ==
 
-Since we are getting asked about this as well, you should know that, because the update check is opt-in, and the information about the data we may collect is made accessible in very clear terms '''before''' the user makes his or her choice, we are fully compliant with GDPR (which mandates the full disclosure of the data, as well as a clear opt-in mechanism).
+Because the update check is opt-in, and the information about the data we may collect is made accessible in very clear terms '''before''' the user makes his or her choice, we are fully compliant with GDPR (which mandates the full disclosure of the data, as well as a clear opt-in mechanism).
 
-As a matter of fact, because Rufus has always relied on the principle that governs the introduction of the GDPR, such as ensuring that users have full control over the data they want or don't want to disclose, we have been compliant with GDPR long before it came about, from the very first day we added the update check.
+Additionally, because Rufus has always relied on the principle that governs the introduction of the GDPR, such as ensuring that users have full control over the data they want or don't want to disclose, we have been compliant with GDPR long before it came about, from the very first day we added the update check.
 
 Finally, it needs to be stressed out that we don't collect or share any information that can be used to identify or track users across the web site, such as user names or e-mail addresses.
 
-And in case you are wondering about the ads that may appear on the official web site, please know that we have disabled any non GDPR compliant tracking from Google AdSense (in effect making all of the ads from our site "non-targeted"), as allowed by Google.
+And in case you are wondering about the ads that may appear on the official web site, please know that, as allowed by Google, we have disabled tracking from Google AdSense that is not GDPR compliant (in effect making all of the ads from our site "non-targeted").
 
 = Mitigated risks =
 
@@ -135,20 +135,20 @@ In a somewhat unfortunate design choice, the Syslinux developers decided to comp
 
 All of this means that, in some circumstances, Rufus needs to request a download for a GRUB or Syslinux file from our download servers.
 
-We identified this as a potentially major security risk, as, if unmitigated, this could lead to very serious compromise of important boot files. For instance, let's consider that a user wants to create a bootable USB with the latest version of [https://tails.boum.org/ tails], and that a government agency, which we will hereby call the ''.A.S.N'', is looking for ways to compromise that user's bootable drive. Even if the user took all precautions to validate that the version they obtained of the tails ISO was untouched, they would still run in the following scenario, if Rufus didn't have any provisions against it:
+We identified this as a potentially major security risk, as, if unmitigated, this could lead to very serious compromise of important boot files. For instance, let's consider that a user wants to create a bootable USB with the latest version of [https://tails.boum.org/ Tails], and that a government agency, which we will hereby call the ''.A.S.N'', is looking for ways to compromise that user's bootable drive. Even if the user took all precautions to validate that the version they obtained of the Tails ISO was untouched, they would still run in the following scenario, if Rufus didn't have any provisions against it:
 
-# User launches Rufus and selected the tails ISO then clicks ''Start''.
+# User launches Rufus, selects the Tails ISO, and clicks ''Start''.
 # Rufus alerts the user that it needs to download 2 Syslinux components from its server. These are low level components that are executed very early during the boot process (but only in BIOS/Legacy mode - in UEFI mode, these are not being used at all).
 # User accepts the download.
 # The ''.A.S.N'', which monitors traffic to the Rufus download server, detects the request and injects its own version of the files instead of the ones from the servers.
 # Rufus completes the bootable drive creation, using the malicious files.
-# User boots tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which is then used to install a trojan, or take action to try to disclose the real identify of the tails user to the ''.A.S.N'', if they visit a site such as Wikileaks, etc.
+# User boots Tails in BIOS/Legacy mode, and the malicious contents gets executed during first stage boot, which is then used to install a trojan, or take action to try to disclose the real identify of the Tails user to the ''.A.S.N'', if they visit a site such as Wikileaks, etc.
 
-Of course, this is a less than ideal situation, and, starting with Rufus 2.10, we have added a way to mitigate these concerns.
+Of course, this is a less than ideal situation; starting with Rufus 2.10, we have added a way to mitigate these concerns.
 
 == Hash DB table mitigation ==
 
-As mentioned above, with Rufus 2.10 and later, downloaded content is validated through the use of a [https://github.com/pbatard/rufus/blob/master/src/db.h database], which is embedded in Rufus, and which includes the SHA-256 hashes for all the downloadable files that resided on the server at the time of the release (and because the executable is digitally signed, it is impossible for someone to alter the DB content without being detected). So, for instance, if you are creating a bootable USB from a tails 2.4 ISO, which happens to use the release version of Syslinux 6.03 (the files for which are currently available on the server), you'll see something like this in the log:
+As mentioned above, with Rufus 2.10 and later, downloaded content is validated through the use of a [https://github.com/pbatard/rufus/blob/master/src/db.h database], which is embedded in Rufus, and which includes the SHA-256 hashes for all the downloadable files that resided on the server at the time of the release (and because the executable is digitally signed, it is impossible for someone to alter the DB content without being detected). For example, if you are creating a bootable USB from a Tails 2.4 ISO, which happens to use the release version of Syslinux 6.03 (the files for which are currently available on the server), you'll see something like this in the log:
 <pre>
 Using existing './rufus_files/syslinux-6.03/20150819/ldlinux.sys' ✓
 Using existing './rufus_files/syslinux-6.03/20150819/ldlinux.bss' ✓
