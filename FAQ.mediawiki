@@ -44,6 +44,24 @@ Well, there's no good way to answer that question without sounding like a condes
 
 Of course, with all this being said, remember that Rufus is 100% Open Source. So if you really want a feature, you can try to find a sympathetic programmer (or even better, develop your own programming skills) to modify the code and then submit a patch for review.
 
+== Why don't you provide the SHA-256 for the Rufus binary? ==
+
+If you're downloading Linux binaries, you might be used to trying to validate your download by comparing its SHA-256 with the version published by the developer, to ensure that your download has not been corrupted or tampered with. So you might be looking towards doing the same for Rufus.
+
+However, you should be aware that, because Rufus is digitally signed with a Windows Authenticode digital signature, this manual step is entirely superfluous because, one of the rare advantages of Windows compared to Linux is that it has a well established system for validating digitally signed executables every time you are launching them.
+
+This means that, whenever you launch Rufus, Windows automatically computes its SHA-256 and as part of the digital signature validation process, verifies that this SHA-256 matches with the one from the application that the original developer signed.
+
+As such, the SHA-256 is automatically verified for you, by Windows, and it is therefore unnecessary to provide an SHA-256 to perform the same operation as what Windows automatically does.
+
+The one thing you may want to verify however, is that the ''User Account Control'' prompt when launching Rufus says:
+
+- ''Verified publisher: Akeo Consulting''
+
+As it is of course possible for somebody else to create a non-official version of Rufus and sign it themselves under a different publisher name (but of course, the nice thing about digital signatures is that if they do that in order to create a malicious version of Rufus, the person behind it can easily be tracked, and their signature revoked to immediately prevent users from launching this malicious version).
+
+Now, if you still think you would ''really'' like to validate the SHA-256 of the executable yourself, know that, since all of the binaries we publish are built from the automated (and public) GitHub Actions system, rather than on our own development machine, you can still do that, as we do produce the SHA-256 as part of the build process. You will however need to strip the digital signature first (and possibly zero-out the PE Checksum) before computing the SHA-256 on your end for comparison, as explained on our [[Security]] page (which I strongly invite you to read if you are worried about validating that an application is not malicious before running it).
+
 == How many people use Rufus? ==
 
 As of 2018.01.01, Rufus gets downloaded between 1 to 3 million times each month (!).
