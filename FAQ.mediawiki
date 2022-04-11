@@ -44,7 +44,7 @@ Well, there's no good way to answer that question without sounding like a condes
 
 Of course, with all this being said, remember that Rufus is 100% Open Source. So if you really want a feature, you can try to find a sympathetic programmer (or even better, develop your own programming skills) to modify the code and then submit a patch for review.
 
-== Why don't you provide the SHA-256 for the Rufus binary? ==
+== Why don't you provide an SHA-256 for the Rufus binary? ==
 
 If you're downloading Linux binaries, you might be used to trying to validate your download by comparing its SHA-256 with the version published by the developer, to ensure that your download has not been corrupted or tampered with. So you might be looking towards doing the same for Rufus.
 
