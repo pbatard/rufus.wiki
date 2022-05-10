@@ -586,7 +586,7 @@ Finally, remember that Rufus does provide some tooltips when you mouse over the 
 
 Formatting a drive, and even more so altering its boot record, '''is''' a privileged operation by nature.<br />
 If unprivileged users had the ability to perform it, then the first malicious application ran as a non-elevated user could do all sorts of nasty things. It doesn't matter whether the drive is a USB flash drive or a system disk, the same restrictions apply.<br />
-As such, you '''must''' have the right to run applications with elevated privileges (i.e. Administrator rights) if you run Rufus, and '''no''', it is not possible to create a version of Rufus that doesn't require elevation / can run as a non-administrative user.
+As such, you '''must''' have the right to run applications with elevated privileges (i.e. Administrator rights) if you run Rufus, and '''no''', it is not possible to create a version of Rufus that doesn't require elevation / can be run as a non-administrative user.
 
 == Why doesn't Rufus list external HDDs by default? ==
 
