@@ -762,6 +762,14 @@ Therefore, you can safely disable Secure Boot, as Rufus advertises, and then re-
 
 Also, chances are that, '''if you have a recent enough computer''', it may already include a native UEFI NTFS driver in which case you don't need to disable Secure Boot at all, as you can simply boot from the first partition of the USB, where the original Microsoft UEFI bootloader resides.
 
+==== Windows Insider builds (NOT SUPPORTED) ====
+
+Please don't ask for support if you are experiencing an issue when running Rufus on a Windows Insider build (such as Windows 10 Insider or Windows 11 Insider).
+
+Microsoft often introduces '''breaking''' features in Insider builds that don't get carried out in the actual release, and it is actually counter productive, as well as a massive waste of time, to try to figure out the various ways in which '''EXPERIMENTAL WINDOWS BUILDS''' may break applications.
+
+As such, if you want to receive support, I will ask you to please make sure that you run Rufus on an actual release version of Windows and not on an Insider build.
+
 ==== Windows XP, Windows Vista, Windows 7 (NO LONGER SUPPORTED) ====
 
 Please don't ask for support regarding Windows XP, Windows Vista or Windows 7 installations, or even regarding running Rufus on these platforms. Because they have been retired by Microsoft, and supporting Windows 10 and Windows 11 already takes more than enough of my time, ''' I simply don't have the scope to support these versions of Windows any longer'''.
