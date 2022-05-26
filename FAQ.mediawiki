@@ -200,7 +200,7 @@ It simply means that your media is '''not''' suited to run Windows To Go. You wi
 
 That is because, creating a Windows To Go drive means the creation of a lot of random small files (as opposed to creating a Windows installation drive, where one mostly need to copy a large sequential file and a relatively low number of small files), and, whereas a flash drive might report very good write speed, that high write speed might only apply to sequential access and not random file access, which the WIM extraction that is applied when creating a Windows To Go drive, relies on.
 
-As a result, even if you have a drive that can allegedly sustain 100 MB/s '''sequential''' write speeds, the effective maximum write speed the same drive can achieve for writing the kind of small files needed during the creation of a Windows To Go drive could be much much lower, especially with non SSD-based consumer flash drives.
+As a result, even if you have a drive that can allegedly sustain 100 MB/s '''sequential''' write speeds, the effective maximum write speed the same drive can achieve for writing the kind of small files needed during the creation of a Windows To Go drive could be much much lower, especially with non SSD-based consumer flash drives. And that speed reflects the speed at which Windows will be able to run from the same drive, since it too will need to read and write lots of small non sequential files at a high enough speed.
 
 A decent rule of thumb is as follows: ''If your Windows To Go creation process takes more than 25 minutes, then it means that the media you are trying to use is ill-suited to actually run Windows''. There is no workaround, besides using a media with faster random I/O speed.
 
