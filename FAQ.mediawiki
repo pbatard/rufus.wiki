@@ -742,24 +742,6 @@ This being said, here are a few items that may be helpful to you with that respe
 
 === Windows ===
 
-==== Windows 11 and Secure Boot ====
-
-Please note that, while we are currently working on making Rufus (or more specifically UEFI:NTFS) compatible with Secure Boot, and while you may have heard that one of Windows 11's requirements is that Secure Boot should be enabled, '''it is perfectly possible to install Windows 11 with Rufus, while satisfying its Secure Boot requirement, since Secure Boot only actually needs to be enabled AFTER the first reboot'''.
-
-In other words, when installing Windows 11, you can '''TEMPORARILY''' disable Secure Boot for the first boot, and then re-enable it on reboot, after Windows setup has copied the initial files because, despite what you may think, Windows does not require Secure Boot to be enabled when it's for booting the USB media.
-
-That's because a typically the Windows install process is as follows:
-
-# System boots USB media into the Windows preliminary/initial file copy installer '''<nowiki>[</nowiki>NO SECURE BOOT REQUIRED<nowiki>]</nowiki>'''<br/>This basically applies a generic unconfigured Windows image, taken from for the installation media, onto a target disk/partition selected by the user.
-# Once this initial file copy has been carried out, the system reboots and boots into the actual installation and configuration process on the target disk '''<nowiki>[</nowiki>YOU SHOULD RE-ENABLE SECURE BOOT HERE<nowiki>]</nowiki>'''
-# The formal Windows installer then proceeds to the actual Windows installation in a Secure Boot enabled environment.
-
-Thus, it makes little difference whether Secure Boot was enabled or disable for the initial USB boot, because the system will have rebooted in between, and it's only from that second boot that the Secure Boot status becomes relevant.
-
-Therefore, you can safely disable Secure Boot, as Rufus advertises, and then re-enable it later on.
-
-Also, chances are that, '''if you have a recent enough computer''', it may already include a native UEFI NTFS driver in which case you don't need to disable Secure Boot at all, as you can simply boot from the first partition of the USB, where the original Microsoft UEFI bootloader resides.
-
 ==== Windows Insider builds (NOT SUPPORTED) ====
 
 Please don't ask for support if you are experiencing an issue when running Rufus on a Windows Insider build (such as Windows 10 Insider or Windows 11 Insider).
