@@ -414,7 +414,7 @@ Second, just like with 21H2, what the option to bypass the need for a Microsoft 
 
 That last part is very important, because, regardless of whether you use (regular) 21H2 or (bypassed) 22H2, you will only be offered the ability to create a local account if you make sure that your network is unplugged on the account creation page. As long as the Windows installer does have network connectivity, it will default to using a Microsoft online account, regardless of whether the bypass is in use, so you do need to make sure that the network is inaccessible then.
 
-== Help, I no longer see the option to bypass TPM/Secure Boott with Windows 11! ==
+== Help, I no longer see the option to bypass TPM/Secure Boot with Windows 11! ==
 
 These options have been '''moved''' to a new dialog that you will see after you press the START button. Please press the START button and you find what you're looking for.
 
