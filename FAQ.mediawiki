@@ -414,6 +414,10 @@ Second, just like with 21H2, what the option to bypass the need for a Microsoft 
 
 That last part is very important, because, regardless of whether you use (regular) 21H2 or (bypassed) 22H2, you will only be offered the ability to create a local account if you make sure that your network is unplugged on the account creation page. As long as the Windows installer does have network connectivity, it will default to using a Microsoft online account, regardless of whether the bypass is in use, so you do need to make sure that the network is inaccessible then.
 
+== Help, I no longer see the option to bypass TPM/Secure Boott with Windows 11! ==
+
+These options have been '''moved''' to a new dialog that you will see after you press the START button. Please press the START button.
+
 == Help, I formatted the wrong drive by mistake! How do I recover it? ==
 
 First of all, even if it may sound harsh, I can only hope that this mishap will help teach you a good lesson about maybe paying a bit more attention to the prompts applications such as Rufus do display, to make sure you don't format the wrong drive by mistake. Especially, Rufus ''explicitly'' lists the name of the device/partition it is going to format, with a big '''WARNING''' message, to help you confirm that this is really the one you want to erase. Therefore, if you didn't pay enough attention to the dialog that was telling you precisely which device was about to be erased, or weren't able to recognize that device from one you didn't want to erase, the fault is entirely with you, and you shouldn't be asking others to help you clean your mess. Rufus does what it can to ensure that you don't format an important drive by mistake (by never listing internal drives, or not listing USB HDDs by default), but there's only so much it can do to prevent you from erasing the wrong drive.
