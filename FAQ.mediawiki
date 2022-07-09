@@ -540,7 +540,7 @@ The reason for that is, every single release of Rufus, one of the various Antivi
 
 This means that, if you want me to pay heed to your report that Rufus contains malware, I'm gonna ask you to forward an actual e-mail from a '''human person''' working for your security solution, that confirms that this is not another false positive and that provides actual technical details about the malware. If not, I will just point you to this and ignore your report.
 
-You may also want to read [[Security|this]].
+You may also want to read [[Security|this]] and especially [[Security#Tamperproof_signed_executable|this part]], which formally demonstrates how it is impossible for me to add any behaviour to the release version of Rufus that isn't present in the public source code (therefore, anyone who think they uncovered malicious behaviour from Rufus should easily be able to point to that behaviour in the source code, since, again, it can be '''formally demonstrated''' that every single thing the published executable does can only have come from the public source).
 
 == Why does Rufus need to delete all partitions/volumes when creating a drive? ==
 
