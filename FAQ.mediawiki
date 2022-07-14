@@ -416,7 +416,7 @@ That last part is very important, because, regardless of whether you use (regula
 
 == Help, I no longer see the option to bypass TPM/Secure Boot with Windows 11! ==
 
-These options have been '''moved''' to a new dialog that you will see after you press the START button. Please press the START button and you find what you're looking for.
+These options have been '''moved''' to a new dialog that you will see after you press the START button. Please press the START button and you will find what you're looking for.
 
 == Help, I formatted the wrong drive by mistake! How do I recover it? ==
 
