@@ -64,9 +64,9 @@ Now, if you still think you would ''really'' like to validate the SHA-256 of the
 
 == How many people use Rufus? ==
 
-As of 2018.01.01, Rufus gets downloaded between 1 to 3 million times each month (!).
+As of 2022, Rufus gets downloaded around 2 million times each month (!).
 
-All in all, I estimate that, ever since Rufus was first released in 2012, it has been used by more than 100 million people, and counting...
+All in all, I estimate that, ever since Rufus was first released in 2012, it has been used by more than 200 million people, and counting...
 
 = Existing Features =
 
