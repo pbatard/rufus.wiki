@@ -168,11 +168,11 @@ Finally, as the web page gets updated with new content, the translation may need
 
 If you want to edit an existing homepage translation:
 * Download and install the latest version of [https://poedit.net/download Poedit].
-* Navigate to [https://rufus-web.akeo.ie] and select the language you want to edit in the menu (even if the page was already displayed in the language you want). The URL will change to something like <tt>https://rufus-web.akeo.ie/?locale=xy_XY</tt>
-* Remember the <tt>xy</tt> part and now navigate to [https://rufus-web.akeo.ie/locale/]. You will see a bunch of directories, including an <tt>xy</tt> one.
-* Now navigate down to this directory until you find the files <tt>index.po</tt> and <tt>index.mo</tt>. Download both these files to your computer.
+* Navigate to [https://rufus.ie] and select the language you want to edit in the menu (even if the page was already displayed in the language you want). The URL will change to something like <tt>https://rufus.ie/xy</tt>
+* Remember the <tt>xy</tt> part and now navigate to [https://github.com/pbatard/rufus-web/tree/gh-pages/locale]. You will see a bunch of directories, including an <tt>xy/LC_MESSAGES</tt> one.
+* Click on the link above to access <tt>index.po</tt> and <tt>index.mo</tt>. Download both these files to your computer.
 * Launch Poedit, select ''Edit a Translation'' and open the <tt>index.po</tt> file you just downloaded (or if you set Poedit to automatically open <tt>.po</tt> files, double click on it).
 * It's also usually a good idea to reapply the current <tt>.pot</tt> at this stage by:
-** Downloading the very latest [https://rufus-web.akeo.ie/locale/index.pot index.pot] (just click this link and select ''Save As'' in your browser
+** Downloading the very latest [https://raw.githubusercontent.com/pbatard/rufus-web/gh-pages/locale/index.pot index.pot] (just click this link and select ''Save As'' in your browser
 ** Going to ''Catalog'' &rarr; ''Update from POT file'' and select the <tt>index.pot</tt> you just saved
 * Edit the translation and save it, then <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">send me</a> '''both''' the updated <tt>index.po</tt> and <tt>index.mo</tt>.
