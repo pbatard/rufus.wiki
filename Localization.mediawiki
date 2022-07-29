@@ -148,7 +148,7 @@ If you go through all of the above, then you should have all the important featu
 To translate the Rufus Homepage ([https://rufus.ie]):
 * '''Before''' you begin, please send an <a href="mailto:pete@akeo.ie?subject=Rufus Homepage translation">e-mail</a> indicating the language you are interested in translating so that I can tell you if somebody else already volunteered a translation for the same language. I'd rather not have you waste your time if somebody else is already working on it.
 * Download and install the latest version of [https://poedit.net/download Poedit].
-* Download the Rufus Homepage POT file [https://rufus-web.akeo.ie/locale/index.pot index.pot].
+* Download the Rufus Homepage POT file [https://github.com/pbatard/rufus-web/tree/gh-pages/locale/index.pot index.pot].
 * Launch Poedit.
 * Click on the button: ''Create new translation &mdash; Take an existing PO file or POT template and create a new translation from it.''.
 * When prompted, select the <tt>index.pot</tt> you just downloaded.
@@ -162,7 +162,7 @@ Please make sure you pay attention to the "Notes for translators" as they may pr
 
 Once you have provided me with a translation, and I have applied it to the site, it is always a '''good idea''' to copy/paste the whole content of the translated webpage into a text editor (Word, etc.) and use the spell check to check for typos. Also note that one the translation has been applied, you will always find the most up to date copy of your <tt>index.po</tt> and <tt>index.mo</tt> in the [https://github.com/pbatard/rufus-web/tree/gh-pages/locale] directory from the site. For instance, the <tt>index.po</tt> for French can be found under [https://github.com/pbatard/rufus-web/tree/gh-pages/locale/fr/LC_MESSAGES/].
 
-Finally, as the web page gets updated with new content, the translation may need to be updated as well. This is very easy to do however:  Just open the latest <tt>index.po</tt>, then download the current <tt>[https://rufus-web.akeo.ie/locale/index.pot index.pot]</tt> and then go to ''Catalog'' &rarr; ''Update from POT file'' and select the updated <tt>index.pot</tt>. Poedit will then let you know the strings that need to be edited. I will of course alert you when an update may be required.
+Finally, as the web page gets updated with new content, the translation may need to be updated as well. This is very easy to do however:  Just open the latest <tt>index.po</tt>, then download the current <tt>[https://github.com/pbatard/rufus-web/tree/gh-pages/locale/index.pot index.pot]</tt> and then go to ''Catalog'' &rarr; ''Update from POT file'' and select the updated <tt>index.pot</tt>. Poedit will then let you know the strings that need to be edited. I will of course alert you when an update may be required.
 
 === Editing an existing homepage translation ===
 
