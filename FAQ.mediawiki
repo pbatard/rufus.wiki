@@ -202,7 +202,7 @@ That is because, creating a Windows To Go drive means the creation of a lot of r
 
 As a result, even if you have a drive that can allegedly sustain 100 MB/s '''sequential''' write speeds, the effective maximum write speed the same drive can achieve for writing the kind of small files needed during the creation of a Windows To Go drive could be much much lower, especially with non SSD-based consumer flash drives. And that speed reflects the speed at which Windows will be able to run from the same drive, since it too will need to read and write lots of small non sequential files at a high enough speed.
 
-A decent rule of thumb is as follows: ''If your Windows To Go creation process takes more than 25 minutes, then it means that the media you are trying to use is ill-suited to actually run Windows''. There is no workaround, besides using a media with faster random I/O speed.
+A decent rule of thumb is as follows: ''If your Windows To Go creation process takes more than 20 minutes, then it means that the media you are trying to use is ill-suited to actually run Windows''. There is no workaround, besides using a media with faster random I/O speed.
 
 The one thing we know of that '''may''' help speed up the creation of a Windows To Go drive, is to temporarily disable your Anti Virus. But you shouldn't expect a dramatic speed improvement out of it when the underlying issue is that your drive's effective random write speed is way too low to run Windows in the first place.
 
