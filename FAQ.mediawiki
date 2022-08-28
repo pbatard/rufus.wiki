@@ -724,6 +724,14 @@ This means that there is very little Rufus can do, as Rufus does rely on Windows
 
 If you are reporting an issue with this error then, unless you have actually tested that Windows was able to format your drive using the same file system as the one you selected in Rufus, whereas Rufus failed, I will simply point you to this FAQ entry, as there is not much I can do about Windows' native incompatibilities.
 
+== Device Number for device XYZ is too big - ignoring device ==
+
+You may see this specific error in Rufus' log if there are more than 64 drives (either physical '''or virtual''') currently mounted on your system as Rufus intentionally limits the range of drive it may be able to access so that an application error cannot result in a wrong drive being overwritten by mistake.
+
+This is usually not an issue, as very few people use systems where they need more than 64 drives. However, it is possible to run into this issue when using the XBox PC Game application because it may create lots of hidden Virtual Drives in the background without unmounting them (see [https://github.com/pbatard/rufus/issues/2029#issuecomment-1229221974 this entry for detaiils]. It is also possible that other applications may create a large amount of Virtual Drives thus resulting in this issue.
+
+If you are seeing this error, you may try to reboot your computer or temporarily stop services that are creating Virtual Drives to see if that helps.
+
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
 Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO types Rufus doesn't support are very custom and not used very much.
