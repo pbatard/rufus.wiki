@@ -384,6 +384,16 @@ Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4
 Alternatively, you can simply hit [[FAQ#wiki-Power_keysCheat_modes|Alt-F]].<br />
 Note however that formatting non-flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
+If your drive is still not detected, the log (which can be accessed by clicking the small 'Log' button left of 'START' or by pressing <Ctrl>-<L> may have more information.
+
+=== Device Number for device XYZ is too big - ignoring device ===
+
+You may see this specific error in Rufus' log if there are more than 64 drives (either physical '''or virtual''') currently mounted on your system as Rufus intentionally limits the range of drive it may be able to access so that an application error cannot result in a wrong drive being overwritten by mistake.
+
+This is usually not an issue, as very few people use systems where they need more than 64 drives. However, it is possible to run into this issue when using the XBox PC Game application because it may create lots of hidden Virtual Drives in the background without unmounting them (see [https://github.com/pbatard/rufus/issues/2029#issuecomment-1229221974 this entry for detaiils]. It is also possible that other applications may create a large amount of Virtual Drives thus resulting in this issue.
+
+If you are seeing this error, you may try to reboot your computer or temporarily stop services that are creating Virtual Drives to see if that helps.
+
 == Help, how do I restore my USB to how it was before I created a bootable drive? ==
 
 So, you created a bootable drive, possibly with a DD image, and now Windows no longer seems to see it, or it reports that its capacity is much smaller than it actually is, or it has some weird extra partitions that you don't want. And now you want to "restore" it to a state where you could just use it to copy files, with Windows recognizing the drive and letting you use its full capacity.
@@ -723,14 +733,6 @@ You should usually be able to confirm this by attempting to format your drive, u
 This means that there is very little Rufus can do, as Rufus does rely on Windows' native services to format a device, and therefore, if Windows itself cannot format your device, neither will Rufus.
 
 If you are reporting an issue with this error then, unless you have actually tested that Windows was able to format your drive using the same file system as the one you selected in Rufus, whereas Rufus failed, I will simply point you to this FAQ entry, as there is not much I can do about Windows' native incompatibilities.
-
-== Device Number for device XYZ is too big - ignoring device ==
-
-You may see this specific error in Rufus' log if there are more than 64 drives (either physical '''or virtual''') currently mounted on your system as Rufus intentionally limits the range of drive it may be able to access so that an application error cannot result in a wrong drive being overwritten by mistake.
-
-This is usually not an issue, as very few people use systems where they need more than 64 drives. However, it is possible to run into this issue when using the XBox PC Game application because it may create lots of hidden Virtual Drives in the background without unmounting them (see [https://github.com/pbatard/rufus/issues/2029#issuecomment-1229221974 this entry for detaiils]. It is also possible that other applications may create a large amount of Virtual Drives thus resulting in this issue.
-
-If you are seeing this error, you may try to reboot your computer or temporarily stop services that are creating Virtual Drives to see if that helps.
 
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
