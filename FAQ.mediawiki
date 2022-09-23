@@ -390,7 +390,7 @@ If your drive is still not detected, the log (which can be accessed by clicking 
 
 You may see this specific error in Rufus' log if there are more than 64 drives (either physical '''or virtual''') currently mounted on your system as Rufus intentionally limits the range of drive it may be able to access so that an application error cannot result in a wrong drive being overwritten by mistake.
 
-This is usually not an issue, as very few people use systems where they need more than 64 drives. However, it is possible to run into this issue when using the XBox PC Game application because it may create lots of hidden Virtual Drives in the background without unmounting them (see [https://github.com/pbatard/rufus/issues/2029#issuecomment-1229221974 this entry for detaiils]. It is also possible that other applications may create a large amount of Virtual Drives thus resulting in this issue.
+This is usually not an issue, as very few people use systems where they need more than 64 drives. However, it is possible to run into this issue when using the XBox PC Game application because it may create lots of hidden Virtual Drives in the background without unmounting them (see [https://github.com/pbatard/rufus/issues/2029#issuecomment-1229221974 this entry for details]). It is also possible that other applications may create a large amount of Virtual Drives thus resulting in this issue.
 
 If you are seeing this error, you may try to reboot your computer or temporarily stop services that are creating Virtual Drives to see if that helps.
 
