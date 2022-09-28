@@ -1018,4 +1018,5 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [https://www.sophos.com/en-us/products/intercept-x.aspx Sophos Intercept-X] (Starting to get the trend yet? In short: '''Don't''' use Sophos)
 * [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan] and some other versions of Trend Anti Virus.
 * [http://www.uwe-sieber.de/usbdlm_e.html USB Drive Letter Manager] (USBLDM)
+* [https://safelyremove.com/index.htm USB Safely Remove]
 * [https://technet.microsoft.com/en-us/library/ff356869.aspx Windows' ReadyBoost] (if enabled on the drive you are trying to format)
