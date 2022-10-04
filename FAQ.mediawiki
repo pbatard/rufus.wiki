@@ -418,7 +418,7 @@ That last part is very important, because, regardless of whether you use (regula
 
 These options have been '''moved''' to a new dialog that you will see after you press the START button. Please press the START button and you will find what you're looking for.
 
-And, as what the case with previous versions of Rufus, you '''MUST''' run Rufus on Windows 8 or later to be offered the bypass options, as these will not be proposed if you run Rufus on Windows 7 (but then again, you should know that [[FAQ#Windows_XP_Windows_Vista_Windows_7_NO_LONGER_SUPPORTED|I've stopped supporting anything that has to do with Windows 7 in Rufus a long time ago anyway]]...)
+Also, as what the case with previous versions of Rufus, you '''MUST''' run Rufus on Windows 8 or later to be offered the bypass options, as these are not proposed to you if you run Rufus on Windows 7 (but then again, you should know that [[FAQ#Windows_XP_Windows_Vista_Windows_7_NO_LONGER_SUPPORTED|I've stopped supporting anything that has to do with Windows 7 in Rufus a long time ago anyway]]...)
 
 == Help, I formatted the wrong drive by mistake! How do I recover it? ==
 
