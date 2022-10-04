@@ -361,18 +361,6 @@ If I were to list internal drives, I'm pretty sure I would immediately start to 
 
 My priority with Rufus is and remains to avoid any possibility of data loss, even if minimal. As such, if you want to format internal drives, I will respectfully ask that you use another method.
 
-== Do you plan to remove other Windows 11 installation restrictions? ==
-
-'''No'''
-
-Rufus 3.17 and later allow you to install Windows 11 on platforms that don't meet the [https://www.microsoft.com/en-us/windows/windows-11-specifications Microsoft requirements] of having TPM 2.0 and Secure Boot, by adding the <code>BypassTPMCheck</code> and <code>BypassSecureBootCheck</code> registry keys to the <code>HKEY_LOCAL_MACHINE\SYSTEM\Setup\LabConfig</code> registry section of the boot image.
-
-However, whereas it is also possible to bypass the 4 GB minimum RAM requirement and 64 GB minimum disk requirement (and possibly other requirements) using the <code>BypassRAMCheck</code> and <code>BypassStorageCheck</code> keys, we are '''not''' planning to add those to Rufus, as we mostly agree with Microsoft on the other requirements, and consider that, if we made them easy to bypass in Rufus, users would likely run into unresolvable issues, such as low performance, crashes, or inability to install updates.
-
-Oh, and whereas some people (on user forums) have suggested the existence of a <code>BypassCPUCheck</code> key, we have seen '''ABSOLUTELY NO CONCRETE EVIDENCE''' that this key actually exists or does anything.
-
-Thus, rather than facilitate the installation of Windows 11 on platforms where users are likely to experience problems, we will kindly ask that people, who think they have a valid reason to want to bypass these restrictions, use the usual trick of pressing <code>Shift</code>-<code>F10</code> during Windows setup to open a commandline prompt, and then use <code>regedit</code> to add these keys themselves.
-
 = General Application Behaviour =
 
 == Help, my USB drive is not detected! ==
@@ -418,7 +406,9 @@ Also, the feature is only proposed after Rufus validates that it was able to rea
 
 Okay, the first thing you need to understand about this option is that it is designed to make the Windows installer '''restore a feature that exists in Windows 11 21H2 and that Microsoft removed in 22H2'''.
 
-So, obviously, the option will only be offered to you in you use a Windows 11 22H2 image with Rufus. If you use a Windows 11 21H2 (which is still the current official release), you will of course not be presented with the option in Rufus, because the feature you are after is already there in 21H2!
+So, obviously, the option is '''only''' offered to you in you use a Windows 11 22H2 image or later with Rufus.
+
+If you use a Windows 11 21H2 image, you will of course not be presented with the option in Rufus, because the feature you are after comes by default with 21H2!
 
 Second, just like with 21H2, what the option to bypass the need for a Microsoft account with Windows 11 22H2 or later does is restore the ability to use a local account '''when the installer is unable to connect to the internet during the account creation process'''.
 
@@ -427,6 +417,8 @@ That last part is very important, because, regardless of whether you use (regula
 == Help, I no longer see the option to bypass TPM/Secure Boot with Windows 11! ==
 
 These options have been '''moved''' to a new dialog that you will see after you press the START button. Please press the START button and you will find what you're looking for.
+
+And, as what the case with previous versions of Rufus, you '''MUST''' run Rufus on Windows 8 or later to be offered the bypass options, as these will not be proposed if you run Rufus on Windows 7 (but then again, you should know that [FAQ#Windows_XP_Windows_Vista_Windows_7_NO_LONGER_SUPPORTED|I've stopped supporting anything that has to do with Windows 7 in Rufus a long time ago anyway]]...)
 
 == Help, I formatted the wrong drive by mistake! How do I recover it? ==
 
