@@ -372,6 +372,8 @@ Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4
 Alternatively, you can simply hit [[FAQ#wiki-Power_keysCheat_modes|Alt-F]].<br />
 Note however that formatting non-flash USB drives, such as USB HDDs, is not officially supported for now. Use at your own risks!
 
+As to the reason why Rufus does not list HDDs by default, it is explained in [[FAQ#Why_doesnt_Rufus_list_external_HDDs_by_default|this other FAQ entry]].
+
 If your drive is still not detected, the log (which can be accessed by clicking the small 'Log' button left of 'START' or by pressing <Ctrl>-<L> may have more information.
 
 === Device Number for device XYZ is too big - ignoring device ===
