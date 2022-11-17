@@ -546,7 +546,7 @@ This means that, if you want me to pay heed to your report that Rufus contains m
 
 You may also want to read [[Security|this]] and especially [[Security#Tamperproof_signed_executable|this part]], which formally demonstrates how it is impossible for me to add any behaviour to the release version of Rufus that isn't present in the public source code (therefore, anyone who think they uncovered malicious behaviour from Rufus should easily be able to point to that behaviour in the source code, since, again, it can be '''formally demonstrated''' that every single thing the published executable does can only have come from the public source).
 
-Finally, ''Nir Sofer'', of [NirSoft](https://www.nirsoft.net/) fame, very eloquently put how Antivirus companies are causing a big headache to small developers [https://blog.nirsoft.net/2009/05/17/antivirus-companies-cause-a-big-headache-to-small-developers/ in a blog article that I invite you to read], because I share his feelings exactly on why trying to contact Antivirus companies is a losing battle.
+Finally, ''Nir Sofer'', of [https://www.nirsoft.net/ NirSoft] fame, very eloquently put how Antivirus companies are causing a big headache to small developers [https://blog.nirsoft.net/2009/05/17/antivirus-companies-cause-a-big-headache-to-small-developers/ in a blog article that I invite you to read], because I share his feelings exactly on why trying to contact Antivirus companies is a losing battle.
 
 == Why does Rufus need to delete all partitions/volumes when creating a drive? ==
 
