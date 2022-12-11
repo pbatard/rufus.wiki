@@ -324,6 +324,15 @@ Besides, most of these platforms already have the tools needed to help you achie
 
 Then again, Rufus is Free Software, so if anybody wants to try to port it to another platform, they are very welcome to do so!
 
+=== But there seems to be a Rufus application for Android ===
+
+I had __nothing__ to do with that application, and this is __NOT AN OFFICIAL__ version of Rufus.
+If you used that application thinking that this was an official version of Rufus then congratulations, __you have been scammed!__
+
+While I do welcome people creating derivatives from my software, it is very deceptive from the author(s) of the Android app to have used the Rufus name for their app (which, as far as I can tell is not even derived from our code) and qualifies as [https://support.google.com/googleplay/android-developer/answer/9888374 Impersonation], since they are deliberately misleading users by trying to impersonate an official Rufus application. Oh and of course, the people behind this application didn't ask for permission (else I would have told them that they could try to port Rufus to Android if they wanted, as long as they used a different name).
+
+I therefore invite you to [https://support.google.com/googleplay/answer/2853570 __report__ the application to Google], for violation of the Google Store anti-impersonation policy.
+
 == Do you plan to add command line support? ==
 
 '''Yes'''.
