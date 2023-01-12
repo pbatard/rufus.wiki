@@ -156,6 +156,30 @@ While I originally planned to support languages that aren't listed above through
 
 Now, this doesn't mean that you can not create and provide your own 'rufus.loc', for additional languages, as Rufus will happily use any 'rufus.loc' file that resides in the same directory as the application, to provide additional translations. Just that, if you do, you will have to handle the distribution and support of these '''unofficial''' files yourself.
 
+=== Why don't you accept unsolicited translation updates? ===
+
+If you are being directed to this entry, it's probably because you tried to submit an '''unsolicited''' translation update, either by e-mail or through GitHub Pull Request.
+
+While I '''genuinely''' appreciate your willingness to contribute to Rufus, and help with its localisation, and I also appreciate that it can be frustrating to see that the language you are interested may keep untranslated strings for months, I'm afraid that I can't accept your contribution for the following reasons:
+
+# I very much want to '''group''' translation updates into a specific timeframe where I actually can allocate time to take care of it. This is because, if I were to handle translation updates piecemeal (meaning trying to get a translation update as soon as I add or modify a message), with more than 35 languages to handle, and with pretty much every new versions having a few string altered, I would literally have to spend my life dealing with translation updates (because validating and integrating a translation update in Rufus takes '''A LOT''' more time than people realise) instead of adding features or fixing bugs. For instance, even when grouping all translation requests into a specific timeframe, I estimate that I have to spend between 50 and 75 hours of work just to handle the request/validate/integration process. And no, breaking down this process would not improve the time I need to spend, but make it even worse, especially as it would not leave me with the ability to plan ahead of time.
+# Most of the unsolicited translation I recieve only handle elements that the user spotted, but tend to fail into account other elements that may have changed, but that the user may not have noticed. Especially, a lot of unsolicited translations, especially Pull Requests, do not take into account the [https://github.com/pbatard/rufus/blob/master/res/loc/ChangeLog.txt latest translation changelog] (because if they did, they would know that the proper way to send a translation update is through e-mail after using <code>pollock.exe</code>).
+# Until I start an official translation round, '''the English changes are NOT final''', meaning that there's a good chance (and it pretty much happens every time I introduce a set of new messages) that I will alter these messages, or might remove or drastically change some of them altogether. Meaning that, if you send me an unsolicited translation not long after you spotted some new messages, chances are that some of your changes are going to become obsolete and you will have to do it again. Which means more back and forth, more processing and less time to work on other things.
+# Before I start a translation round, I try to provide detailed explanatory notes to the translators about the new/updated messages, their '''context''' (which is often critical to ensure a proper translation) as well as, where possible, means to test the new/updated messages (through a test ISO or a set of steps to follow to generate the message). But because they come from unaffiliated translators, unsolicited translations do not have that information and will, by definition yet through no fault of the translator, be of lower quality than translations that have been solicited as part of a formal translation round.
+# It has happened in the past that, when there are contention/litigious issues with regards to the use of a language (for instance, if there is a language reform going on, there may be very different and contrarian viewpoints as to what should and should not be used for a specific transaltion), some people try to push a political agenda under the guise of an unsolicited translation update. Obviously, I do not speak of have enough knowledge of the languages I'm trying to support in the application to be able to detect these kind of damaging political endeavours, which is why I much prefer working with established trusted translators, that I have already worked with in the past, than newcomers trying to push translation updates that may very well be biased politically.
+
+Because of all the above, it is simply not feasible for me to accept unsolicited translations.
+
+The __only__ exception to this is if the current translator has been M.I.A. (Missing In Action) for a while and the translations have gotten way behind.
+To find out if that is the case, you will need to install [https://learn.microsoft.com/en-us/sysinternals/downloads/debugview DebugView] and check the output from Rufus there. It's only if you do see a message such as:
+<pre>[14396] embedded.loc(13441): the version of this translation is older than the base one and may result in some messages not being properly translated.
+[14396] If you are the translator, please update your translation with the changes that intervened between v3.5 and v3.14.
+[14396] See https://github.com/pbatard/rufus/blob/master/res/loc/ChangeLog.txt 
+</pre>
+that I will be willing to accept a translation update.
+
+If, however, you do not see such a message, it means that the current '''official''' translator is very much active, but that we just haven't gotten to a translation round, where I have finalized all the strings that need an translation update, for the translation to be updated.
+
 === Why aren't log messages translated? ===
 
 The log's prime purpose is to help '''me''', the developer, troubleshoot the application when users encounter an issue. And to be able to do that, I need to be able to understand what appears in it.
