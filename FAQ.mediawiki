@@ -992,6 +992,8 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Alt</code>-<code>.</code>* (v2.3 or later) - Enable verbose USB enumeration debugging.<br/>
 * <code>Alt</code>-<code>,</code> (v2.5 or later) - Disable exclusive locking of the USB drive.<br/>
 * <code>Alt</code> (v3.7 or later) - Can be used on '''some''' operations to switch between percent completed/transfer speed/time remaining.
+* <code>Ctrl</code>-<code>L</code> - Opens the log window (same action as pressing the 'Log' button left of START).
+* <code>Ctrl</code>-<code>P</code>* (v3.22 or later) - Preserve the log between sessions.
 * <code>Ctrl</code>-<code>SELECT</code> (v3.11 or later) - After having selected an ISO, this can be used to provide the path to a zip archive (only .zip files are supported for now) containing extract content that you want to extract "as is" on top of the extracted ISO image content. Obviously this only works when writing an image in ISO mode. Also it is your responsability to ensure that the destination drive had enough space for this additional content, as Rufus will not do that for you.
 
 == Registry settings ==
