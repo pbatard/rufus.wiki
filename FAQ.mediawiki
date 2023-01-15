@@ -379,6 +379,8 @@ The answer to that is '''no''' on account that:
 # Doing so for BIOS boot is incredibly complex, since BIOS optical boot and BIOS HDD/USB boot use completely different method, and it's already taken me years to craft a reliable '''one way''' BIOS optical boot → BIOS USB boot '''conversion''' (and no that conversion process, when you have it in one direction, is not something that you can revert easily).
 # Doing so for UEFI boot is completely pointless, since all you have to do to create a UEFI bootable ISO is simply use one of the many CD-burning applications (that allow you to save to an ISO) and select the content of the USB as your source for the ISO (since, unlike BIOS, UEFI works entirely at the file system level, so as long as you have the same files in your ISO as what you have on the USB, you can use that ISO to recreate the USB, and it will be UEFI bootable).
 
+What the above means is that, as long as you're planning to boot UEFI-based systems (about every PC that was produced in the last 15 years should support it), there's really no point in having Rufus support a ''USB media to ISO'' feature, as it's simply a ''Create ISO from a bunch of file'' operation, for which there exists free and readily available dedicated software. 
+
 == Do you plan to support internal HDDs/SSDs? ==
 
 '''No'''.
