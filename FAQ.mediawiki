@@ -370,22 +370,19 @@ I briefly toyed with the idea, but I don't think it's worth it, especially as it
 
 What's more, unless your USB Flash Drive is set by the manufacturer to behave as a fixed drive (99% aren't), Windows will not let you see more than a single partition on it (that is unless you are using Windows 10 Creators Update or later). So that makes the idea of using multiple partitions a bit moot when only one of them can be seen at any one time by Windows.
 
-== Do you plan to provide an English-only version of Rufus? ==
-I.e. do you plan to offer 2 versions, one that includes all languages, and another with only English?
+== Do you plan to add USB → ISO creation support
 
-'''No'''
+i.e. Do you plan to allow a feature that can reverse what Rufus does when converting a bootable ISO to bootale USB, so that a bootable ISO can be created back again.
 
-First of all, you should understand that the native translations occupy less than 250 KB of the total size of Rufus. That means that, unless you are downloading from a V56 modem, at worst this will only add a couple extra seconds to your download, which isn't that much.
+The answer to that is '''no''' on account that:
 
-With all the other USB formatting & boot utilities I know of being larger than 1 MB in size (and there I have to take a friendly stab at [https://etcher.io/ Etcher]: 50 MB for a bootable drive creation utility whereas Rufus does it in less than 1 MB? Really???), I don't really see adding 250 KB, so that you can simply provide a copy of Rufus to your Korean, Finnish or Brazilian neighbour, should they ever need it, and have them run it in their preferred language, as that big a price to pay.
+1. Doing so for BIOS boot is incredibly complex, since BIOS optical boot and BIOS HDD/USB boot use completely different method, and it's already taken me years to craft a reliable *one way* BIOS optical boot → BIOS USB boot *conversion* (and no that conversion process, when you have it in one direction, is not something that you can revert easily).
 
-[http://answers.yahoo.com/question/index?qid=20080212121243AAmtWFP As you should know], only about 25% of the world population actually speaks English as a first or secondary language. That is why, even if the extra 250 KB might be seen as an inconvenience to some people, I consider it a much more important goal to ensure that a large part of the remaining 75% of the world can use the same copy of Rufus in a language they are familiar with!
-
-I'm hoping that this goal is worth a couple extra seconds of your time...
+2. Doing so for UEFI boot is completely pointless, since all you have to do to create a UEFI bootable ISO is simply use one of the many CD-burning applications (that allow you to save to an ISO) and select the content of the USB as your source for the ISO (since, unlike BIOS, UEFI works entirely at the file system level, so as long as you have the same files in your ISO as what you have on the USB, you can use that ISO to recreate the USB, and it will be UEFI bootable).
 
 == Do you plan to support internal HDDs/SSDs? ==
 
-'''No'''
+'''No'''.
 
 Rufus is very much designed to work with removable drives (as well as VHDs), to avoid the possibility of non tech-savvy people seeing a drive and formatting it, without realizing that it was an internal drive containing valuable data, rather than the external drive or card they just plugged in.
 
