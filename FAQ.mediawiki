@@ -726,7 +726,7 @@ This error comes from Microsoft, since Rufus downloads Windows ISOs '''directly'
 
 In early 2023, Microsoft have stepped up the anti-abuse protection of their ISO download servers and are a lot more proactive (read: aggressive) at banning IP addresses that they consider to be either putting excessive stress on their servers, or that come from a specific region that they want to filter out.
 
-If you aren't trying to download an ISO from a download restricted country, this error usually occurs if you (or someone behind the same external IP as the one you use) downloaded a few too many ISOs in rapid succession, and Microsoft have banned that IP as a result. If that is the case, this should be a temporary ban that expires after something like 24 hours. But, again, because it is Microsoft-controlled and IP based, there is nothing Rufus can do about it and, as a matter of fact, if you try to download an ISO from https://www.microsoft.com/en-US/software-download, you should find that you get the same error.
+If you aren't trying to download an ISO from a download restricted country, this error usually occurs if you (or someone behind the same external IP as the one you use) downloaded a few too many ISOs in rapid succession, and Microsoft have banned that IP as a result. If that is the case, this should be a temporary ban that expires after something like 24 hours, so you should either wait a day or two or, if possible, get a new IP address. But, again, because it is Microsoft-controlled and IP based, there is nothing Rufus can do about it and, as a matter of fact, if you try to download an ISO from https://www.microsoft.com/en-US/software-download, you should find that you get the same error.
 
 == Error while partitioning drive ==
 
