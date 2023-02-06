@@ -707,7 +707,11 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 == Code 715-123130 ('unable to complete your request at this time') when trying to download a Windows ISO ==
 
+You may get the following error when trying to download a Windows ISO through Rufus:
+
 [[images/ms_download_error.png|none|frame|ISO download error]]
+
+With message (that may be translated in your own language):
 
 <pre>Error: We are unable to complete your request at this time. Some
 users, entities and locations are banned from using this service. For
