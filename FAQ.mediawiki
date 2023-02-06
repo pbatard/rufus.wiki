@@ -709,7 +709,11 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 [[images/ms_download_error.png|none|frame|ISO download error]]
 
-<pre>Error: We are unable to complete your request at this time. Some users, entities and locations are banned from using this service. For this reason, leveraging anonymous or location hiding technologies when connecting to this service is not generally allowed. If you believe that you encountered this problem in error, please try again. If the problem persists you may contact Microsoft Support - Contact Us page for assistance. Refer to message code 715-123130 and xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.</pre>
+<pre>Error: We are unable to complete your request at this time. Some users, entities and locations
+are banned from using this service. For this reason, leveraging anonymous or location hiding technologies
+when connecting to this service is not generally allowed. If you believe that you encountered this problem
+in error, please try again. If the problem persists you may contact Microsoft Support - Contact Us page
+for assistance. Refer to message code 715-123130 and xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.</pre>
 
 This error comes from Microsoft, since Rufus downloads Windows ISOs '''directly''' from the Microsoft servers.
 
