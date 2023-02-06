@@ -705,7 +705,7 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 = Flash drive creation and boot behaviour =
 
-== Message Code 715-123130 ('Error: We are unable to complete your request at this time') when trying to download a Windows ISO ==
+== Code 715-123130 ('unable to complete your request at this time') when trying to download a Windows ISO ==
 
 This error comes from Microsoft, since Rufus downloads Windows ISOs '''directly''' from the Microsoft servers.
 
