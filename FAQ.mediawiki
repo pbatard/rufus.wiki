@@ -709,6 +709,8 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 [[images/ms_download_error.png|none|frame|ISO download error]]
 
+<pre>Error: We are unable to complete your request at this time. Some users, entities and locations are banned from using this service. For this reason, leveraging anonymous or location hiding technologies when connecting to this service is not generally allowed. If you believe that you encountered this problem in error, please try again. If the problem persists you may contact Microsoft Support - Contact Us page for assistance. Refer to message code 715-123130 and xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.</pre>
+
 This error comes from Microsoft, since Rufus downloads Windows ISOs '''directly''' from the Microsoft servers.
 
 In early 2023, Microsoft have stepped up the anti-abuse protection of their ISO download servers and are a lot more proactive (read: aggressive) at banning IP addresses that they consider to be either putting excessive stress on their servers, or that come from a specific region that they want to filter out.
