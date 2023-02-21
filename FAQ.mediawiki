@@ -395,7 +395,7 @@ My priority with Rufus is and remains to avoid any possibility of data loss, eve
 
 == Help, my USB drive is not detected! ==
 
-Try to check the '''List fixed (non flash) or unpartitioned USB disks''' (v1.3.4 or earlier)/'''List USB Hard Drives''' (v1.4.0 or later) option in the advanced options.
+Try to check the '''List USB Hard Drives''' option in the advanced options.
 
 [[images/list_hdd.gif|none|frame|List HDDs]]
 
