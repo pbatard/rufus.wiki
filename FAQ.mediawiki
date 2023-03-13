@@ -492,6 +492,13 @@ If you see these issues, it's probably time to purchase a new USB flash drive, b
 
 Now, if your error is that the device is reported read-only, one last possibility is that you have a strong bitlocker policy enforced on Windows (which it needs to be pointed out is '''not''' something that is expected to be the case for a consumer installation of Windows, especially a standard one, but something that '''some''' strict corporate environments may add as a global policy), in which case attempts to format or repartition the drive will fail with a read-only message and, of course, because of the way the policy is designed, any drive that is not using bitlocker is set by the OS as read-only. If that is the case then, you either need to disable the bitlocker policy of preventing write access to non-bitlocker protected drive or use the drive on a computer that is not subject to this policy.
 
+Potentially, you can '''try''' the following, but it needs to be pointed out that doing so will be at your own risks:
+
+* Open <code>regedit.exe</code>
+* Try to go to <code>HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\StorageDevicePolicies</code>.
+* If you find that the key above doesn't exist, then it means that your problem is not due to a policy being enacted.
+* If, on the other hand, you find that <code>StorageDevicePolicies</code> exists, then it means that you have custom rules in place with regards to USB devices. If that is the case, you should check whether a <code>WriteProtect</code> <code>REG_DWORD</code> value exists and if it does, make sure that is is set to zero.
+
 == Help, I created a Windows installation drive but it doesn't boot! ==
 
 There is usually one very simple reason for that: You created the drive without knowing whether the system you are trying to boot is BIOS or UEFI based, and you didn't pay attention to what ''Target system'' was set to in Rufus.
