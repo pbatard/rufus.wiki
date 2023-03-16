@@ -1053,7 +1053,7 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 == Incompatible Software ==
 
 * [http://event.asus.com/mb/2010/The_Best_USB3_Experience/The_UASP_For_USB3.0.htm ASUS USB 3.0 Boost Storage Driver]
-* [https://rog.asus.com/us/armoury-crate/ ASUS Armoury-Crate (<code>LightingService.exe</code>)
+* [https://rog.asus.com/us/armoury-crate/ ASUS Armoury-Crate] (<code>LightingService.exe</code>)
 * [https://www.avira.com/en/support-for-home-knowledgebase-detail/kbid/1532 Avira Antivirus]
 * [http://www.bitdefender.com/support/bitdefender-business-client.html Bit Defender Client Security]
 * Windows Defender's [https://support.microsoft.com/en-ie/help/4046851/windows-10-controlled-folder-access-windows-defender-security-center Controlled Folder Access]
