@@ -832,8 +832,8 @@ As such, if you want to receive support, I will ask you to please make sure that
 
 Please don't ask for support regarding Windows XP, Windows Vista or Windows 7 installations, or even regarding running Rufus on these platforms. Because they have been retired by Microsoft, and supporting Windows 10 and Windows 11 already takes more than enough of my time, ''' I simply don't have the scope to support these versions of Windows any longer'''.
 
-The last version of Rufus that runs on Windows XP is version 2.18, which you can download [https://rufus.ie/downloads/ here].
-The last version of Rufus that runs on Windows 7 is version 3.22, which you can also download [https://rufus.ie/downloads/ here].
+* The last version of Rufus that runs on Windows XP is version 2.18, which you can download [https://rufus.ie/downloads/ here].
+* The last version of Rufus that runs on Windows 7 is version 3.22, which you can also download [https://rufus.ie/downloads/ here].
 
 Also note that while versions of Rufus up to 3.22 '''may''' run on Windows 7, it will still be lacking some of the features that the same version may offer on more recent platforms such as Windows To Go or Windows User Experience/Windows 11 bypass.
 
