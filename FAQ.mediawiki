@@ -458,7 +458,7 @@ The second bad news is that, unless you are very lucky, there is no easy way to 
 
 Your only hope of recovering '''some''' data then, provided you didn't write an image, or ran a bad blocks check, or used the slow format method (which will ALL overwrite sectors sequentially, and therefore leave you with no hope of recovering any of the data that was on the sectors that were written over), is if you are '''very lucky''' and if the data you want was outside the areas Rufus wrote over. In that case, you may be able to use some file system recovery tools to see if you can reconstruct some of the existing files and restore them.
 
-Now, since these recovery tools change all the time, and forensic recovery is way beyond the scope of what this FAQ is meant to help you with, if you require further advice or help, then you will have to ask data recovery experts, bearing in mind that, because this is a very specialized domain (which is also the reason why we can't really help you on that topic), their kind of expertise won't come cheap...
+Now, since these recovery tools change all the time, and forensic recovery is way beyond the scope of what this FAQ is meant to help you with, if you require further advice or help, then you will have to ask data recovery experts, such as the ones that '''may''' lurk in Reddit's [https://old.reddit.com/r/datarecovery/ <code>r/datarecovery</code>], but please beare in mind that, because this is a very specialized domain (which is also the reason why we can't really help you on that topic), they'll probably you orient you towards software and services that won't come cheap...
 
 == Help, Rufus damaged my flash drive! ==
 
