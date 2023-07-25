@@ -125,9 +125,7 @@ Additionally, because Rufus has always relied on the principle that governs the 
 
 Finally, it needs to be stressed out that we don't collect or share any information that can be used to identify or track users across the web site, such as user names or e-mail addresses.
 
-And in case you are wondering about the ads that may appear on the official web site, please know that, as allowed by Google, we have disabled tracking from Google AdSense that is not GDPR compliant (in effect making all of the ads from our site "non-targeted").
-
-It should also be pointed out that '''all''' the ads we serve on the web site are ''non-personalized'', which can be validated by looking at the very public [https://github.com/pbatard/rufus-web/blob/gh-pages/index.php HTML source from the Rufus website], and verifying that the Google AdSense JavaScript code includes <code>requestNonPersonalizedAds = 1</code>.
+And in case you are wondering about the ads that may appear on the official web site, please know that, as allowed by Google, we have disabled tracking from Google AdSense that is not GDPR compliant. In other words '''all''' the ads we serve on the web site are ''non-personalized'', which can be validated by looking at the very public [https://github.com/pbatard/rufus-web/blob/gh-pages/index.php HTML source from the Rufus website], and verifying that the Google AdSense JavaScript code includes <code>requestNonPersonalizedAds = 1</code>.
 
 = Mitigated risks =
 
