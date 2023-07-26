@@ -591,11 +591,11 @@ With text similar to:
 [FAIL]   Start failure: [17] No mapping
 </pre>
 
-This error, which is reported by the UEFI:NTFS bootloader but does not come from UEFI:NTFS, is usually due to the Windows bootloader it is trying to chain load reporting that it cannot proceed with the boot.
+This error, which is reported by the [https://github.com/pbatard/uefi-ntfs UEFI:NTFS bootloader] but does not originate from UEFI:NTFS, is usually due to the Windows bootloader UEFI:NTFS is trying to chain load reporting that it cannot proceed with the boot.
 
-In other words, the <code>[17] No mapping</code> error message is an error that usually comes from Microsoft Windows and that indicates that the Windows installer is unable to boot. It is the generic UEFI error code that is returned by the Windows boot manager whenever it experiences an issue when trying to boot in UEFI mode.
+In other words, the <code>[17] No mapping</code> error message is an error that usually comes from Microsoft Windows and that indicates that the Windows installer is unable to boot. It is the generic UEFI error code returned by the UEFI Windows boot manager whenever it experiences an issue that forces it to abort the boot.
 
-This may happen for instance if the Black Lotus UEFI Lock has been enabled on your system and you are using a pre 23H1 Windows boot manager but you don't have an <code>SkuSiPolicy.p7b</code> on your boot media (which the Microsoft bootloader considers a critical error and therefore refuses to continue to boot). It may also happen if, for any reason, the Windows boot manager is unable to locate all the files it needs to boot the system or if it considers that the current Windows partition is unsuitable for boot.
+This may happen for instance if the [https://arstechnica.com/information-technology/2023/03/unkillable-uefi-malware-bypassing-secure-boot-enabled-by-unpatchable-windows-flaw/ ''Black Lotus''] [https://support.microsoft.com/en-gb/topic/kb5027455-guidance-for-blocking-vulnerable-windows-boot-managers-522bb851-0a61-44ad-aa94-ad11119c5e91 UEFI Lock] has been enabled on your system and you are using a pre 23H1 Windows boot manager but you don't have an <code>SkuSiPolicy.p7b</code> on your boot media (which the Microsoft bootloader considers a critical error and therefore refuses to continue to boot). It may also happen if, for any reason, the Windows boot manager is unable to locate all the files it needs to boot the system or if it considers that the current Windows partition is unsuitable for boot.
 
 In case this is a a security issue, and especially one with the absence of <code>SkuSiPolicy.p7b</code>, you can try to '''temporarily''' disable Secure Boot to see if it helps. But otherwise, you will have to find what it is exactly with your system (or your boot media) that is causing the Windows bootloader to declare that it cannot proceed with boot.
 
