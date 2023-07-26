@@ -583,7 +583,10 @@ With text similar to:
 │                            UEFI:NTFS v2.2 (x64)                             │
 │                            <https://un.akeo.ie>                             │
 └─────────────────────────────────────────────────────────────────────────────┘
+
 (...)
+
+[INFO] This system uses 64-bit x86 UEFI => searching for x64 EFI bootloader
 [INFO] Launching 'EFI\Boot\Bootx64.efi'
 [FAIL]   Start failure: [17] No mapping
 </pre>
