@@ -389,7 +389,7 @@ If I were to list internal drives, I'm pretty sure I would immediately start to 
 
 My priority with Rufus is and remains to avoid any possibility of data loss, even if minimal. As such, if you want to format internal drives, I will respectfully ask that you use another method.
 
-== Could you add support for removing <Windows option X> in the Windows User Experience dialog? ==
+== Could you add support for removing &lt;Windows option X&gt; in the Windows User Experience dialog? ==
 
 The ''Windows User Experience'' dialog, i.e. the dialog where Rufus enables you to remove requirement for TPM, online Windows account and so on, is designed '''exclusively''' to remove annoyances that come in the way of a streamlined Windows installation.
 
