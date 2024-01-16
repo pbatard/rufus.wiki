@@ -996,6 +996,22 @@ Therefore, unless you actually experience an issue with Syslinux during boot, yo
 
 Finally, in case you are having issues with your internet connectivity (corporate filtering, etc.), you may want to see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Where_to_manually_copy_the_SyslinuxGRUB_files_if_Rufus_cant_download_them this entry from the Usage Notes].
 
+== How can I prevent a specific USB drive from being listed by Rufus ==
+
+If you have a USB drive that is plugged regularly on your computer, and that you want to make sure not to format with Rufus, even accidentally, you can actually tell Rufus to always ignore this drive so that it will never get listed. Note however that this can only apply to USB drives, and not non USB hardware (such as virtual drives).
+
+To filter out a USB drive, you first need to obtain its VID and PID, which you can get from the Rufus log (these will be the XXXX:YYYY values listed on the <code>Found USB device ...</code> line in yhe log).
+
+Then, once you have that, if using the regular version, you should create a new <code>IgnoreUsb##</code> <code>DWORD (32 bit) Value</code> in the registy, where <code>##</code> is a numeric value from <code>01</code> to <code>08</code>, under <code>Computer\HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\</code> and set it to the <code>VID:PID</code> value of your device.
+
+For instance, if you saw a line such as <code>Found USB device 'Mushkin Ventura Ultra USB Device' (174C:55AA) [ID]</code> in your log, then you can create a <code>Computer\HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\IgnoreUsb01</code> <code>DWORD</code> registry entry and if you set its value to <code>174C55AA</code> (in hexadecimal), the next time you run Rufus, you will see a line like:
+
+<code>Ignoring 'Mushkin Ventura Ultra USB Device' (174C:55AA), per user settings</code>
+
+If using the portable version, the process is basically the same, except you would add the following line to your <code>.ini</code> file:
+
+<code>IgnoreUsb01 = 0x174C55AA</code>
+
 == How can I remove the "Press any key to boot from USB" prompt? ==
 
 First of all, a little reminder as to why this prompt is here in the first place.
