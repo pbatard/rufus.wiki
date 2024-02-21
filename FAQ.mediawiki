@@ -877,6 +877,20 @@ Also note that while versions of Rufus up to 3.22 '''may''' run on Windows 7, it
 
 Therefore, if you want support and all the features, I will kindly ask that you use a version of Windows that is actively supported by Microsoft. Thank you.
 
+==== The settings specified in the answer file cannot be applied ====
+
+If you selected the ''Remove requirement for an online Microsoft account'' option in the ''Windows User Experience'' prompt of Rufus, it is possible that you might run into the following error during Windows installation:
+
+<pre>Windows could not parse or process the unattend answer file for pass [specialize].
+The settings specified in the answer file cannot be applied.
+The error was detected while processing settings for component [Microsoft-Windows-Deployment].</pre>
+
+This can happen if you are trying to install or reinstall Windows on a machine where [https://support.microsoft.com/en-us/windows/windows-10-and-windows-11-in-s-mode-faq-851057d6-1ee9-b9e5-c30b-93baebeebc85#WindowsVersion=Windows_11 Windows S Mode] has been enabled, because Windows S Mode '''forces''' the use of a Microsoft online account, and therefore, it is incompatible with the installation option that enables the use of a local account.
+
+You should also be aware that, since Windows S Mode is a setting that is permanently applied to the hardware (through UEFI variables), even if you deleted the existing Windows partition altogether, Windows Setup will still detect that your PC uses S Mode and produce the error.
+
+As such, if you want to proceed, you must recreate the media in Rufus and uncheck the ''Remove requirement for an online Microsoft account'' option or find a way to first remove S Mode from your computer... which may be difficult to do if you have already uninstalled Windows, as most of the options to remove S Mode require [https://support.microsoft.com/en-us/windows/switching-out-of-s-mode-in-windows-4f56d9be-99ec-6983-119f-031bfb28a307#WindowsVersion=Windows_11 doing it from Windows].
+
 ==== Setup was unable to create a new system partition or locate an existing system partition ====
 
 This seems to happen only with '''some''' USB Flash Drives on some platforms, for reasons that only Microsoft knows.
