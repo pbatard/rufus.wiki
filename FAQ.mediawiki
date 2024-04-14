@@ -98,7 +98,7 @@ But there's nothing fancy or mysterious about this method - software like Busybo
 
 The table below lists the languages that are natively supported by Rufus.
 
-The decision to include a specific language followed what I (and [https://www.microsoft.com/en-us/windows/windows-10-specifications#primaryR6 '''others''']) consider to be the 35 or so most prevalent languages, and at this stage, there are no plans to provide any other translations (for more on this, see below).
+The decision to include a specific language followed what I (and [https://www.microsoft.com/en-us/windows/windows-10-specifications#areaheading-uid60d4 '''others''']) consider to be the 35 or so most prevalent languages, and at this stage, there are no plans to provide any other translations (for more on this, see below).
 
 I can only express my sincerest thanks to all the people who contributed to these translations!
 
