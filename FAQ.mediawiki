@@ -389,6 +389,18 @@ If I were to list internal drives, I'm pretty sure I would immediately start to 
 
 My priority with Rufus is and remains to avoid any possibility of data loss, even if minimal. As such, if you want to format internal drives, I will respectfully ask that you use another method.
 
+== Do you plan to work around the new hardware requirements limitations of Windows 11 24H2? ==
+
+'''No'''.
+
+For one thing, as long as Windows 11 24H2 has not been released, it remains an Insider Build, and I just [[FAQ#user-content-Windows_Insider_builds_NOT_SUPPORTED don't support Insider Builds]] in any shape or form (on account that Microsoft has been known to often drastically changes the behaviour between Insider Builds of Windows and the actual release, so it's simply not worth to spend time working on features that have no guarantee to be present in an actual release).
+
+Second, you need to realize that, whereas Rufus does provide bypassed for Windows 11 installation, I did not come up with them. Instead, those bypasses '''were introduced by Microsoft themselves''', and my understanding is that they were publicised '''by Microsoft employees''', which in turn allowed applications like Rufus to use them.
+
+In short, if your idea is that I spent any time reverse engineering the Windows code to figure out how to add the TPM and Secure Boot bypasses in Rufus, you are very very wrong. I simply reused '''public''' information that was already available from somebody else, and that ultimately came to the good will of Microsoft to provide these bypasses.
+
+'''Therefore''', unless Microsoft adds bypasses for the alleged new hardware requirements of Windows 11 24H2, '''or''' somebody else investigates and finds a wat to work around these, you will '''not''' see Rufus add a bypass for these new requirements, especially as I genuinely have no plan to look into them at this stage.
+
 == Could you add support for removing &lt;Windows option X&gt; in the Windows User Experience dialog? ==
 
 The ''Windows User Experience'' dialog, i.e. the dialog where Rufus enables you to remove requirement for TPM, online Windows account and so on, is designed '''exclusively''' to remove annoyances that come in the way of a streamlined Windows installation.
