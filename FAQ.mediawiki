@@ -419,12 +419,12 @@ First of all, contrary to what many people appear to believe, I did not invent o
 Instead, the reason why these are provided in Rufus, is because:
 
 # '''MICROSOFT THEMSELVES''' added these bypass options to the Windows installer in the first place.
-# '''SOMEBODY ELSE''' (not me) reported that these options existed and documented how to apply them in a manner that does not require altering any of the Windows binaries (which are signed by Microsoft and therefore can '''not''' be tampered with, even if you know how to patch them).
+# '''SOMEBODY ELSE''' (not me) reported that these options existed and documented how to apply them in a manner that does not require altering any of the Windows binaries (which are signed by Microsoft and therefore can '''not''' be tampered with, even if you knew how to patch them).
 
 So, I did not "hack" or reverse-engineer the Windows installer executable, nor does Rufus somehow have the ability to patch the Windows binaries to make the installation process do whatever we wish. Instead we 100% rely on Microsoft to provide the means to bypass restrictions in the first place, '''which they can choose to remove at any time'''.
 
 Which means that, if you want Rufus to bypass &lt;Windows restriction X&gt;, it will still require the same 2 conditions:
-# '''Microsoft''' providing a way to bypass the restriction in the first place (and not remove that bypass option in subsequent releases).
+# '''Microsoft themselves''' providing a way to bypass the restriction in the first place (and not remove that bypass option in subsequent releases).
 # '''Somebody else''' (not me) providing some documentation about that bypass.
 
 And unless the 2 conditions above are met, I'm afraid that your request to bypass &lt;Windows restriction X&gt; will not happen in Rufus, as we simply don't have the scope to reverse-engineer or hack the Windows installation process.
