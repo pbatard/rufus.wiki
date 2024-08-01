@@ -414,7 +414,7 @@ Or to put it more succintly: If what you request can be achieved post install, '
 
 == Could you please provide a way to bypass &lt;Windows restriction X&gt; just like you did for TPM and the other stuff? ==
 
-First of all, contrary to what many people appear to believe, I did not invent or discover the TPM/Secure Boot/Memory bypasses. As with almost everything, ''someone else'' invested their time documentating these bypasses, and we merely reused their good work.
+First of all, contrary to what many people appear to believe, I did not invent or discover the TPM/Secure Boot/Memory bypasses.
 
 Instead, the reason why these are provided in Rufus, is because:
 
