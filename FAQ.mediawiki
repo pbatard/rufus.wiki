@@ -856,6 +856,16 @@ This means that there is very little Rufus can do, as Rufus does rely on Windows
 
 If you are reporting an issue with this error then, unless you have actually tested that Windows was able to format your drive using the same file system as the one you selected in Rufus, whereas Rufus failed, I will simply point you to this FAQ entry, as there is not much I can do about Windows' native incompatibilities.
 
+== Verifying shim SBAT data failed: Security Policy Violation ==
+
+Starting in August 2024, if you are trying to boot a Linux installation media on a system where Windows 11 has been installed, you may run into the error <code>Verifying shim SBAT data failed: Security Policy Violation</code> when trying to boot the media.
+
+This is because, on 2024.08.13, Windows Update installed a patch, in the form of an update to the UEFI variables that control Secure Boot validation, that revokes all Linux Shim bootloaders subject to a [https://access.redhat.com/errata/RHSA-2024:2086 vulnerability that was discovered earlier this year], and about every Linux distro that attempt to work in the context of Secure Boot use the Linux Shim.
+
+This means that Linux distributions such as Ubuntu 24.04 (original release) and pretty much every major Linux ISO that was released prior to 2024.04, and that is compatible with Secure Boot, will be affected.
+
+If you are experiencing this issue, you should attempt to locate a more recent version of the ISO you are trying to install or, if you can't do that, temporarily disable Secure Boot during installation, and then re-enable it once your system has been updated, as a full system update should replace the Shim of the installed system with a non-vulnerable version.
+
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
 Unfortunately, there exist many types of bootable ISOs, and Rufus cannot support them all, especially as some of the bootable ISO types Rufus doesn't support are very custom and not used very much.
