@@ -560,19 +560,21 @@ Once you have set ''Target system'' to the type of system used by the PC you are
 
 Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
 
-== Help, I created an extended media to bypass TPM, but it still says my PC doesn't support Windows 11! ==
+== Help, Windows setup says my PC doesn't meet Windows 11 system requirements! ==
 
-That's because you are trying to perform an '''upgrade''' instead of booting the media to perform a clean installation of Windows.
+First of all, please note that this should only happen if you are to perform an ''in-place upgrade'' (by running <code>setup.exe</code>) instead of booting the media to perform a clean installation of Windows. As of Windows 11 24H2, the bypasses applied by Rufus, and especially the one related to not having a TPM, should work for an installation of Windows where you actually boot from the created media.
 
-Rufus is designed to create '''bootable''' media only. It is not designed to be used if all you want to do is perform an upgrade of Windows by running the <code>setup.exe</code> from the ISO. That's because, you don't actually need to go through Rufus to create an installation media then. Instead, all you need to do is right click the ISO in Windows, then select ''Open With'' &rarr; ''File Explorer'', and you will have access to the Windows <code>setup.exe</code> to perform an upgrade.
+Now, for Windows 11 in-place upgrade, and if you are upgrading to Windows 11 24H2, you do need to apply some additional registry bypasses before you run <code>setup.exe</code> by opening an elevated command prompt and issuing the following commands:
 
-So, unless you are '''actually''' booting from the media you created, the TPM and Secure Boot bypassed applied by Rufus will not work, because the bypass of the Windows 11 installation restrictions enacted by Rufus are '''only applied for the installation checks that are performed when booting from the media, and NOT for the installation checks that are performed when running <code>setup.exe</code> from within Windows'''.
+<pre>
+reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\CompatMarkers" /f 2>NUL
+reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Shared" /f 2>NUL
+reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\TargetVersionUpgradeExperienceIndicators" /f 2>NUL
+reg.exe add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\HwReqChk" /f /v HwReqChkVars /t REG_MULTI_SZ /s , /d "SQ_SecureBootCapable=TRUE,SQ_SecureBootEnabled=TRUE,SQ_TpmVersion=2,SQ_RamMB=8192,"
+reg.exe add "HKLM\SYSTEM\Setup\MoSetup" /f /v AllowUpgradesWithUnsupportedTPMOrCPU /t REG_DWORD /d 1
+</pre>
 
-So you have two choices:
-* Actually boot from the USB media created by Rufus and perform a clean installation of Windows (not an upgrade)
-* Create the <code>AllowUpgradesWithUnsupportedTPMOrCPU</code> registry key as documented [https://support.microsoft.com/en-us/windows/ways-to-install-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e here] if you want to perform an upgrade.
-
-But again, it needs to be stressed out that, if all you want is run <code>setup.exe</code> from the ISO, you should just mount the ISO in Windows, by right clicking on it and not use Rufus, as the purpose of Rufus is to create media that you are actually going to '''boot''' from, and the installation check bypass feature only applies then.
+Then <code>setup.exe</code> should work (unless you use a very old CPU that is missing the <code>PopCnt</code> or <code>SSE4.2</code> instructions, in which case Windows can simply not run on your machine, and no amount of registry trickery will work).
 
 == ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
 
