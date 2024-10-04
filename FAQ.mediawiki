@@ -678,7 +678,7 @@ Oh, and since I'm getting some very vocal complaints about this, if you freak ou
 
 = Flash drive creation and boot behaviour =
 
-== I created a Windows installation drive but it doesn't boot! ==
+== I created a Windows installation drive but it doesn't boot ==
 
 There is usually one very simple reason for that: You created the drive without knowing whether the system you are trying to boot is BIOS or UEFI based, and you didn't pay attention to what ''Target system'' was set to in Rufus.
 
@@ -699,7 +699,7 @@ Once you have set ''Target system'' to the type of system used by the PC you are
 
 Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
 
-== Windows setup says my PC doesn't meet Windows 11 system requirements! ==
+== Windows setup says my PC doesn't meet Windows 11 system requirements ==
 
 First of all, please note that this should only happen if you are to perform an ''in-place upgrade'' (by running <code>setup.exe</code>) instead of booting the media to perform a clean installation of Windows. As of Windows 11 24H2, the bypasses applied by Rufus, and especially the one related to not having a TPM, should work for an installation of Windows where you actually boot from the created media.
 
