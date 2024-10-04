@@ -539,110 +539,6 @@ Potentially, you can '''try''' the following, but it needs to be pointed out tha
 * If you find that the key above doesn't exist, then it means that your problem is not due to a policy being enacted.
 * If, on the other hand, you find that <code>StorageDevicePolicies</code> exists, then it means that you have custom rules in place with regards to USB devices. If that is the case, you should check whether a <code>WriteProtect</code> <code>REG_DWORD</code> value exists and if it does, make sure that is is set to zero.
 
-== Help, I created a Windows installation drive but it doesn't boot! ==
-
-There is usually one very simple reason for that: You created the drive without knowing whether the system you are trying to boot is BIOS or UEFI based, and you didn't pay attention to what ''Target system'' was set to in Rufus.
-
-This cannot be stressed enough: '''You must <b>IMPERATIVELY</b> know whether the system you are trying to boot is BIOS or UEFI based &mdash; This is not something anybody else can "guess" for you.'''
-Any attempt to skip the part where you determine whether the computer you are trying to boot is BIOS or UEFI based '''will''' result in boot headaches, <u>exactly</u> like the one who got you to be directed to this entry. So please understand that figuring this very important information '''before''' you attempt to create a bootable drive is not something you should ignore.
-
-Basically, there are two types of firmware a PC can use for boot, that are (mostly) incompatible with one another, and that are called "BIOS" and "UEFI".
-
-Every single PC in existence is based on one or the other system. Typically, older systems (usually pre-2005) would use BIOS whereas a more recent system would use UEFI, but this is not a general rule, and, again, you '''MUST''' find out from your PC manufacturer's documentation whether your PC is BIOS or UEFI based. 
-
-Because neither Rufus nor anybody else can "guess" whether the target system you are trying to boot is BIOS or UEFI, you are expected to have this information when you create the boot drive, so that you can select the appropriate options.
-
-Once you have that, then the process of ensuring that your drive will boot is very simple: You just need to make sure that the ''Target system'' option in Rufus is set to the option that's relevant for you which is either ''BIOS'' (or possibly "''BIOS (or UEFI-CSM)''" which is the same, but, as the tooltip indicates, is not something that will work with UEFI unless you have enabled CSM) or ''UEFI''.
-
-Note that you may have to change the ''Partition scheme'' option to be able to set the ''Target system'' to what you need.
-
-Once you have set ''Target system'' to the type of system used by the PC you are trying to boot (which again, is not something Rufus can "guess" for you and therefore that you need to figure out on your own), you should be good to go.
-
-Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
-
-== Help, Windows setup says my PC doesn't meet Windows 11 system requirements! ==
-
-First of all, please note that this should only happen if you are to perform an ''in-place upgrade'' (by running <code>setup.exe</code>) instead of booting the media to perform a clean installation of Windows. As of Windows 11 24H2, the bypasses applied by Rufus, and especially the one related to not having a TPM, should work for an installation of Windows where you actually boot from the created media.
-
-Now, for Windows 11 in-place upgrade, and if you are upgrading to Windows 11 24H2, you do need to apply some additional registry bypasses before you run <code>setup.exe</code> by opening an elevated command prompt and issuing the following commands:
-
-<pre>
-reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\CompatMarkers" /f 2>NUL
-reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Shared" /f 2>NUL
-reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\TargetVersionUpgradeExperienceIndicators" /f 2>NUL
-reg.exe add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\HwReqChk" /f /v HwReqChkVars /t REG_MULTI_SZ /s , /d "SQ_SecureBootCapable=TRUE,SQ_SecureBootEnabled=TRUE,SQ_TpmVersion=2,SQ_RamMB=8192,"
-reg.exe add "HKLM\SYSTEM\Setup\MoSetup" /f /v AllowUpgradesWithUnsupportedTPMOrCPU /t REG_DWORD /d 1
-</pre>
-
-Then <code>setup.exe</code> should work (unless you use a very old CPU that is missing the <code>PopCnt</code> or <code>SSE4.2</code> instructions, in which case Windows can simply not run on your machine, and no amount of registry trickery will work).
-
-== ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
-
-If you are looking at this entry, it's because you got a screen similar to this one:
-
-[[images/legacy_boot.png|none|frame|Error screenshot for "BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA"]]
-
-With text similar to:
-<pre>
-              ╔════════════════════════════════════════════════╗
-              ║                                                ║
-              ║   ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA   ║
-              ║                                                ║
-              ╚════════════════════════════════════════════════╝
-
-             This drive was created by Rufus [https://rufus.ie].
-
-             It can boot in UEFI mode only but you are trying to
-             boot it in BIOS/Legacy mode. THIS WILL NOT WORK!
-
-             To remove this message you need to do ONE of the following:
-             o If this computer supports UEFI, go to your UEFI settings
-               and lower or disable the priority of CSM/Legacy mode.
-             o OR Recreate the drive in Rufus and use:
-               * Partition scheme -> MBR.
-               * Target system -> BIOS (...)
-             o OR Erase the whole drive in Rufus by selecting:
-               * Boot Type -> Non bootable
-</pre>
-This basically mean that you created a boot media that can only work on UEFI systems in pure UEFI mode, and your system is either not using UEFI at all (BIOS-based) or is using UEFI in Legacy mode rather than "pure" UEFI mode.
-
-This may also happen is you used Rufus to create a media as a bootable drive (e.g. NVMe SSD through a USB adapter) and then forgot to reset it to non-bootable before using it in a computer that is booting is legacy mode.
-
-You therefore need to apply one of the 3 options described in the message with are:
-* If you are using a UEFI system, make sure Legacy BIOS is not the default
-* If you are '''not''' using a UEFI system, make sure you recreate the media in Rufus with ''Target system'' set to ''BIOS...''
-* Remove the bootloader that displays this message altogether and recreate the media as non-bootable.
-
-If you got the message after creating a Windows bootable drive, you may also want to read the [[FAQ#user-content-Help_I_created_a_Windows_installation_drive_but_it_doesnt_boot|previous entry]]. 
-
-== [FAIL]   Start failure: [17] No mapping ==
-
-If you are looking at this entry, it's because you got a screen similar to this one:
-
-[[images/no_mapping.png|none|frame|Error screenshot for "Start failure: [17] No mapping"]]
-
-With text similar to:
-<pre>
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                            UEFI:NTFS v2.2 (x64)                             │
-│                            <https://un.akeo.ie>                             │
-└─────────────────────────────────────────────────────────────────────────────┘
-
-(...)
-
-[INFO] This system uses 64-bit x86 UEFI => searching for x64 EFI bootloader
-[INFO] Launching 'EFI\Boot\Bootx64.efi'
-[FAIL]   Start failure: [17] No mapping
-</pre>
-
-This error, which is reported by the [https://github.com/pbatard/uefi-ntfs UEFI:NTFS bootloader] but does not originate from UEFI:NTFS, is usually due to the Windows bootloader UEFI:NTFS is trying to chain load reporting that it cannot proceed with the boot.
-
-In other words, the <code>[17] No mapping</code> error message is an error that usually comes from Microsoft Windows and that indicates that the Windows installer is unable to boot. It is the generic UEFI error code returned by the UEFI Windows boot manager whenever it experiences an issue that forces it to abort the boot.
-
-This may happen for instance if the [https://arstechnica.com/information-technology/2023/03/unkillable-uefi-malware-bypassing-secure-boot-enabled-by-unpatchable-windows-flaw/ ''Black Lotus''] [https://support.microsoft.com/en-gb/topic/kb5027455-guidance-for-blocking-vulnerable-windows-boot-managers-522bb851-0a61-44ad-aa94-ad11119c5e91 UEFI Lock] has been enabled on your system and you are using a pre 23H1 Windows boot manager but you don't have an <code>SkuSiPolicy.p7b</code> on your boot media (which the Microsoft bootloader considers a critical error and therefore refuses to continue to boot). It may also happen if, for any reason, the Windows boot manager is unable to locate all the files it needs to boot the system or if it considers that the current Windows partition is unsuitable for boot.
-
-In case this is a a security issue, and especially one with the absence of <code>SkuSiPolicy.p7b</code>, you can try to '''temporarily''' disable Secure Boot to see if it helps. But otherwise, you will have to find what it is exactly with your system (or your boot media) that is causing the Windows bootloader to declare that it cannot proceed with boot.
-
 == Antivirus X reports that Rufus contains malware! ==
 
 Unless a '''human employee''' from the company that makes Antivirus X actually confirms the report, I'm just going to ignore ''yet another false-positive report'' and point you to this entry without further explanation.
@@ -781,6 +677,110 @@ For more on this, please have a look at [https://github.com/pbatard/rufus/blob/m
 Oh, and since I'm getting some very vocal complaints about this, if you freak out about an application modifying registry keys and/or using the methodology ([http://msdn.microsoft.com/en-us/library/windows/desktop/ee663280.aspx Group Policies]) that Microsoft advocates system administrators to use when changing Windows settings, then you're probably better off not using Windows at all. Seriously.
 
 = Flash drive creation and boot behaviour =
+
+== Help, I created a Windows installation drive but it doesn't boot! ==
+
+There is usually one very simple reason for that: You created the drive without knowing whether the system you are trying to boot is BIOS or UEFI based, and you didn't pay attention to what ''Target system'' was set to in Rufus.
+
+This cannot be stressed enough: '''You must <b>IMPERATIVELY</b> know whether the system you are trying to boot is BIOS or UEFI based &mdash; This is not something anybody else can "guess" for you.'''
+Any attempt to skip the part where you determine whether the computer you are trying to boot is BIOS or UEFI based '''will''' result in boot headaches, <u>exactly</u> like the one who got you to be directed to this entry. So please understand that figuring this very important information '''before''' you attempt to create a bootable drive is not something you should ignore.
+
+Basically, there are two types of firmware a PC can use for boot, that are (mostly) incompatible with one another, and that are called "BIOS" and "UEFI".
+
+Every single PC in existence is based on one or the other system. Typically, older systems (usually pre-2005) would use BIOS whereas a more recent system would use UEFI, but this is not a general rule, and, again, you '''MUST''' find out from your PC manufacturer's documentation whether your PC is BIOS or UEFI based. 
+
+Because neither Rufus nor anybody else can "guess" whether the target system you are trying to boot is BIOS or UEFI, you are expected to have this information when you create the boot drive, so that you can select the appropriate options.
+
+Once you have that, then the process of ensuring that your drive will boot is very simple: You just need to make sure that the ''Target system'' option in Rufus is set to the option that's relevant for you which is either ''BIOS'' (or possibly "''BIOS (or UEFI-CSM)''" which is the same, but, as the tooltip indicates, is not something that will work with UEFI unless you have enabled CSM) or ''UEFI''.
+
+Note that you may have to change the ''Partition scheme'' option to be able to set the ''Target system'' to what you need.
+
+Once you have set ''Target system'' to the type of system used by the PC you are trying to boot (which again, is not something Rufus can "guess" for you and therefore that you need to figure out on your own), you should be good to go.
+
+Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
+
+== Help, Windows setup says my PC doesn't meet Windows 11 system requirements! ==
+
+First of all, please note that this should only happen if you are to perform an ''in-place upgrade'' (by running <code>setup.exe</code>) instead of booting the media to perform a clean installation of Windows. As of Windows 11 24H2, the bypasses applied by Rufus, and especially the one related to not having a TPM, should work for an installation of Windows where you actually boot from the created media.
+
+Now, for Windows 11 in-place upgrade, and if you are upgrading to Windows 11 24H2, you do need to apply some additional registry bypasses before you run <code>setup.exe</code> by opening an elevated command prompt and issuing the following commands:
+
+<pre>
+reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\CompatMarkers" /f 2>NUL
+reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Shared" /f 2>NUL
+reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\TargetVersionUpgradeExperienceIndicators" /f 2>NUL
+reg.exe add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\HwReqChk" /f /v HwReqChkVars /t REG_MULTI_SZ /s , /d "SQ_SecureBootCapable=TRUE,SQ_SecureBootEnabled=TRUE,SQ_TpmVersion=2,SQ_RamMB=8192,"
+reg.exe add "HKLM\SYSTEM\Setup\MoSetup" /f /v AllowUpgradesWithUnsupportedTPMOrCPU /t REG_DWORD /d 1
+</pre>
+
+Then <code>setup.exe</code> should work (unless you use a very old CPU that is missing the <code>PopCnt</code> or <code>SSE4.2</code> instructions, in which case Windows can simply not run on your machine, and no amount of registry trickery will work).
+
+== ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
+
+If you are looking at this entry, it's because you got a screen similar to this one:
+
+[[images/legacy_boot.png|none|frame|Error screenshot for "BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA"]]
+
+With text similar to:
+<pre>
+              ╔════════════════════════════════════════════════╗
+              ║                                                ║
+              ║   ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA   ║
+              ║                                                ║
+              ╚════════════════════════════════════════════════╝
+
+             This drive was created by Rufus [https://rufus.ie].
+
+             It can boot in UEFI mode only but you are trying to
+             boot it in BIOS/Legacy mode. THIS WILL NOT WORK!
+
+             To remove this message you need to do ONE of the following:
+             o If this computer supports UEFI, go to your UEFI settings
+               and lower or disable the priority of CSM/Legacy mode.
+             o OR Recreate the drive in Rufus and use:
+               * Partition scheme -> MBR.
+               * Target system -> BIOS (...)
+             o OR Erase the whole drive in Rufus by selecting:
+               * Boot Type -> Non bootable
+</pre>
+This basically mean that you created a boot media that can only work on UEFI systems in pure UEFI mode, and your system is either not using UEFI at all (BIOS-based) or is using UEFI in Legacy mode rather than "pure" UEFI mode.
+
+This may also happen is you used Rufus to create a media as a bootable drive (e.g. NVMe SSD through a USB adapter) and then forgot to reset it to non-bootable before using it in a computer that is booting is legacy mode.
+
+You therefore need to apply one of the 3 options described in the message with are:
+* If you are using a UEFI system, make sure Legacy BIOS is not the default
+* If you are '''not''' using a UEFI system, make sure you recreate the media in Rufus with ''Target system'' set to ''BIOS...''
+* Remove the bootloader that displays this message altogether and recreate the media as non-bootable.
+
+If you got the message after creating a Windows bootable drive, you may also want to read the [[FAQ#user-content-Help_I_created_a_Windows_installation_drive_but_it_doesnt_boot|previous entry]]. 
+
+== [FAIL]   Start failure: [17] No mapping ==
+
+If you are looking at this entry, it's because you got a screen similar to this one:
+
+[[images/no_mapping.png|none|frame|Error screenshot for "Start failure: [17] No mapping"]]
+
+With text similar to:
+<pre>
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                            UEFI:NTFS v2.2 (x64)                             │
+│                            <https://un.akeo.ie>                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+(...)
+
+[INFO] This system uses 64-bit x86 UEFI => searching for x64 EFI bootloader
+[INFO] Launching 'EFI\Boot\Bootx64.efi'
+[FAIL]   Start failure: [17] No mapping
+</pre>
+
+This error, which is reported by the [https://github.com/pbatard/uefi-ntfs UEFI:NTFS bootloader] but does not originate from UEFI:NTFS, is usually due to the Windows bootloader UEFI:NTFS is trying to chain load reporting that it cannot proceed with the boot.
+
+In other words, the <code>[17] No mapping</code> error message is an error that usually comes from Microsoft Windows and that indicates that the Windows installer is unable to boot. It is the generic UEFI error code returned by the UEFI Windows boot manager whenever it experiences an issue that forces it to abort the boot.
+
+This may happen for instance if the [https://arstechnica.com/information-technology/2023/03/unkillable-uefi-malware-bypassing-secure-boot-enabled-by-unpatchable-windows-flaw/ ''Black Lotus''] [https://support.microsoft.com/en-gb/topic/kb5027455-guidance-for-blocking-vulnerable-windows-boot-managers-522bb851-0a61-44ad-aa94-ad11119c5e91 UEFI Lock] has been enabled on your system and you are using a pre 23H1 Windows boot manager but you don't have an <code>SkuSiPolicy.p7b</code> on your boot media (which the Microsoft bootloader considers a critical error and therefore refuses to continue to boot). It may also happen if, for any reason, the Windows boot manager is unable to locate all the files it needs to boot the system or if it considers that the current Windows partition is unsuitable for boot.
+
+In case this is a a security issue, and especially one with the absence of <code>SkuSiPolicy.p7b</code>, you can try to '''temporarily''' disable Secure Boot to see if it helps. But otherwise, you will have to find what it is exactly with your system (or your boot media) that is causing the Windows bootloader to declare that it cannot proceed with boot.
 
 == Code 715-123130 ('unable to complete your request at this time') when trying to download a Windows ISO ==
 
