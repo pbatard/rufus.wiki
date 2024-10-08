@@ -62,6 +62,22 @@ As it is of course possible for somebody else to create a non-official version o
 
 Now, if you still think you would ''really'' like to validate the SHA-256 of the executable yourself, know that, since all of the binaries we publish are built from the automated (and public) GitHub Actions system, rather than on our own development machine, you can still do that, as we do produce the SHA-256 as part of the build process. You will however need to strip the digital signature first (and possibly zero-out the PE Checksum) before computing the SHA-256 on your end for comparison, as explained on our [[Security#Tamperproof_signed_executable|Security]] page (which I strongly invite you to read if you are worried about validating that an application is not malicious before running it).
 
+== With Amazon having created a shopping assistant also called 'Rufus', don't you want to do something about copyright? ==
+
+No I don't.
+
+Rufus is a common name, so the name itself cannot be copyrighted, be it by myself or by Amazon.
+
+It'd be like trying to copyright "Alice" or "Bob". No court of law should proceed with a claim that someone else can't use "Alice" or "Bob" to name something, including a commercial product (which Rufus isn't) because somebody else already already has a product called "Alice" or "Bob", that might be copyrighted (since a product itself can of course be copyrighted independently of its name).
+
+You might be able to copyright names like "Alexa", "Siri" or "Cortana" because, as far as I know, these are not commonly used names (at least in the regions where the copyright claim would most likely be deliberated), and you might be able to claim that it was your application that rendered them popular, thus giving you some form of "ownership" over the name itself (though of course, if someone who happened to be called "Alexa", "Siri" or "Cortana" before you created your application gets negatively impacted as a result, and wants to dispute your ability to exert an overreaching copyright over that name, and they have enough resources to wade through an army of lawyers, they should always win against you in court). But a name like "Rufus" is way too common, at least in the western world, to be granted a copyright on.
+
+All of this means that neither myself, nor Amazon can try to copyright the name 'Rufus', or send a cease-and-desist to the other and ask that they stop using that name.
+
+If either Amazon or myself wanted exclusive rights on the name of the application, then we would have chosen a name that isn't commonly used as a given name for people, and that has been so since at least Roman antiquity.
+
+Now, if I had somehow created an application called "Rufon" and Amazon also created an application called "Rufon", that might be a different story, because that's a unique enough name. But as long as both application take after a common given name, there really is no copyright that can reasonably be claimed by either party (though of course, if you have an army of lawyers at your disposal, you can of course always attempt to make some unreasonable claims)...
+
 == How many people use Rufus? ==
 
 As of 2023, Rufus gets downloaded close to 3 million times each month (!).
