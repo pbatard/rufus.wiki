@@ -707,7 +707,7 @@ Finally, please note that, if you are booting from a UEFI system, you may also h
 
 [[images/popcnt_sse42.png|none|frame|Error screenshot for "This PC doesn't currenty meet Windows 11 system requirements"]]
 
-If you see the above prompt when trying to perform an in-place upgrade to Windows 11 24H2, with the report that:
+If you see the above prompt when trying to perform an in-place upgrade to Windows 11 24H2, with either a report of one, or both, of:
 
 * This PC's processor doesn't support a critical feature (PopCnt)
 * This PC's processor doesn't support a critical feature (SSE4.2)
