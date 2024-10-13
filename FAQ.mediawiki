@@ -408,18 +408,6 @@ If I were to list internal drives, I'm pretty sure I would immediately start to 
 
 My priority with Rufus is and remains to avoid any possibility of data loss, even if minimal. As such, if you want to format internal drives, I will respectfully ask that you use another method.
 
-== Do you plan to work around the new hardware requirements limitations of Windows 11 24H2? ==
-
-'''No'''.
-
-For one thing, as long as Windows 11 24H2 has not been released, it remains an Insider Build, and I just [[FAQ#user-content-Windows_Insider_builds_NOT_SUPPORTED|don't support Insider Builds]] in any shape or form (on account that Microsoft has been known to often drastically changes the behaviour between Insider Builds of Windows and the actual release, so it's simply not worth to spend time working on features that have no guarantee to be present in an actual release).
-
-Second, you need to realize that, whereas Rufus does provide bypasses for Windows 11 installation, we did not come up with them. Instead, those bypasses '''were introduced by Microsoft themselves''', and my understanding is that they were publicised '''by Microsoft employees''', which in turn allowed applications like Rufus to use them.
-
-In short, if your idea is that we spent any time reverse engineering the Windows code to figure out how to add the TPM and Secure Boot bypasses in Rufus, you are very, very wrong. We simply reused '''public''' information that was already available from somebody else, and that ultimately boiled down to the good will of Microsoft for providing these bypasses to the masses.
-
-'''Therefore''', unless Microsoft adds bypasses for the alleged new hardware requirements of Windows 11 24H2, '''or''' somebody else investigates and finds a way to work around these, you will '''not''' see Rufus add a bypass for these new requirements, especially as I genuinely have no plan to look into them at this stage.
-
 == Could you add support for removing &lt;Windows option X&gt; in the Windows User Experience dialog? ==
 
 The ''Windows User Experience'' dialog, i.e. the dialog where Rufus enables you to remove requirement for TPM, online Windows account and so on, is designed '''exclusively''' to remove annoyances that come in the way of a streamlined Windows installation.
@@ -715,21 +703,22 @@ Once you have set ''Target system'' to the type of system used by the PC you are
 
 Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
 
-== Windows setup says my PC doesn't meet Windows 11 system requirements ==
+== This PC doesn't currenty meet Windows 11 system requirements ==
 
-First of all, please note that this should only happen if you are to perform an ''in-place upgrade'' (by running <code>setup.exe</code>) instead of booting the media to perform a clean installation of Windows. As of Windows 11 24H2, the bypasses applied by Rufus, and especially the one related to not having a TPM, should work for an installation of Windows where you actually boot from the created media.
+[[images/popcnt_sse42.png|none|frame|Error screenshot for "This PC doesn't currenty meet Windows 11 system requirements"]]
 
-Now, for Windows 11 in-place upgrade, and if you are upgrading to Windows 11 24H2, you do need to apply some additional registry bypasses before you run <code>setup.exe</code> by opening an elevated command prompt and issuing the following commands:
+If you see the above prompt when trying to perform an in-place upgrade to Windows 11 24H2, with the report that:
 
-<pre>
-reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\CompatMarkers" /f 2>NUL
-reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Shared" /f 2>NUL
-reg.exe delete "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\TargetVersionUpgradeExperienceIndicators" /f 2>NUL
-reg.exe add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\HwReqChk" /f /v HwReqChkVars /t REG_MULTI_SZ /s , /d "SQ_SecureBootCapable=TRUE,SQ_SecureBootEnabled=TRUE,SQ_TpmVersion=2,SQ_RamMB=8192,"
-reg.exe add "HKLM\SYSTEM\Setup\MoSetup" /f /v AllowUpgradesWithUnsupportedTPMOrCPU /t REG_DWORD /d 1
-</pre>
+* This PC's processor doesn't support a critical feature (PopCnt)
+* This PC's processor doesn't support a critical feature (SSE4.2)
 
-Then <code>setup.exe</code> should work (unless you use a very old CPU that is missing the <code>PopCnt</code> or <code>SSE4.2</code> instructions, in which case Windows can simply not run on your machine, and no amount of registry trickery will work).
+Then it means that you won't be able to upgrade to Windows 11 24H2, period. The requirement for modern CPU features is part of critical Windows 11 code, that Microsoft introduced with 24H2 and that **cannot be bypassed**.
+
+You should also understand that there's only so much software developers, including myself and Microsoft, want to go to continue to support old platforms, when there exists new feature (in this case new CPU extensions) that can make the software better, and that there has to be a cutting point at which environments that do not support these new features have to be cut of.
+
+The way it works, and this is what Microsoft did is, they announce up public system requirements (which they did for Windows 11, and which officially required using a modern CPU with <code>PopCnt</code> and <code>SSE4.2</code> from the very first release of Windows 11), while still providing an '''unofficial''' "grace period", during which you can apply bypasses to continue to run the software on hardware that does not meet the official requirements... until the day where they actually start relyv on the requirement to actually be present. And 24H2 is when they made the requirement for a CPU that supports <code>PopCnt</code> and <code>SSE4.2</code> come into actual effect.
+
+In short: You shouldn't expect to be able to run Windows on hardware it wasn't designed for forever. You got granted the ability to do so for a few years, but it should be obvious that this is '''not''' going to last forever, and that you should eventually upgrade your hardware to benefit of modern features (most of which aren't a "gimmick" but something that actually improves the software).
 
 == ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
 
