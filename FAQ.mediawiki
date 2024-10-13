@@ -712,7 +712,7 @@ If you see the above prompt when trying to perform an in-place upgrade to Window
 * This PC's processor doesn't support a critical feature (PopCnt)
 * This PC's processor doesn't support a critical feature (SSE4.2)
 
-Then it means that you won't be able to upgrade to Windows 11 24H2, period.
+'''Then it means that you won't be able to upgrade to Windows 11 24H2, period'''.
 
 The requirement for modern CPU features is part of critical Windows 11 code, that Microsoft introduced with 24H2 and that '''cannot be bypassed'''.
 
