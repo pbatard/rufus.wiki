@@ -761,34 +761,6 @@ You therefore need to apply one of the 3 options described in the message with a
 
 If you got the message after creating a Windows bootable drive, you may also want to read the [[FAQ#user-content-Help_I_created_a_Windows_installation_drive_but_it_doesnt_boot|previous entry]]. 
 
-== [FAIL]   Start failure: [17] No mapping ==
-
-If you are looking at this entry, it's because you got a screen similar to this one:
-
-[[images/no_mapping.png|none|frame|Error screenshot for "Start failure: [17] No mapping"]]
-
-With text similar to:
-<pre>
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                            UEFI:NTFS v2.2 (x64)                             │
-│                            <https://un.akeo.ie>                             │
-└─────────────────────────────────────────────────────────────────────────────┘
-
-(...)
-
-[INFO] This system uses 64-bit x86 UEFI => searching for x64 EFI bootloader
-[INFO] Launching 'EFI\Boot\Bootx64.efi'
-[FAIL]   Start failure: [17] No mapping
-</pre>
-
-This error, which is reported by the [https://github.com/pbatard/uefi-ntfs UEFI:NTFS bootloader] but does not originate from UEFI:NTFS, is usually due to the Windows bootloader UEFI:NTFS is trying to chain load reporting that it cannot proceed with the boot.
-
-In other words, the <code>[17] No mapping</code> error message is an error that usually comes from Microsoft Windows and that indicates that the Windows installer is unable to boot. It is the generic UEFI error code returned by the UEFI Windows boot manager whenever it experiences an issue that forces it to abort the boot.
-
-This may happen for instance if the [https://arstechnica.com/information-technology/2023/03/unkillable-uefi-malware-bypassing-secure-boot-enabled-by-unpatchable-windows-flaw/ ''Black Lotus''] [https://support.microsoft.com/en-gb/topic/kb5027455-guidance-for-blocking-vulnerable-windows-boot-managers-522bb851-0a61-44ad-aa94-ad11119c5e91 UEFI Lock] has been enabled on your system and you are using a pre 23H1 Windows boot manager but you don't have an <code>SkuSiPolicy.p7b</code> on your boot media (which the Microsoft bootloader considers a critical error and therefore refuses to continue to boot). It may also happen if, for any reason, the Windows boot manager is unable to locate all the files it needs to boot the system or if it considers that the current Windows partition is unsuitable for boot.
-
-In case this is a a security issue, and especially one with the absence of <code>SkuSiPolicy.p7b</code>, you can try to '''temporarily''' disable Secure Boot to see if it helps. But otherwise, you will have to find what it is exactly with your system (or your boot media) that is causing the Windows bootloader to declare that it cannot proceed with boot.
-
 == Verifying shim SBAT data failed: Security Policy Violation ==
 
 Starting in August 2024, if you are trying to boot a Linux installation media on a system where Windows 11 has been installed, you may run into the error <code>Verifying shim SBAT data failed: Security Policy Violation</code> when trying to boot the media.
@@ -876,6 +848,14 @@ You should usually be able to confirm this by attempting to format your drive, u
 This means that there is very little Rufus can do, as Rufus does rely on Windows' native services to format a device, and therefore, if Windows itself cannot format your device, neither will Rufus.
 
 If you are reporting an issue with this error then, unless you have actually tested that Windows was able to format your drive using the same file system as the one you selected in Rufus, whereas Rufus failed, I will simply point you to this FAQ entry, as there is not much I can do about Windows' native incompatibilities.
+
+== Could not mount Windows ISO for build number detection ==
+
+If you are getting an error in the log about mounting a Windows ISO for build number detection (typically preceded by a <code>[0x00000079] The semaphore timeout period has expired.</code> error), it means that your Windows system is improperly configured, and is no longer able to mount ISO files, whereas any vanilla Windows system, since the release of Windows 8, should be able to do so without issue.
+
+This can be due to multiple reasons, '''all of which''' having to do with the user of a system having altered it in a manner that breaks native ISO mounting, and that therefore needs to be fixed by this same user (since Rufus cannot "magically" work around a broken Windows configuration).
+
+In some instances, this can happen after having installing software related to CD-burning, as these may leave filters drivers that block the mounting of ISOs, and it can be resolved by making sure that the software, and all of its associated drivers, have been fully removed.
 
 == I'm trying to work with an ISO, but Rufus says it's unsupported ==
 
