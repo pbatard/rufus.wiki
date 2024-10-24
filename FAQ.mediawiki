@@ -720,7 +720,9 @@ You should also understand that there's only so much software developers, includ
 
 The way it works, and this is what Microsoft did, is you announce public system requirements (which, in the case of Windows 11, officially required using a modern CPU with <code>PopCnt</code> and <code>SSE4.2</code> from the very first release), while still providing an '''unofficial''' "grace period", during which you ''might'' be able to apply bypasses to continue to run the software on hardware that does not meet these requirements... until the day where the software developer enforces them. And 24H2 is when they made the requirement for a CPU that supports <code>PopCnt</code> and <code>SSE4.2</code> come into actual effect.
 
-In short: You shouldn't expect to be able to run Windows on hardware it wasn't designed for forever. You got granted the ability to do so for a few years, but it should be obvious that this was always going to end '''eventually''', and that, at some stage, you will have to upgrade your hardware to benefit of modern features (most of which aren't simply "gimmicks", but elements that actually improve the software).
+In short: You shouldn't expect to be able to run Windows on hardware it wasn't designed for forever. You got granted the ability to do so for a few years, but it should be obvious that this was always going to end '''eventually''', and that, at some stage, you do have to upgrade your hardware to benefit from modern features (most of which aren't simply "gimmicks", but elements that actually improve the software).
+
+And, '''no''', Rufus can not ''magically'' add bypasses that'll work around these restrictions.
 
 == ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA ==
 
