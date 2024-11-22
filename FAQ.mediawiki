@@ -1043,7 +1043,7 @@ Therefore, unless you actually experience an issue with Syslinux during boot, yo
 
 Finally, in case you are having issues with your internet connectivity (corporate filtering, etc.), you may want to see [https://github.com/pbatard/rufus/wiki/Usage-Notes#Where_to_manually_copy_the_SyslinuxGRUB_files_if_Rufus_cant_download_them this entry from the Usage Notes].
 
-== How can I prevent a specific USB drive from being listed by Rufus ==
+== How can I prevent a specific drive from being listed by Rufus ==
 
 If you have a USB drive that is plugged regularly on your computer, and that you want to make sure not to format with Rufus, even accidentally, you can actually tell Rufus to always ignore this drive so that it will never get listed. Note however that this can only apply to USB drives, and not non USB hardware (such as virtual drives).
 
@@ -1058,6 +1058,10 @@ For instance, if you saw a line such as <code>Found USB device 'Mushkin Ventura 
 If using the portable version, the process is basically the same, except you would add the following line to your <code>.ini</code> file:
 
 <code>IgnoreUsb01 = 0x174C55AA</code>
+
+Alternatively, starting with Rufus 4.7, you can also filter any GPT disks (regardless of whether it's USB, or VHD, or hotplug SATA) by creating <code>IgnoreDisk01</code> to <code>IgnoreDisk08</code> <code>REG_SZ</code> keys with the GPT GUID of the disk you want Rufus to ignore.
+
+Thus, if you create an <code>IgnoreDisk01</code> registry string with value <code>{F333EC2E-25C9-488D-A7FC-9147C2367623}</code>, any GPT disk with this <code>Disk GUID</code> will be ignored. Note that you can find the <code>Disk GUID</code> of any GPT disk detected by Rufus in the Rufus log.
 
 == How can I remove the "Press any key to boot from USB" prompt? ==
 
