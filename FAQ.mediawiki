@@ -823,7 +823,13 @@ At any rate, <code>Access is denied</code> is '''NOT''' a problem that is intern
 
 == Error [0x00000015] The device is not ready ==
 
-This error can happen early on in the formatting process if you happen to have disabled automounting (which is a different feature from autorun) and if you are using a ''Fixed'' USB drive.
+The first thing you want to do if you get this error is validate whether this is a Rufus specific issue, or an environmental one, where you get the same error when trying to format a drive, even when Rufus is not involved at all.
+
+To accomplish just that, and before you report an error in the Rufus issue tracker, you should try the steps detailed [https://www.tomshardware.com/news/format-hard-drive-command-prompt,37632.html here] to partition and format your drive using <code>diskpart</code> to see if you also get a <code>The device is not ready</code> in diskpart. Note that instead of using <code>format fs=ntfs<code> you may want to use <code>format fs=ntfs quick</code> to use ''Quick Format'' (although it shouldn't matter much if you run into an error).
+
+If you get an error with <code>diskpart</code>, then clearly your issue has nothing to do with Rufus, and you will have to find what in your environment is causing the problem, or contact Microsoft support about it.
+
+Note that this error can happen early on in the formatting process if you happen to have disabled automounting (which is a different feature from autorun) and if you are using a ''Fixed'' USB drive.
 If that is the case, you should do the following:
 # Open an elevated command prompt (type <code>cmd</code> in the Windows menu search box, then right click on <code>cmd.exe</code> and select ''Run as Administrator'').
 # Type: <code>mountvol /e</code>
