@@ -716,7 +716,7 @@ If you see the above prompt when trying to perform an in-place upgrade to Window
 
 The requirement for modern CPU features is part of critical Windows 11 code, that Microsoft introduced with 24H2 and that '''cannot be bypassed'''.
 
-You should also understand that there's only so much software developers, including myself and Microsoft, want to go to continue to support old platforms, when there exists new feature (in this case new CPU extensions) that can make the software better, and that there has to be a cutting point at which environments that do not support these new features have to left behind.
+You should also understand that there's only so much software developers, including myself and Microsoft, want to go to continue to support old platforms, when there exists new feature (in this case new CPU extensions) that can make the software better, and that there has to be a cutting point at which environments that do not support these new features have to be left behind.
 
 The way it works, and this is what Microsoft did, is you announce public system requirements (which, in the case of Windows 11, officially required using a modern CPU with <code>PopCnt</code> and <code>SSE4.2</code> from the very first release), while still providing an '''unofficial''' "grace period", during which you ''might'' be able to apply bypasses to continue to run the software on hardware that does not meet these requirements... until the day where the software developer enforces them. And 24H2 is when they made the requirement for a CPU that supports <code>PopCnt</code> and <code>SSE4.2</code> come into actual effect.
 
