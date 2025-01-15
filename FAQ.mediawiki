@@ -579,7 +579,7 @@ By ensuring that only one or the other can be used for Windows installation, the
 
 Note that this does not apply for Windows To Go and that you can also enable dual UEFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see [[FAQ#user-content-Power_keysCheat_modes|below]]) with Rufus 2.0 or higher. Also, if your UEFI firmware integrates an NTFS driver natively, then you may also find that you can dual boot a USB created in Rufus, even if only BIOS-CSM was specified.
 
-== Why does Rufus warn about Secure Boot security violation on ISOs that were downloaded from Microsoft? ==
+== Why does Rufus warn about Secure Boot security violations, even on ISOs that were downloaded from Microsoft? ==
 
 === Preamble ===
 
@@ -589,7 +589,7 @@ As a result, and since Secure Boot uses dynamic revocation, in which the Secure 
 
 Therefore, so that users are not surprised when that happens, Rufus does produce a warning (this is not an error) when it detects that an ISO uses a bootloader that has been revoked.
 
-=== Answer ===
+=== Only you can decide who to trust ===
 
 Now, the fact that Rufus produces a warning about an ISO using a vulnerable bootloader, as it should, does not imply that the ISO is malicious. You can have a vulnerable bootloader on an otherwise perfectly clean ISO, that isn't going to install a UEFI rootkit behind your back, such as the ones you obtained directly from Microsoft (or ones for which you have validated the SHA-1 to make sure that it matches the official Microsoft values).
 
