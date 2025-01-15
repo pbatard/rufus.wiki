@@ -589,7 +589,7 @@ As a result, and since Secure Boot uses dynamic revocation, in which the Secure 
 
 Therefore, so that users are not surprised when that happens, Rufus does produce a warning (this is not an error) when it detects that an ISO uses a bootloader that has been revoked.
 
-=== Only you can decide who to trust ===
+=== Ultimately, only you can decide who to trust ===
 
 Now, the fact that Rufus produces a warning about an ISO using a vulnerable bootloader, as it should, does not imply that the ISO is malicious. You can have a vulnerable bootloader on an otherwise perfectly clean ISO, that isn't going to install a UEFI rootkit behind your back, such as the ones you obtained directly from Microsoft (or ones for which you have validated the SHA-1 to make sure that it matches the official Microsoft values).
 
