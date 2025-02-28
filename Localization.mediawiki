@@ -179,6 +179,6 @@ If you want to edit an existing homepage translation:
 
 === Internal notes for Pete regarding staging server ===
 
-If a locale doesn't exist on Debian, it needs to be created in <code>/usr/share/i18n/SUPPORTED/</code>, then added to <code>/etc/locale.gen</code> and then <code>locale-gen -a</code> needs to be run. This can be used for instance, to add <code>jv_ID</code> by copying/editing <code>id_ID</code>.
+If a locale doesn't exist on Debian, its file entry needs to be created in <code>/usr/share/i18n/locales/</code>, then its name needs to be added to <code>/usr/share/i18n/SUPPORTED</code> and <code>/etc/locale.gen</code>. Then <code>locale-gen -a</code> needs to be run. This can be used for instance, to add <code>jv_ID</code> by copying/editing <code>id_ID</code>.
 
 Then Apache should be restarted and the locale should display.
