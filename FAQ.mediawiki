@@ -66,7 +66,7 @@ Now, if you still think you would ''really'' like to validate the SHA-256 of the
 
 The quick summary of this is that I do '''NOT''' have control over the ads that are being displayed on the website, so if you do see deceptive ads, and you are serious about making sure other people don't get them, '''you''' will need to report them [https://support.google.com/ads/troubleshooter/4578507?sjid=6272072861454031843-EU&visit_id=638776524833859812-3862398&rd=1 here].
 
-Especially, if you see misleading ads such as ones with a fake download button, I should be reported as violating Google's policies against scamming.
+Especially, if you see misleading ads such as ones with a fake download button, I should be reported as violating Google's policies against scamming. And, as much as you may believe otherwise, I guarantee you that there is no tuning, that Google provides, to either allow or prevent ads with fake download from ever being displayed (because if there was, you bet that I would make sure they never, ever display). 
 
 Now, the longer explanation is that I chose to go with Google Adsense as my advertiser (which means that, ultimately, Google controls the ads it places on the website, not me), precisely because, as the most prominent ad broker in the business, and with the level of resources that a company like Google should be able to muster, I estimate that if there exists one entity that should be better positionned to filter out scammy and deceptive ads better than anybody else, it has to be Google.
 
