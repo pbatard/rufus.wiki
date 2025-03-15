@@ -64,7 +64,7 @@ Now, if you still think you would ''really'' like to validate the SHA-256 of the
 
 == I have seen some deceptive ads on your website. How dare you! ==
 
-The quick summary of this is that I do '''NOT''' have control over the ads that are being displayed on the website, so if you do see deceptive ads, '''you''' should report it [https://support.google.com/ads/troubleshooter/4578507?sjid=6272072861454031843-EU&visit_id=638776524833859812-3862398&rd=1 here].
+The quick summary of this is that I do '''NOT''' have control over the ads that are being displayed on the website, so if you do see deceptive ads, and you are serious about making sure other people don't get them, '''you''' will need to report them [https://support.google.com/ads/troubleshooter/4578507?sjid=6272072861454031843-EU&visit_id=638776524833859812-3862398&rd=1 here].
 
 Especially, if you see misleading ads such as ones with a fake download button, you can report it as violating Google's policies against scaming.
 
