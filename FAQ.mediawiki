@@ -62,7 +62,7 @@ As it is of course possible for somebody else to create a non-official version o
 
 Now, if you still think you would ''really'' like to validate the SHA-256 of the executable yourself, know that, since all of the binaries we publish are built from the automated (and public) GitHub Actions system, rather than on our own development machine, you can still do that, as we do produce the SHA-256 as part of the build process. You will however need to strip the digital signature first (and possibly zero-out the PE Checksum) before computing the SHA-256 on your end for comparison, as explained on our [[Security#Tamperproof_signed_executable|Security]] page (which I strongly invite you to read if you are worried about validating that an application is not malicious before running it).
 
-== I've seen some deceptive ads on your website. How dare you! ==
+== I have seen some deceptive ads on your website. How dare you! ==
 
 The quick summary of this is that I do '''NOT''' have control over the ads that are being displayed on the website, so if you do see deceptive ads, '''you''' should report it [https://support.google.com/ads/troubleshooter/4578507?sjid=6272072861454031843-EU&visit_id=638776524833859812-3862398&rd=1 here].
 
