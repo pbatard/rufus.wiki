@@ -565,7 +565,7 @@ You may also want to read [[Security|this]] and especially [[Security#Tamperproo
 
 Finally, ''Nir Sofer'', of [https://www.nirsoft.net/ NirSoft] fame, very eloquently put how Antivirus companies are causing a big headache to small developers [https://blog.nirsoft.net/2009/05/17/antivirus-companies-cause-a-big-headache-to-small-developers/ in a blog article that I invite you to read], because I share his feelings exactly on why trying to contact Antivirus companies is a losing battle.
 
-== Why is Rufus 4.7 not available from the Microsoft Store ==
+== Why is Rufus 4.7 still not available from the Microsoft Store? ==
 
 On 2025.04.09, the day we released Rufus 4.7, while also submitting an updated package to the Microsoft Store for immediate publishing.
 
