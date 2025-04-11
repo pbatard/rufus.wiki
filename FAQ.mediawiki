@@ -579,7 +579,7 @@ Considering that this yet another totally arbitrary obstacle, introduced by Micr
 
 As a result, the version available from the store, and which you will still see listed if searching for ''"Windows"'' or ''"Linux"'', is Rufus v4.6.
 
-In the meantime, since the regular version can function unrestricted, does not need an installer, is digital signed to validate its provenance and, just like the store version, does include a comprehensive update mechanism so that you can make sure that you always run the latest version, we recommend that you simply navigate to https://rufus.ie to download and run that version.
+In the meantime, since the regular version can function unrestricted, does not need an installer, is digital signed to validate its provenance and, just like the store version, does include a comprehensive update mechanism so that you can make sure that is is being kept up to date, we recommend that you simply navigate to https://rufus.ie to download and run that version.
 
 == Why does Rufus need to delete all partitions/volumes when creating a drive? ==
 
