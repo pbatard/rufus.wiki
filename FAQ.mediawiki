@@ -565,6 +565,20 @@ You may also want to read [[Security|this]] and especially [[Security#Tamperproo
 
 Finally, ''Nir Sofer'', of [https://www.nirsoft.net/ NirSoft] fame, very eloquently put how Antivirus companies are causing a big headache to small developers [https://blog.nirsoft.net/2009/05/17/antivirus-companies-cause-a-big-headache-to-small-developers/ in a blog article that I invite you to read], because I share his feelings exactly on why trying to contact Antivirus companies is a losing battle.
 
+== Why is Rufus 4.7 not available from the Microsoft Store ==
+
+On 2025.04.09, the day we released Rufus 4.7, while also submitting an updated package to the Microsoft Store for immediate publishing.
+
+A few hours later, Microsoft got back to us stating that the new 4.7 package violated '''new''' rules, that Microsoft has introduced since the release of Rufus 4.6, because it happens to mention ''Windows'' and ''Linux'' in its metadata (which, for a product that is primarily used to create installation media for Windows and/or Linux, one should reasonably expect to be acceptable).
+
+Microsoft's ''official'' answer for disallowing said terms is that they no longer allow ''"keywords which are product titles that aren't published by you"'', which of course, doesn't make much sense when one realises that the only problemtaic keywords they listed were ''Windows'', ''Linux'' and ''Windows to Go'', whereas a term like ''UEFI'', that is also referenced in the same metadata list and that does refer to software that I am not publishing myself, is apparently being deemed acceptable by Microsoft under the same rule.
+
+Obviously, this triggering of the new rule seems to derive more of an overzealous IA than an actual human review, so we have been trying to appeal to Microsoft to apply common sense and allow an application that helps people install ''Windows'' or ''Linux'', to be listed under the store search results if one types such a term. Yet, despite having expressed our views to an actual Microsoft employee, our message seem to have fallen on death ears.
+
+Considering that this yet another totally arbitrary obstacle, introduced by Microsoft, along the many others that infrige on the ability of Windows developers to publish their applications in the Microsoft Store under reasonable conditions (for instance, another limitation of Rufus from the Microsoft Store compared to the regular version is that, due to another arbitrary restriction, the modern Virtual Disk Service API of Windows is uanavailable, which also restricts its capabilities), we have decided that, for the time being, since we can not agree with Microsoft's '''demands''' unless they clarify what they suggest we do when it comes to making sure that the product metadata is accurate for a product whose primary functions is the creation of Windows and Linux boot media, we would not be bending over backwards to satisfy Microsoft's new arbitrary restrictions.
+
+As a result, the version available from the store, and which you will still see listed if searching for ''"Windows"'' or ''"Linux"'', is Rufus v4.6.
+
 == Why does Rufus need to delete all partitions/volumes when creating a drive? ==
 
 The goal of Rufus is to ensure that your USB is gonna boot, period. As a result, it is not going to take any shortcuts that might jeopardize that goal.
