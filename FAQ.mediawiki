@@ -567,7 +567,7 @@ Finally, ''Nir Sofer'', of [https://www.nirsoft.net/ NirSoft] fame, very eloquen
 
 == Why is Rufus 4.7 still not available from the Microsoft Store? ==
 
-On 2025.04.09, the day we released Rufus 4.7, while also submitting an updated package to the Microsoft Store for immediate publishing.
+On 2025.04.09, the day we released Rufus 4.7, we also submitted an updated package to the Microsoft Store for immediate publishing.
 
 A few hours later, Microsoft got back to us stating that the new 4.7 package violated '''new''' rules, that Microsoft has introduced since the release of Rufus 4.6, because it happens to mention ''Windows'' and ''Linux'' in its metadata (which, for a product that is primarily used to create installation media for Windows and/or Linux, one should reasonably expect to be acceptable).
 
