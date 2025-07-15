@@ -284,6 +284,8 @@ And I also have to be very categorical about this, '''NO''', there do not exist 
 
 '''Note 1:''' You should no longer have to disable Secure Boot if you use Rufus 3.17 or later, as the UEFI:NTFS bootloaders being used by these versions are [https://github.com/pbatard/rufus/tree/master/res/uefi Secure Boot signed].
 
+'''Note 2:''' However, because Microsot is trying to introduce a two-tier system for Secure Boot, with 2 different Secure Boot validation chains, with one for Microsoft and one for everybody else, and where the Microsoft chain is somehow ''"more equal"'' than the other, '''on some systems''', you may also have to enable the ''3rd party UEFI CA'' for Secure Boot in your UEFI firmware.
+
 Also known as: ''"Surely, because it says 'Secure', it shouldn't be disabled, ever!!!"''
 
 First, you might want to realise that a name is just that, '''a name''', and that it's not because someone slaps a big ''"Secure"'' sticker onto a product or software, that it suddenly makes it any more secure. For instance, you may call the [https://en.wikipedia.org/wiki/ROT13 ROT13] encryption algorithm "secure encryption" all you want, it still doesn't make it an actual secure means of encrypting data...
