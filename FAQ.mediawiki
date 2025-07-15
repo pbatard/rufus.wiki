@@ -278,7 +278,7 @@ Therefore, with this being said, and if you had actually bothered to '''try''', 
 # The above does allow to boot images that contain files larger than 4 GB
 # You should trust Rufus when it allows you to select a specific file system, even in ''GPT for UEFI'' mode
 
-And I also have to be very categorical about this, '''NO''', there do not exist UEFI firmwares where not using FAT32 is problematic. If your UEFI firmware supports FAT32, then it also supports NTFS, period, because UEFI is designed to be filesystem agnostic.
+And I also have to be very categorical about this, '''NO''', there do not exist UEFI firmwares where not using FAT32 is problematic. '''If your UEFI firmware supports FAT32, then it also supports NTFS, period, because, per specs, UEFI is designed to be filesystem agnostic, which means that what works for FAT32 must also work for NTFS (or any other filesystem for which a UEFI driver is provided).'''
 
 == Why do I need to disable Secure Boot to use UEFI:NTFS? ==
 
