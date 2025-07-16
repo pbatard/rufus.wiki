@@ -1,1 +1,1 @@
-[![CC-BY-SA 4.0](https://cdn.rawgit.com/wiki/pbatard/rufus/images/cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)<br/>Copyright © 2012-2025 __Pete Batard__
+[![CC-BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)<br/>Copyright © 2012-2025 __Pete Batard__
