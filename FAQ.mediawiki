@@ -353,7 +353,7 @@ However, even with the Windows 11 25H2, Microsoft is still publishing installati
 
 This short guide explains how you can use Rufus and [https://github.com/pbatard/Mosby?tab=readme-ov-file#mosby---more-secure-secure-boot Mosby] to remedy this, and how to secure a UEFI system and install Windows 11 25H2 on it. Please take note however that this guide is only intended for systems where you are going to install Windows from scratch because, if you have a running Windows installation, you should instead follow the steps detailed in [https://support.microsoft.com/en-us/topic/how-to-manage-the-windows-boot-manager-revocations-for-secure-boot-changes-associated-with-cve-2023-24932-41a975df-beb2-40c1-99a3-b3ff139f832d#bkmk_mitigation_guidelines KB5025885].
 
-=== Part 1: How to update '''any''' UEFI firmware to install the newer <code>Windows UEFI CA 2023</code> certificate and revoke the obsolete <code>PCA 2011</code> one ===
+=== Part 1: Updating your UEFI firmware to install the newer <code>Windows UEFI CA 2023</code> certificate and revoke the obsolete <code>PCA 2011</code> one ===
 
 # In Rufus, click on the arrow next to the SELECT button and switch the button to DOWNLOAD.
 # Once that is done, click on the newly labelled DOWNLOAD button and wait until the dialog appears.
@@ -370,7 +370,7 @@ This short guide explains how you can use Rufus and [https://github.com/pbatard/
 
 However, in this configuration, and as mentioned above, because the default Windows UEFI bootloaders from the Windows 11 25H2 ISO are still signed with <code>PCA 2011</code>, you will find that if you create a Windows installation media, it produces a Security Validation error '''as it should''', when you attempt to boot from it.
 
-=== Part 2: How to create Windows 11 installation media that works on platforms where <code>PCA 2011</code> has been revoked. ===
+=== Part 2: Creating Windows 11 installation media that works on platforms where <code>PCA 2011</code> has been revoked. ===
 
 This task is a lot easier than the previous one. This requires using Rufus 4.10 or later.
 
