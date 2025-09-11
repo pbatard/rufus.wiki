@@ -343,6 +343,41 @@ The way to validate that your image is genuine and not corrupted is very easy:
 # If you do get a result (For the SHA-1 above, that would be <code>Windows 10 (consumer edition), version 1809 (Updated Sept 2018) (x64) - DVD (English)</code>), then it means that your ISO is a genuine retail Microsoft ISO, and that it has not been altered in any way.
 # If, on the other hand, you do not get any result, then it means that the ISO you are trying to use is either corrupted, or has been altered (maliciously or not), and it is not a genuine Microsoft retail ISO. You should, therefore, try to steer away from using it, and instead try to locate a genuine ISO.
 
+== How do I secure a PC for the PCA 2011 Windows UEFI certificate revocation and install Windows 11 25H2 on it? ==
+
+As you may or may not have heard, because of many, many Windows UEFI bootloader vulnerabilities and the fast approaching expiration of the Microsoft credential used to sign said bootloaders (further referenced as <code>PCA 2011</code>, which expires in October 2026), '''any''' UEFI system that wants to claim to be secure '''should''' already have revoked the <code>PCA 2011</code> from their Secure Boot database and installed the newer <code>Windows UEFI CA 2023</code> certificate, if they want to avoid the possibility of their machine being compromised.
+
+This is because, if you currently have the <code>PCA 2011</code> certificate still enabled on your platform, and regardless of whether that platform is secured with password protected firmware and has Secure Boot enabled, '''anybody''' who has physical access to your machine can install a persistent UEFI rootkit on it, by booting one of the many vulnerable Windows UEFI bootloaders that Microsoft has not formally revoked, and thus compromise your running Operating System (regardless of whether it's Windows or Linux).
+
+However, even with the Windows 11 25H2, Microsoft is still publishing installation images with bootloaders that are signed using the problematic <code>PCA 2011</code> certificate, thereby further delaying the move away this untrustworthy certificate, while also making it difficult for people who did revoke <code>PCA 2011</code>, as everybody should have, to install Windows 11 on those platforms since UEFI bootloaders can only be signed by one certificate, so you can't have a Windows UEFI bootloader that works for both <code>PCA 2011</code> and <code>Windows UEFI CA 2023</code> when Secure Boot is enabled.
+
+This short guide explains how you can use Rufus and [https://github.com/pbatard/Mosby?tab=readme-ov-file#mosby---more-secure-secure-boot Mosby] to remedy this, and how to secure a UEFI system and install Windows 11 25H2 on it. Please take note however that this guide is only intended for systems where you are going to install Windows from scratch because, if you have a running Windows installation, you should instead follow the steps detailed in [https://support.microsoft.com/en-us/topic/how-to-manage-the-windows-boot-manager-revocations-for-secure-boot-changes-associated-with-cve-2023-24932-41a975df-beb2-40c1-99a3-b3ff139f832d#bkmk_mitigation_guidelines KB5025885].
+
+=== Part 1: How to update '''any''' UEFI firmware to install the newer <code>Windows UEFI CA 2023</code> certificate and revoke the obsolete <code>PCA 2011</code> one ===
+
+# In Rufus, click on the arrow next to the SELECT button and switch the button to DOWNLOAD.
+# Once that is done, click on the newly labelled DOWNLOAD button and wait until the dialog appears.
+# In the ''Version'' dropdown select ''UEFI Shell 2.2'' and click ''Continue''.
+# For all the other dropdowns (''Release'', ''Edition'', ''Language'', ''Architecture'') select the default and click ''Continue'' until you get to see a ''Download'' button.
+# Click on ''Download'' and save the UEFI Shell ISO to a location of your choice.
+# Once the ISO has been downloaded (or selected if you downloaded it outside of Rufus), and provided that you have a USB Flash Drive plugged in your computer, click ''START'' in Rufus and let it create your boot media.
+# Insert that boot media on the computer you want to update the Secure Boot certificates of and power up that computer.
+# Do not attempt to boot that media, but instead press <code>Del</code> or <code>F2</code> to enter your UEFI firmware settings.
+# In the UEFI firmware settings, most likely in a BIOS/Secure Boot menu, disable Secure Boot and under ''Key Management'' (or a similar menu) choose ''Setup Mode'' or ''Delete Secure Boot variables'' (or a similar entry). This is necessary so that your plaform is placed in ''Setup Mode'' which is the only mode that allows editing the Secure Boot DB and DBX certificates (along with booting into the UEFI Shell, that cannot be accomplished when Secure Boot is enabled).
+# Reboot the platform and now boot into the UEFI media, which should get you into the UEFI Shell.
+# From the UEFI Shell prompt type <code>Mosby -x</code> and follow the prompts, so that your Secure Boot variables and databases are updated to the most up to date version.
+# Reboot your platform and (if needed) re-enable Secure Boot. Your platform is now secure, with <code>Windows UEFI CA 2023</code> having been installed as a valid certificate, the revocation databases updated to latest (including Microsoft's SVN), and the problematic <code>PCA 2011</code> certificate also revoked.
+
+However, in this configuration, and as mentioned above, because the default Windows UEFI bootloaders from the Windows 11 25H2 ISO are still signed with <code>PCA 2011</code>, you will find that if you create a Windows installation media, it produces a Security Validation error '''as it should''', when you attempt to boot from it.
+
+=== Part 2: How to create Windows 11 installation media that works on platforms where <code>PCA 2011</code> has been revoked. ===
+
+This task is a lot easier than the previous one. This requires using Rufus 4.10 or later.
+
+# In Rufus, select a Windows 11 25H2 ISO (Note that Windows 11 24H2 ISOs will '''not''' work because Microsoft screwed up compatibility with <code>Windows UEFI CA 2023</code> there).
+# Click ''START'' and, on the ''Windows User Experience'' dialog make sure to check the ''Use 'Windows CA 2023' signed bootloaders'' option (along with any other installer customisation option you wish to enabled).
+# Let Rufus create the media and boot it on the target platform. Because Rufus made sure that the UEFU bootloaders on your media are the <code>Windows UEFI CA 2023</code> signed ones instead of the <code>PCA 2011</code>, you will be able to proceed to a full installation of Windows.
+
 = Planned Features =
 
 == Do you plan to add multiboot support? ==
