@@ -368,7 +368,7 @@ This short guide explains how you can use Rufus and [https://github.com/pbatard/
 # From the UEFI Shell prompt type <code>Mosby -x</code> and follow the prompts, so that your Secure Boot variables and databases are updated to the most up to date version and so that <code>PCA 2011</code> is revoked (which is what the extra `-x` option does).
 # Reboot your platform and (if needed) re-enable Secure Boot. Your platform is now secure, with <code>Windows UEFI CA 2023</code> having been installed as a valid certificate, the revocation databases updated to latest (including Microsoft's SVN), and the problematic <code>PCA 2011</code> certificate also revoked.
 
-However, in this configuration, and as mentioned above, because the default Windows UEFI bootloaders from the Windows 11 25H2 ISO are still signed with <code>PCA 2011</code>, you will find that if you create a Windows installation media, it produces a Security Validation error '''as it should''', when you attempt to boot from it.
+However, in this configuration, and as mentioned above, because the default Windows UEFI bootloaders from the Windows 11 25H2 ISO are still signed with <code>PCA 2011</code>, you will find that if you create a Windows installation media, it produces a Security Validation error, '''as it should''', when you attempt to boot from it. Which means you need to create a <code>Windows UEFI CA 2023</code> compatible installation media, in the manner described hereafter.
 
 === Part 2: Creating Windows 11 installation media that works on platforms where <code>PCA 2011</code> has been revoked. ===
 
