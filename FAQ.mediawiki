@@ -355,8 +355,8 @@ This short guide explains how you can use Rufus and [https://github.com/pbatard/
 
 === Part 1: Updating your UEFI firmware to install the newer <code>Windows UEFI CA 2023</code> certificate and revoke the obsolete <code>PCA 2011</code> one ===
 
-# In Rufus, click on the arrow next to the ''SELECT'' button and switch the button to ''DOWNLOAD'' (if you do not see the arrow or have trouble understanding these steps, please see [[FAQ#user-content-Help_I_dont_see_the_ISO_download_button|this other FAQ entry]]).
-# Once that is done, click on the newly labelled DOWNLOAD button and wait until the dialog appears.
+# In Rufus, click on the arrow next to the ''SELECT'' button and switch the button to ''DOWNLOAD'' (NB: If you do not see the arrow or have trouble understanding these steps, you may want to refer to [[FAQ#user-content-Help_I_dont_see_the_ISO_download_button|this other FAQ entry]]).
+# Once that is done, click on the newly labelled ''DOWNLOAD'' button and wait until the dialog appears.
 # In the ''Version'' dropdown select ''UEFI Shell 2.2'' and click ''Continue''.
 # For all the other dropdowns (''Release'', ''Edition'', ''Language'', ''Architecture'') select the default and click ''Continue'' until you get to see a ''Download'' button.
 # Click on ''Download'' and save the UEFI Shell ISO to a location of your choice.
