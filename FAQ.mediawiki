@@ -375,7 +375,7 @@ However, in this configuration, and as mentioned above, because the default Wind
 This task is a lot easier than the previous one. However it requires the use of Rufus v4.10 or later.
 
 # In Rufus, select a Windows 11 25H2 ISO (Note that Windows 11 24H2 ISOs will '''not''' work on account that Microsoft screwed up compatibility with <code>Windows UEFI CA 2023</code> in those images. Only the Windows 11 25H2 ISOs are compatible with a <code>Windows UEFI CA 2023</code> installation).
-# Click ''START'' and, on the ''Windows User Experience'' dialog make sure to check the ''Use 'Windows CA 2023' signed bootloaders'' option (along with any other installer customisation option you wish to enable).
+# Click ''START'' and, on the ''Windows User Experience'' dialog make sure to check the ''Use 'Windows CA 2023' signed bootloaders'' option '''as well as the ''Remove requirement for 4GB+ RAM, Secure Boot and TPM 2.0'' option, as Rufus 4.10 will produce an error otherwise''' (please note that, contrary to what you might believe, this option will still use TPM and Secure Boot if available as it's simply a "bypass if not present", NOT a "disable if present"), along with any other installer customisation option you wish to enable.
 # Let Rufus create the media and boot it on the target platform. Because Rufus ensured that the UEFI bootloaders on your media are the <code>Windows UEFI CA 2023</code> signed ones, instead of the <code>PCA 2011</code>, you will then be able to proceed to a full installation of Windows without having to disable Secure Boot.
 
 = Planned Features =
