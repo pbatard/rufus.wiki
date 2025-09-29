@@ -644,7 +644,7 @@ Now, the fact that Rufus produces a warning about an ISO using a vulnerable boot
 
 However, Rufus obviously has no way to tell where exactly you downloaded your ISO, and whether it should be considered "safe". In other words, Rufus cannot tell if you downloaded a dodgy ISO with a '''vulnerable''' bootloader and a potential UEFI rootkit from a non-reputable site or from malicious actors, or if you downloaded a clean ISO with a '''vulnerable''' bootloader but (allegedly) non-malicious data from a site like Microsoft.
 
-So it does alert you, and will continue to do so, as soon as it detects that you are using an ISO that includes a vulnerable bootloader, so that '''you''' can then make the decision of whether '''you''' want to trust that specific ISO, and the place where you obtained it, or not.
+So it does alert you, and will continue to do so, as soon as it detects that you are using an ISO that includes a vulnerable bootloader, so that '''you''' can then make the decision of whether '''you''' want to trust that specific ISO, and agree to disable Secure Boot to boot it (since, as with any bootloaders that were revoked by UEFI, this will be your only option until Windows updates itself, and its bootloaders, to replace them with non revoked versions).
 
 == Why does Rufus create an autorun.inf file? Isn't that dangerous? ==
 
