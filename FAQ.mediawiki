@@ -439,13 +439,9 @@ What's more, unless your USB Flash Drive is set by the manufacturer to behave as
 
 i.e. Do you plan to allow a feature that can reverse what Rufus does when converting a bootable ISO to bootale USB, so that a bootable ISO can be created back again?
 
-The answer to that is '''no''' on account that:
+This was added in Rufus 4.10. If you show the advanced drive properties, and you have a compatible USB or VHD drive selected, then you can click the "save" icon next to it to save the drive content to an ISO.
 
-# Doing so for BIOS boot is incredibly complex, since BIOS optical boot and BIOS HDD/USB boot use completely different method, and it's already taken me years to craft a reliable '''one way''' BIOS optical boot → BIOS USB boot '''conversion''' (and no that conversion process, when you have it in one direction, is not something that you can revert easily).
-# Doing so for UEFI boot is completely pointless, since all you have to do to create a UEFI bootable ISO is simply use one of the many CD-burning applications (that allow you to save to an ISO) and select the content of the USB as your source for the ISO (since, unlike BIOS, UEFI works entirely at the file system level, so as long as you have the same files in your ISO as what you have on the USB, you can use that ISO to recreate the USB, and it will be UEFI bootable). For a no-fuss way of creating a bootable UEFI ISO from a bootable UEFI USB drive created by Rufus, I would recommend [https://www.trustfm.net/software/utilities/Folder2Iso.php Folder2Iso].
-# You can already use Rufus to create a VHD/VHDX image, which, in most cases, is probably what you are really after. Rufus will happily open and write <code>.vhd</code>/<code>.vhdx</code> images just like it can open <code>.iso</code> images.
-
-What the above means is that, as long as you're planning to boot UEFI-based systems (about every PC that was produced in the last 15 years should support it), there's really no point in having Rufus support a ''USB media to ISO'' feature, as it's simply a ''Create ISO from a bunch of file'' operation, for which there exists plenty of free and readily available dedicated software or you can just already use Rufus to create a VHD image instead of an ISO image and use that.
+Also note that you can already use Rufus to create a VHD/VHDX image anyway (see the relevant entry in this FAQ), which, in most cases, is probably what you are really after. Rufus will happily open and write <code>.vhd</code>/<code>.vhdx</code> images just like it can open <code>.iso</code> images.
 
 == Do you plan to support internal HDDs/SSDs? ==
 
