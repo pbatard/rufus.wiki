@@ -60,7 +60,18 @@ The one thing you may want to verify however, is that the ''User Account Control
 
 As it is of course possible for somebody else to create a non-official version of Rufus and sign it themselves under a different publisher name (but of course, the nice thing about digital signatures is that if they do that in order to create a malicious version of Rufus, the person behind it can easily be tracked, and their signature revoked to immediately prevent users from launching their malicious version).
 
-Now, if you still think you would ''really'' like to validate the SHA-256 of the executable yourself, know that, since all of the binaries we publish are built from the automated (and public) GitHub Actions system, rather than on our own development machine, you can still do that, as we do produce the SHA-256 as part of the build process. You will however need to strip the digital signature first (and possibly zero-out the PE Checksum) before computing the SHA-256 on your end for comparison, as explained on our [[Security#Tamperproof_signed_executable|Security]] page (which I strongly invite you to read if you are worried about validating that an application is not malicious before running it).
+Now, if you still think you would ''really'' like to validate the SHA-256 of the executable yourself, know that, since all of the binaries we publish are built from the automated (and public) GitHub Actions system, rather than on our own development machine, you can still do that, as we do produce the SHA-256 as part of the build process. You will however need to strip the digital signature first (and possibly zero-out the PE Checksum) before computing the SHA-256 on your end for comparison, as explained on our [[Security#Tamperproof_signed_executable|Security]] page (which I strongly invite you to read 
+if you are worried about validating that an application is not malicious before running it).
+
+== Can you help with my Windows specific issue? ==
+
+I'm sorry but, no. I do '''NOT''' supersede Microsoft support.
+
+I understand that, because I provide an application that allows you to install Windows, and also provide a direct support line in the form of e-mail, you might be thinking that maybe I'd also like to help you with your specific Windows installation or configuration problem, but you have to realise a few things:
+
+# Rufus might be free but my time isn't! In other words, it's not because you got my software for free that you should also assume that I have nothing else to do but to help users, especially for free. Time is a very precious commodity, and mine is in very short supply, so, as much as I would like to answer positively to all the requests I receive, using it to help a '''single''' user is never be worth it.
+# Currently, because of Rufus' popularity, I receive about 2 to 5 requests '''every single day''' from people who would like me to help them with their Windows installation. As you may imagine, and since one can reasonably estimate that on average, fulfilling each of these requests would take about 1 hour of my time away from other things, I simply don't have 2 to 5 hours to spare out of an average working day, especially as I'm typically already spending about 1 to 2 hours on support requests that, unlike your ''Could you help me with this Windows specific matter'' are directly related to using Rufus.
+# I'm just one guy, providing stuff entirely for free, whereas Microsoft probably has tens of thousands paid employees just for support. And Windows is popular enough that it also has dozens of popular user forums, where you can ask your question and get an answer. So I will kindly request that you use these avenues instead.
 
 == I have seen some deceptive ads on your website. How dare you! ==
 
