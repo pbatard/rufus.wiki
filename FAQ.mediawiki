@@ -65,7 +65,7 @@ if you are worried about validating that an application is not malicious before 
 
 == Can you help with my Windows specific issue? ==
 
-I'm sorry but, no. I do '''NOT''' supersede Microsoft support.
+I'm sorry but, no. I do '''NOT''' supersede Microsoft support (or your computer manufacturer's support).
 
 I understand that, because I provide an application that allows you to install Windows, and also provide a direct support line in the form of e-mail, it's easy to be thinking that I might also be willing to help you with your specific Windows installation or configuration problem. However, this is not the case, and you have to realise a few things:
 
