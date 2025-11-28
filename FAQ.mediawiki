@@ -635,6 +635,22 @@ By ensuring that only one or the other can be used for Windows installation, the
 
 Note that this does not apply for Windows To Go and that you can also enable dual UEFI+BIOS boot by using the <code>Alt-E</code> cheat mode (see [[FAQ#user-content-Power_keysCheat_modes|below]]) with Rufus 2.0 or higher. Also, if your UEFI firmware integrates an NTFS driver natively, then you may also find that you can dual boot a USB created in Rufus, even if only BIOS-CSM was specified.
 
+== What are these DBX files that Rufus sometimes asks to download? ==
+
+DBXs is the revocation file format used by UEFI for Secure Boot.
+
+As new Secure Boot vulnerabilities are '''constantly''' found in UEFI bootloaders (including Windows bootloaders), that can be exploited by malicious actors, '''every''' PC's UEFI firmware has a database of Secure Boot ''revocations'', that gets updated on a regular basis by the OS, so that, if a new vulnerability is discovered on day D in a specific bootloader, a DBX update can be published on day D+1 to make sure that Secure Boot will '''not''' allow this unsecure bootloader through.
+
+Because these are near real-time updates that happen on regular basis, this obviously requires the Secure Boot machine to run an OS that performs these kind of updates (because these updates are done at the OS level, and not at the UEFI firmware level) and that is connected to the internet, which is not a guarantee. So, if you create a boot drive for such a machine, that uses a UEFI bootloader that has just been revoked, you want to let the user know that there's a possibility that, depending on where they obtained the image, someone might be trying to install malware on their target machine by exploiting a recent UEFI vulnerability. Which means that an application that creates boot media ''should'' know, in near real-time, about UEFI bootloaders that have been revoked, so it can warn the user about it.
+
+But even for machines that are connected to the internet and that run an OS that perform DBX updates in the background, users might also want to know beforehand, if they attempt to boot a media that was created with a bootloader that happens to have been recently revoked, that they are likely to get a Secure Boot error then. Which means that an application that creates boot media should also know about UEFI bootloaders that have been revoked, in near real-time, so they can also warn the user about an error they are likely to get. 
+
+For all these reasons (and also because the target machine's DBX and the DBX on the machine where Rufus runs are not guaranteed to be in sync, or even relevant to the same UEFI architecture &mdash; think creating an ARM64 boot media on an x64 PC for instance), Rufus includes the '''complete''' UEFI revocation database (the DBX) at the time the release was built, so that it can check for revocations when parsing UEFI bootloaders. But, for these revocation checks to be comprehensive, Rufus also needs to know about any DBX update that has happened since then.
+
+Which is why, when the UEFI forum updates the DBX (which is something that does happen on a regular basis, because, as mentioned above, '''new exploitable Secure Boot vulnerabilities are discovered all the time'''), Rufus also needs to know about it, so that if the DBX gets updated on Day D, then pretty much every person that runs Rufus after Day D can be warned if they use an image that uses that revoked UEFI bootloader, even if no new version of Rufus has been published (or even if a new version of Rufus has been published with that DBX update, but the user has not yet updated to that version).
+
+And that is why, from time to time, you will see Rufus request a download of these DBX files, which is done so that Rufus makes sure that you can be alterted to the very latest Secure Boot bootloader revocations.
+
 == Why does Rufus warn about Secure Boot security violations, even on ISOs that were downloaded from Microsoft? ==
 
 === Preamble ===
