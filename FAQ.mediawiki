@@ -79,7 +79,7 @@ The quick summary of this is that I do '''NOT''' have control over the ads that 
 
 Especially, if you see misleading ads such as ones with a fake download button, I should be reported as violating Google's policies against scamming. And, as much as you may believe otherwise, I guarantee you that there is no tuning, that Google provides, to enable or disable ads with a fake download button from being allowed (because if there was, you bet that I would make sure they never, ever display). 
 
-Now, the longer explanation is that I chose to go with Google Adsense as my advertiser (which means that, ultimately, Google controls the ads it places on the website, not me), precisely because, as the most prominent ad broker in the business, and with the level of resources that a company like Google should be able to muster, I estimate that if there exists one entity that should be better positionned to filter out scammy and deceptive ads better than anybody else, it has to be Google.
+Now, the longer explanation is that I chose to go with Google AdSense as my advertiser (which means that, ultimately, Google controls the ads it places on the website, not me), precisely because, as the most prominent ad broker in the business, and with the level of resources that a company like Google should be able to muster, I estimate that if there exists one entity that should be better positioned to filter out scammy and deceptive ads better than anybody else, it has to be Google.
 
 But of course, as efficient as Google's filtering is (and as duplicit Google's, or any other ad broker's interest on the matter can be, since it may of course be in their interest to have visitors click on deceptive ads to boost their cut of the ad revenue), there's only so far Google can go on their own to filter deceptive ads. So, if you do see one on the Rufus website, I will kindly ask that '''you''' report it to Google to the link I highlighted above, as this is the only way to ensure that these kind of unwanted ads are weeded out (and I'm afraid that it is the person who actually gets the deceptive ad that needs to report on the matter, as Google may need a follow up, and I simply can't serve as an intermediary with regards to alleged deceptive content, that I can neither validate or vouch for, and for which I may have to provide identifying details regarding the visitor, that I just don't have).
 
@@ -129,7 +129,7 @@ Now, if you're still confused about what the above means, then you should probab
 
 That's because the way Rufus detects whether it should run in portable or regular mode is by checking the '''file name''' of the executable. The way it works is like this: if the file name contains the letter <code>p</code>, then the code will run in portable mode. And if there is no <code>p</code>, then regular mode is used. As a matter of fact, on the web server, the download for the portable version used to be a mere symbolic link to the regular version, with a <code>p</code> added to the name, so of course the binaries will always be identical.
 
-But there's nothing fancy or mysterious about this method - software like Busybox has been doing this for years and you shouldn't freak out, or tell me that there an issue with the downloads, on account that the size and content of the portable and regular version of Rufus are exactly the same. There exist many ways to make the exact same executable behave in completely different manners, through external factors, such as its file name...
+But there's nothing fancy or mysterious about this method - software like BusyBox has been doing this for years and you shouldn't freak out, or tell me that there an issue with the downloads, on account that the size and content of the portable and regular version of Rufus are exactly the same. There exist many ways to make the exact same executable behave in completely different manners, through external factors, such as its file name...
 
 == What languages are natively supported by Rufus? ==
 
@@ -200,10 +200,10 @@ If you are being directed to this entry, it's probably because you tried to subm
 While I '''genuinely''' appreciate your willingness to contribute to Rufus, and help with its localisation, and I also appreciate that it can be frustrating to see that the language you are interested may keep untranslated strings for months, I'm afraid that I can't accept your contribution for the following reasons:
 
 # I very much want to '''group''' translation updates into a specific timeframe where I actually can allocate time to take care of it. This is because, if I were to handle translation updates piecemeal (meaning trying to get a translation update as soon as I add or modify a message), with more than 35 languages to handle, and with pretty much every new versions having a few string altered, I would literally have to spend my life dealing with translation updates (because validating and integrating a translation update in Rufus takes '''A LOT''' more time than people realise) instead of adding features or fixing bugs. For instance, even when grouping all translation requests into a specific timeframe, I estimate that I have to spend between 50 and 75 hours of work just to handle the request/validate/integration process. And no, breaking down this process would not improve the time I need to spend, but make it even worse, especially as it would not leave me with the ability to plan ahead of time.
-# Most of the unsolicited translation I recieve only handle elements that the user spotted, but tend to fail into account other elements that may have changed, but that the user may not have noticed. Especially, a lot of unsolicited translations, especially Pull Requests, do not take into account the [https://github.com/pbatard/rufus/blob/master/res/loc/ChangeLog.txt latest translation changelog] (because if they did, they would know that the proper way to send a translation update is through e-mail after using <code>pollock.exe</code>).
+# Most of the unsolicited translation I receive only handle elements that the user spotted, but tend to fail into account other elements that may have changed, but that the user may not have noticed. Especially, a lot of unsolicited translations, especially Pull Requests, do not take into account the [https://github.com/pbatard/rufus/blob/master/res/loc/ChangeLog.txt latest translation changelog] (because if they did, they would know that the proper way to send a translation update is through e-mail after using <code>pollock.exe</code>).
 # Until I start an official translation round, '''the English changes are NOT final''', meaning that there's a good chance (and it pretty much happens every time I introduce a set of new messages) that I will alter these messages, or might remove or drastically change some of them altogether. Meaning that, if you send me an unsolicited translation not long after you spotted some new messages, chances are that some of your changes are going to become obsolete and you will have to do it again. Which means more back and forth, more processing and less time to work on other things.
 # Before I start a translation round, I try to provide detailed explanatory notes to the translators about the new/updated messages, their '''context''' (which is often critical to ensure a proper translation) as well as, where possible, means to test the new/updated messages (through a test ISO or a set of steps to follow to generate the message). But because they come from unaffiliated translators, unsolicited translations do not have that information and will, by definition yet through no fault of the translator, be of lower quality than translations that have been solicited as part of a formal translation round.
-# It has happened in the past that, when there are contention/litigious issues with regards to the use of a language (for instance, if there is a language reform going on, there may be very different and contrary viewpoints as to what should and should not be used for a specific transaltion), some people try to push a political agenda under the guise of an unsolicited translation update. Obviously, I do not speak of have enough knowledge of the languages I'm trying to support in the application to be able to detect these kind of damaging political endeavours, which is why I much prefer working with established trusted translators, that I have already worked with in the past, than newcomers trying to push translation updates that may very well be biased politically.
+# It has happened in the past that, when there are contention/litigious issues with regards to the use of a language (for instance, if there is a language reform going on, there may be very different and contrary viewpoints as to what should and should not be used for a specific translation), some people try to push a political agenda under the guise of an unsolicited translation update. Obviously, I do not speak of have enough knowledge of the languages I'm trying to support in the application to be able to detect these kind of damaging political endeavours, which is why I much prefer working with established trusted translators, that I have already worked with in the past, than newcomers trying to push translation updates that may very well be biased politically.
 
 Because of all the above, it is simply not feasible for me to accept unsolicited translations.
 
@@ -295,7 +295,7 @@ And I also have to be very categorical about this, '''NO''', there do not exist 
 
 '''Note 1:''' You should no longer have to disable Secure Boot if you use Rufus 3.17 or later, as the UEFI:NTFS bootloaders being used by these versions are [https://github.com/pbatard/rufus/tree/master/res/uefi Secure Boot signed].
 
-'''Note 2:''' However, because Microsot is trying to introduce a two-tier system for Secure Boot, with 2 different Secure Boot validation chains (one for Microsoft and one for everybody else, where the Microsoft chain is somehow ''"more equal"'' than the other) '''on some systems''', you may also have to enable the ''3rd party UEFI CA'' for Secure Boot in your UEFI firmware.
+'''Note 2:''' However, because Microsoft is trying to introduce a two-tier system for Secure Boot, with 2 different Secure Boot validation chains (one for Microsoft and one for everybody else, where the Microsoft chain is somehow ''"more equal"'' than the other) '''on some systems''', you may also have to enable the ''3rd party UEFI CA'' for Secure Boot in your UEFI firmware.
 
 Also known as: ''"Surely, because it says 'Secure', it shouldn't be disabled, ever!!!"''
 
@@ -374,7 +374,7 @@ This short guide explains how you can use Rufus and [https://github.com/pbatard/
 # Once the ISO has been downloaded (or selected if you downloaded it outside of Rufus), and provided that you have a USB Flash Drive plugged in your computer, click ''START'' in Rufus and let it create your boot media.
 # Insert that boot media on the computer you want to update the Secure Boot certificates of and power up that computer.
 # Do not attempt to boot that media, but instead press <code>Del</code> or <code>F2</code> to enter your UEFI firmware settings.
-# In the UEFI firmware settings, most likely in a BIOS/Secure Boot menu, disable Secure Boot and under ''Key Management'' (or a similar menu) choose ''Setup Mode'' or ''Delete Secure Boot variables'' (or a similar entry). This is necessary so that your plaform is placed in ''Setup Mode'' which is the only mode that allows editing the Secure Boot DB and DBX certificates (along with booting into the UEFI Shell, that cannot be accomplished when Secure Boot is enabled).
+# In the UEFI firmware settings, most likely in a BIOS/Secure Boot menu, disable Secure Boot and under ''Key Management'' (or a similar menu) choose ''Setup Mode'' or ''Delete Secure Boot variables'' (or a similar entry). This is necessary so that your platform is placed in ''Setup Mode'' which is the only mode that allows editing the Secure Boot DB and DBX certificates (along with booting into the UEFI Shell, that cannot be accomplished when Secure Boot is enabled).
 # Reboot the platform and now boot into the UEFI media, which should get you into the UEFI Shell.
 # From the UEFI Shell prompt type <code>Mosby -x</code> and follow the prompts, so that your Secure Boot variables and databases are updated to the most up to date version and so that <code>PCA 2011</code> is revoked (which is what the extra `-x` option does).
 # Reboot your platform and (if needed) re-enable Secure Boot. Your platform is now secure, with <code>Windows UEFI CA 2023</code> having been installed as a valid certificate, the revocation databases updated to latest (including Microsoft's SVN), and the problematic <code>PCA 2011</code> certificate also revoked.
@@ -448,7 +448,7 @@ What's more, unless your USB Flash Drive is set by the manufacturer to behave as
 
 == Do you plan to add USB → ISO creation support? ==
 
-i.e. Do you plan to allow a feature that can reverse what Rufus does when converting a bootable ISO to bootale USB, so that a bootable ISO can be created back again?
+i.e. Do you plan to allow a feature that can reverse what Rufus does when converting a bootable ISO to bootable USB, so that a bootable ISO can be created back again?
 
 This was added in Rufus 4.10. If you show the advanced drive properties, and you have a compatible USB or VHD drive selected, then you can click the "save" icon next to it to save the drive content to an ISO.
 
@@ -472,7 +472,7 @@ What this means is that the only options you find there are ones that prevent so
 
 In other words, if the feature you want to add or remove does '''not''' block the installation process of Windows, I am not planning to add it to the ''Windows User Experience'' dialog ever, because I consider that it falls under the category of customisation options that can be performed by the user after Windows have been installed, and there are simply way too many customisation options that many users will want to see configured differently, so it would make no sense to try to shove them all on onto the ''Windows User Experience'' dialog anyway.
 
-Or to put it more succintly: If what you request can be achieved post install, '''and it does not stop the installation process''', it will not be added to the ''Windows User Experience'' dialog.
+Or to put it more succinctly: If what you request can be achieved post install, '''and it does not stop the installation process''', it will not be added to the ''Windows User Experience'' dialog.
 
 == Could you please provide a way to bypass &lt;Windows restriction X&gt; just like you did for TPM and the other stuff? ==
 
@@ -510,7 +510,7 @@ If your drive is still not detected, the log (which can be accessed by clicking 
 
 You may see this specific error in Rufus' log if there are more than 64 drives (either physical '''or virtual''') currently mounted on your system as Rufus intentionally limits the range of drive it may be able to access so that an application error cannot result in a wrong drive being overwritten by mistake.
 
-This is usually not an issue, as very few people use systems where they need more than 64 drives. However, it is possible to run into this issue when using the XBox PC Game application because it may create lots of hidden Virtual Drives in the background without unmounting them (see [https://github.com/pbatard/rufus/issues/2029#issuecomment-1229221974 this entry for details]). It is also possible that other applications may create a large amount of Virtual Drives thus resulting in this issue.
+This is usually not an issue, as very few people use systems where they need more than 64 drives. However, it is possible to run into this issue when using the Xbox PC Game application because it may create lots of hidden Virtual Drives in the background without unmounting them (see [https://github.com/pbatard/rufus/issues/2029#issuecomment-1229221974 this entry for details]). It is also possible that other applications may create a large amount of Virtual Drives thus resulting in this issue.
 
 If you are seeing this error, you may try to reboot your computer or temporarily stop services that are creating Virtual Drives to see if that helps.
 
@@ -582,7 +582,7 @@ If the above still isn't enough to convince you, then maybe the following will: 
 
 == Rufus can't detect/format my drive and reports that it is read-only or contains no media ==
 
-I'm afraid your device is most likely dead. Or, in '''some''' limited cases where the device is reported read-only, it may mean you have a strong bitlocker policy enforced on your computer (see last paragraph).
+I'm afraid your device is most likely dead. Or, in '''some''' limited cases where the device is reported read-only, it may mean you have a strong BitLocker policy enforced on your computer (see last paragraph).
 
 The way a USB drive dies is usually that the flash memory gives out (because it has a '''limited''' number of rewrites before it's going to fail), and when that happens, the USB controller from the device, which is usually a generic microchip that is either the same or similar to the microchips that you would find on USB card readers, will detect that it is no longer able to access the memory, and, just like a card reader, report either that it is no longer able to detect a memory media or that it has become read-only.
 
@@ -590,7 +590,7 @@ In the Rufus log, for the first case, this will usually produce the message: ''D
 
 If you see these issues, it's probably time to purchase a new USB flash drive, because it is very unlikely that you will be able to use this one again. And, no, Rufus did not have anything to do with destroying your drive. Flash memory does have a very limited life, and things with a limited life tend to fail as you use them. See also the [[FAQ#user-content-Help_Rufus_damaged_my_flash_drive|previous entry]].
 
-Now, if your error is that the device is reported read-only, one last possibility is that you have a strong bitlocker policy enforced on Windows (which it needs to be pointed out is '''not''' something that is expected to be the case for a consumer installation of Windows, especially a standard one, but something that '''some''' strict corporate environments may add as a global policy), in which case attempts to format or repartition the drive will fail with a read-only message and, of course, because of the way the policy is designed, any drive that is not using bitlocker is set by the OS as read-only. If that is the case then, you either need to disable the bitlocker policy of preventing write access to non-bitlocker protected drive or use the drive on a computer that is not subject to this policy.
+Now, if your error is that the device is reported read-only, one last possibility is that you have a strong BitLocker policy enforced on Windows (which it needs to be pointed out is '''not''' something that is expected to be the case for a consumer installation of Windows, especially a standard one, but something that '''some''' strict corporate environments may add as a global policy), in which case attempts to format or repartition the drive will fail with a read-only message and, of course, because of the way the policy is designed, any drive that is not using BitLocker is set by the OS as read-only. If that is the case then, you either need to disable the BitLocker policy of preventing write access to non-BitLocker protected drive or use the drive on a computer that is not subject to this policy.
 
 Potentially, you can '''try''' the following, but it needs to be pointed out that doing so will be at your own risks:
 
@@ -649,7 +649,7 @@ For all these reasons (and also because the target machine's DBX and the DBX on 
 
 Which is why, when the UEFI forum updates the DBX (which is something that does happen on a regular basis, because, as mentioned above, '''new exploitable Secure Boot vulnerabilities are discovered all the time'''), Rufus also needs to know about it, so that if the DBX gets updated on Day D, then pretty much every person that runs Rufus after Day D can be warned if they use an image that uses that revoked UEFI bootloader, even if no new version of Rufus has been published (or even if a new version of Rufus has been published with that DBX update, but the user has not yet updated to that version).
 
-And that is why, from time to time, you will see Rufus request a download of these DBX files, which is done so that Rufus makes sure that you can be alterted to the very latest Secure Boot bootloader revocations.
+And that is why, from time to time, you will see Rufus request a download of these DBX files, which is done so that Rufus makes sure that you can be alerted to the very latest Secure Boot bootloader revocations.
 
 == Why does Rufus warn about Secure Boot security violations, even on ISOs that were downloaded from Microsoft? ==
 
@@ -657,7 +657,7 @@ And that is why, from time to time, you will see Rufus request a download of the
 
 In 2023 and 2024, it was discovered that the bootloaders Microsoft use to boot or install Windows contained major security vulnerabilities that could be exploited by malicious actors to defeat Secure Boot and install persistent UEFI malware. This is a Microsoft bug (because, just like everybody else, it's not because you are Microsoft that you can make bootloading code bulletproof. Vulnerabilities are going to be found in complex code. '''Always'''.) that applies to pretty much all the ISOs that Microsoft released before 24H2 (and it should be noted that, per [https://support.microsoft.com/en-us/topic/kb5025885-how-to-manage-the-windows-boot-manager-revocations-for-secure-boot-changes-associated-with-cve-2023-24932-41a975df-beb2-40c1-99a3-b3ff139f832d KB5025885], even the bootloaders used on the 24H2 ISOs should be considered revoked).
 
-As a result, and since Secure Boot uses dynamic revocation, in which the Secure Boot revocation list is '''constantly''' being updated behid the scenes by your OS (even if you, as a user, are not being made aware of it), on a properly up to date Secure Boot system, the Microsoft bootloaders '''should''' be detected as having been revoked and produce a <code>Security Violation</code> or similar error on boot, when Secure Boot is enabled.
+As a result, and since Secure Boot uses dynamic revocation, in which the Secure Boot revocation list is '''constantly''' being updated behind the scenes by your OS (even if you, as a user, are not being made aware of it), on a properly up to date Secure Boot system, the Microsoft bootloaders '''should''' be detected as having been revoked and produce a <code>Security Violation</code> or similar error on boot, when Secure Boot is enabled.
 
 Therefore, so that users are not surprised when that happens, Rufus does produce a warning (this is not an error) when it detects that an ISO uses a bootloader that has been revoked.
 
@@ -721,7 +721,7 @@ However, Rufus user '''Jim Woodring''' indicates that, if you really need to, yo
 
 == Why doesn't Rufus recommend DD mode over ISO mode for ISOHybrid images? Surely DD is better! ==
 
-Congratulations. If you are coming to this FAQ with the idea that DD mode has no drawbacks, then you have drunk the [https://manpages.debian.org/stretch/syslinux-utils/isohybrid.1 ISOhybrid] kool aid, which has been a [https://bugs.launchpad.net/ubuntu/+source/casper/+bug/1895131 '''massive plague'''] for people who are effectively trying to ensure that users can actually create a bootable drive in the best possible condition, without being constrained to the shortcomings of a ''"one method to rule them all"'' fallacy.
+Congratulations. If you are coming to this FAQ with the idea that DD mode has no drawbacks, then you have drunk the [https://manpages.debian.org/stretch/syslinux-utils/ISOHybrid.1 ISOHybrid] kool aid, which has been a [https://bugs.launchpad.net/ubuntu/+source/casper/+bug/1895131 '''massive plague'''] for people who are effectively trying to ensure that users can actually create a bootable drive in the best possible condition, without being constrained to the shortcomings of a ''"one method to rule them all"'' fallacy.
 
 And here, I hear you protesting: ''"But <code>dd</code> is a lot faster than copying individual files, and it enables the use of a native Linux file system as well as an ESP, plus it makes sure that the resulting drive is a bit for bit copy of the one created by the person who produced the ISO. How could this not objectively be the better option???"''
 
@@ -731,13 +731,13 @@ Furthermore, whereas pretty much any OS provides native tools to '''easily''' cr
 
 There is also the problem of restricting the media you create to UEFI boot only, which can be very desireable to do (to prevent installing your OS in BIOS/Legacy/CSM mode when you wanted to install it in UEFI mode), but that can only be accomplished if you can set the partition scheme to GPT... whereas most ISOHybrid media is designed to boot from either BIOS or UEFI and therefore uses MBR.
 
-Oh, and you can of course forget about adding any extra content (such as, say, proprietary Wifi firmware binaries, which you may need to load in order for your platform to have connectivity during installation), or a persistent partition, or using a bootable drive for data on Windows, if it was written in DD mode. For instance, one can't simply use DD mode to install a generic Linux distribution on the Raspberry Pi, whereas, when that same distribution supports ISO mode, one can just take the vanilla ISO, add the handful of extra files that are required for Pi boot (which of course would be '''impossible''' to accomplish in DD mode) and install that OS [https://www.raspberrypi.org/forums/viewtopic.php?f=50&t=282839 in the same manner as you would do on a PC].
+Oh, and you can of course forget about adding any extra content (such as, say, proprietary WiFi firmware binaries, which you may need to load in order for your platform to have connectivity during installation), or a persistent partition, or using a bootable drive for data on Windows, if it was written in DD mode. For instance, one can't simply use DD mode to install a generic Linux distribution on the Raspberry Pi, whereas, when that same distribution supports ISO mode, one can just take the vanilla ISO, add the handful of extra files that are required for Pi boot (which of course would be '''impossible''' to accomplish in DD mode) and install that OS [https://www.raspberrypi.org/forums/viewtopic.php?f=50&t=282839 in the same manner as you would do on a PC].
 
-Another nail in the coffin of "DD is better", is that you cannot add runtime content validation, which is something that Rufus can add to any UEFI based media (through [https://github.com/pbatard/uefi-md5sum UEFI MD5SUm]) to enable '''boot-time''' check that your media has not been corrupted, which, given the unreliable nature of flash based USB drives, is arguably much better than a once-off write-time check. Writing an ISOHybrid in DD mode can never give you that.
+Another nail in the coffin of "DD is better", is that you cannot add runtime content validation, which is something that Rufus can add to any UEFI based media (through [https://github.com/pbatard/uefi-md5sum UEFI MD5Sum]) to enable '''boot-time''' check that your media has not been corrupted, which, given the unreliable nature of flash based USB drives, is arguably much better than a once-off write-time check. Writing an ISOHybrid in DD mode can never give you that.
 
-Finally, when using GPT as a partition scheme, using <code>dd</code> to write an ISOhybrid image will imediately result in a "broken" drive, on account that the backup GPT table will not be written where it should (in the very last 33 sectors of the drive) unless you use a drive that is the exact same size as the image, which is never ever the case. This means that, should a UEFI firmware be pedantic (and some are!), it may very well choose not to boot the drive altogether, on account that the GPT is broken. So much for DD mode being a panacea!
+Finally, when using GPT as a partition scheme, using <code>dd</code> to write an ISOHybrid image will immediately result in a "broken" drive, on account that the backup GPT table will not be written where it should (in the very last 33 sectors of the drive) unless you use a drive that is the exact same size as the image, which is never ever the case. This means that, should a UEFI firmware be pedantic (and some are!), it may very well choose not to boot the drive altogether, on account that the GPT is broken. So much for DD mode being a panacea!
 
-The above often results in a first time experience, for Windows users who are trying to try or transition to Linux, that can be very subpar and it is very unfortunate, though not entirely surprising, that a lot of Linux maintainers have so far been turning a deaf ear to the plight of said users, by disimissing these issues as something unfamiliar users should just "plow through", on account of treating ISOHybrids as a mere DD image (which is what the Manjaro and PopOS maintainers currently do) making their own lives so much easier...
+The above often results in a first time experience, for Windows users who are trying to try or transition to Linux, that can be very subpar and it is very unfortunate, though not entirely surprising, that a lot of Linux maintainers have so far been turning a deaf ear to the plight of said users, by dismissing these issues as something unfamiliar users should just "plow through", on account of treating ISOHybrids as a mere DD image (which is what the Manjaro and PopOS maintainers currently do) making their own lives so much easier...
 
 Still, because we do believe that Windows users should have the best experience when creating a bootable drive, and not be confronted with something very unexpected that will leave them, at best, inconvenienced, or, at worst, believing that their drive is "broken", where possible, Rufus will continue to recommend ISO mode over DD mode (while obviously still giving the '''choice''', for users who wish to do so, to write their ISOHybrid in DD mode).
 
@@ -795,9 +795,9 @@ Once you have set ''Target system'' to the type of system used by the PC you are
 
 Finally, please note that, if you are booting from a UEFI system, you may also have to <u>temporarily</u> disable Secure Boot in your firmware parameters, but you should usually have a Secure Boot notice if this is needed (and Rufus will also tell you if it created a drive that requires you to <u>temporarily</u> disable Secure Boot).
 
-== This PC doesn't currenty meet Windows 11 system requirements ==
+== This PC doesn't currently meet Windows 11 system requirements ==
 
-[[images/popcnt_sse42.png|none|frame|Error screenshot for "This PC doesn't currenty meet Windows 11 system requirements"]]
+[[images/popcnt_sse42.png|none|frame|Error screenshot for "This PC doesn't currently meet Windows 11 system requirements"]]
 
 If you see the above prompt when trying to perform an in-place upgrade to Windows 11 24H2, with either a report of one, or both, of:
 
@@ -1106,15 +1106,15 @@ If that is the case, you should answer <tt>Yes</tt> and on the ''YaST2'' prompt 
 
 ==== Live media issues ====
 
-Note: This also affects openSuse Live derivatives such as Mandriva or Gnome.
+Note: This also affects openSUSE Live derivatives such as Mandriva or Gnome.
 
-Because the openSuse Live media detection process is [https://github.com/pbatard/rufus/issues/478#issuecomment-87504806 incompatible with a FAT filesystem], it is not possible for Rufus to convert openSuse based live media to bootable USB using its regular method.
+Because the openSUSE Live media detection process is [https://github.com/pbatard/rufus/issues/478#issuecomment-87504806 incompatible with a FAT filesystem], it is not possible for Rufus to convert openSUSE based live media to bootable USB using its regular method.
 
 If the ISO was created as hybrid, you may, however, be able to create a bootable USB image by disabling ISO support (<code>Alt-I</code>) and using <code>DD-Image</code> mode, or selecting "Write in DD-Image mode" when prompted.
 
 == I'm using an ISO with a checksum validation test and the test fails despite using DD mode in Rufus! ==
 
-This is a problem that is described in greater details in this [https://github.com/QubesOS/qubes-issues/issues/2051 QubeOS issue].
+This is a problem that is described in greater details in this [https://github.com/QubesOS/qubes-issues/issues/2051 Qubes OS issue].
 
 The checksum error has to do with the fact that almost any recent ISOHybrid image, that contains a checksum validation test, supports UEFI boot and therefore will have a small FAT32 partition. And the root of the issue is that:
 
@@ -1145,9 +1145,9 @@ Finally, in case you are having issues with your internet connectivity (corporat
 
 If you have a USB drive that is plugged regularly on your computer, and that you want to make sure not to format with Rufus, even accidentally, you can actually tell Rufus to always ignore this drive so that it will never get listed. Note however that this can only apply to USB drives, and not non USB hardware (such as virtual drives).
 
-To filter out a USB drive, you first need to obtain its VID and PID, which you can get from the Rufus log (these will be the XXXX:YYYY values listed on the <code>Found USB device ...</code> line in yhe log).
+To filter out a USB drive, you first need to obtain its VID and PID, which you can get from the Rufus log (these will be the XXXX:YYYY values listed on the <code>Found USB device ...</code> line in the log).
 
-Then, once you have that, if using the regular version, you should create a new <code>IgnoreUsb##</code> <code>DWORD (32 bit) Value</code> in the registy, where <code>##</code> is a numeric value from <code>01</code> to <code>08</code>, under <code>Computer\HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\</code> and set it to the <code>VID:PID</code> value of your device.
+Then, once you have that, if using the regular version, you should create a new <code>IgnoreUsb##</code> <code>DWORD (32 bit) Value</code> in the registry, where <code>##</code> is a numeric value from <code>01</code> to <code>08</code>, under <code>Computer\HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\</code> and set it to the <code>VID:PID</code> value of your device.
 
 For instance, if you saw a line such as <code>Found USB device 'Mushkin Ventura Ultra USB Device' (174C:55AA) [ID]</code> in your log, then you can create a <code>Computer\HKEY_CURRENT_USER\Software\Akeo Consulting\Rufus\IgnoreUsb01</code> <code>DWORD</code> registry entry and if you set its value to <code>174C55AA</code> (in hexadecimal), the next time you run Rufus, you will see a line like:
 
@@ -1202,7 +1202,7 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Alt</code>-<code>E</code>* (v2.0 or later) - Enable dual BIOS+UEFI mode for Windows installation media. For the reason why dual BIOS+UEFI is disabled by default, see [[FAQ#why-doesnt-rufus-create-a-windows-installation-usb-that-can-be-booted-in-dual-biosuefi-mode|here]]<br/>
 * <code>Alt</code>-<code>F</code> - Enable fixed disk detection (v1.3.4 or earlier)/Enable USB HDD detection (v1.4.0 or later):<br/>This is the same as enabling <tt>List fixed (non flash) or unpartitioned USB disks</tt> (v1.3.4 or earlier) or <tt>List USB Hard Drives</tt> (v1.4.0 or later) in the advanced options. <br/>
 * <code>Ctrl</code>-<code>Alt</code>-<code>F</code> (v2.8 or later) - Enable the listing of non-USB '''removable''' disks (such as eSATA or Thunderbolt or even internal HDDs/SSDs that have been marked as removable by the BIOS). '''If you CHOOSE to use this 100% UNSUPPORTED feature, you do it at your own personal risk, and if you happen to lose data as a result, the blame resides entirely with you. YOU HAVE BEEN WARNED!'''<br/>
-* <code>Alt</code>-<code>G</code>* (v3.11 or later) - Toggle VHD detection:<br/>By default, mounted Virtual Hard Drives (e.g. Microsoft or VMWare) are enumerated for use by Rufus. With this option, you can prevent them from being listed.<br/>
+* <code>Alt</code>-<code>G</code>* (v3.11 or later) - Toggle VHD detection:<br/>By default, mounted Virtual Hard Drives (e.g. Microsoft or VMware) are enumerated for use by Rufus. With this option, you can prevent them from being listed.<br/>
 * <code>Alt</code>-<code>H</code>* (v3.12 or later) - Toggle the computation of the SHA-512 digest.<br/>
 * <code>Alt</code>-<code>I</code> (v1.4.7 or later) - Toggle ISO image support:<br/>By default, when an ISO image can be used as both a regular bootable ISO (Syslinux, WinPE, ...) or bootable flat disk image (DD), Rufus will propose the former method, as default, when copying the data (while still leaving you the option to select DD if you wish). With this option, you can disable ISO mode altogether to force DD image writing without being prompted.<br/>
 * <code>Alt</code>-<code>J</code> (v1.4.3 or later) - Toggle Joliet support for ISO9660 images:<br/>Some ISOs (e.g. Ubuntu) have Joliet extensions but expect applications not to use them, due to their reliance on filenames that are greater than 64 chars (the Joliet max length for a file name). This option allows users to ignore Joliet when using such images.<br/>
@@ -1218,7 +1218,7 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Alt</code>-<code>T</code>* (v2.3 or later) - Preserve timestamps when extracting ISO content.<br/>
 * <code>Alt</code>-<code>U</code>* (v1.4.7 or later) - Use '''PROPER''' units when displaying sizes, instead of the whole Kibi/Gibi nonsense.<br/>
 * <code>Alt</code>-<code>V</code>* (v3.6 or later) - Use [https://docs.microsoft.com/en-us/windows/win32/vds/virtual-disk-service-portal VDS] for partitioning and formatting '''[EXPERIMENTAL]''' (or, from v2.3 to v2.18, save selected device to '''UNCOMPRESSED''' VHD).<br/>
-* <code>Alt</code>-<code>W</code>* (v2.0 or later) - Enable VMWare disk detection.<br/>
+* <code>Alt</code>-<code>W</code>* (v2.0 or later) - Enable VMware disk detection.<br/>
 * <code>Alt</code>-<code>X</code> - (v3.0 or later) Delete the <code>NoDriveTypeAutorun</code> key on exit:<br/>This key is used to disable Windows popup messages when an USB drive is plugged in. Rufus does modify it through the use of Local Group Policies. This is only really useful if the app crashed.<br/>
 * <code>Alt</code>-<code>Y</code> (v2.18 or later) - Force the check for update to be successful:<br/>This is only useful if you are working on a translation and want to check the content of the check for update dialog.<br/>
 * <code>Alt</code>-<code>Z</code> (v2.6 or later) - Zap (zero) the whole target device.<br/>
@@ -1228,7 +1228,7 @@ Note: If a cheat mode has a star (*), it means it gets preserved between runs.
 * <code>Alt</code> (v3.7 or later) - Can be used on '''some''' operations to switch between percent completed/transfer speed/time remaining.
 * <code>Ctrl</code>-<code>L</code> - Opens the log window (same action as pressing the 'Log' button left of START).
 * <code>Ctrl</code>-<code>P</code>* (v3.22 or later) - Preserve the log between sessions.
-* <code>Ctrl</code>-<code>SELECT</code> (v3.11 or later) - After having selected an ISO, this can be used to provide the path to a zip archive (only .zip files are supported for now) containing extract content that you want to extract "as is" on top of the extracted ISO image content. Obviously this only works when writing an image in ISO mode. Also it is your responsability to ensure that the destination drive had enough space for this additional content, as Rufus will not do that for you.
+* <code>Ctrl</code>-<code>SELECT</code> (v3.11 or later) - After having selected an ISO, this can be used to provide the path to a zip archive (only .zip files are supported for now) containing extract content that you want to extract "as is" on top of the extracted ISO image content. Obviously this only works when writing an image in ISO mode. Also it is your responsibility to ensure that the destination drive had enough space for this additional content, as Rufus will not do that for you.
 
 == Registry settings ==
 
@@ -1281,6 +1281,6 @@ Thus, if you want to use Rufus, I would advise using an alternative from the ite
 * [https://www.sophos.com/en-us/lp/endpoint.aspx Sophos Endpoint Protection]
 * [https://www.sophos.com/en-us/products/intercept-x.aspx Sophos Intercept-X] (Starting to get the trend yet? In short: '''Don't''' use Sophos)
 * [http://www.trendmicro.com/us/enterprise/product-security/officescan/ Trend Micro OfficeScan] and some other versions of Trend Anti Virus.
-* [http://www.uwe-sieber.de/usbdlm_e.html USB Drive Letter Manager] (USBLDM)
+* [http://www.uwe-sieber.de/usbdlm_e.html USB Drive Letter Manager] (USBDLM)
 * [https://safelyremove.com/index.htm USB Safely Remove]
 * [https://technet.microsoft.com/en-us/library/ff356869.aspx Windows' ReadyBoost] (if enabled on the drive you are trying to format)
