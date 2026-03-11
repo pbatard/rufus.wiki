@@ -1114,7 +1114,7 @@ If the ISO was created as hybrid, you may, however, be able to create a bootable
 
 == I'm using an ISO with a checksum validation test and the test fails despite using DD mode in Rufus! ==
 
-This is a problem that is described in greater details in this [https://github.com/QubesOS/qubes-issues/issues/2051 Qubes OS issue].
+This is a problem that is described in greater details in [https://github.com/QubesOS/qubes-issues/issues/2051 this Qubes OS issue].
 
 The checksum error has to do with the fact that almost any recent ISOHybrid image, that contains a checksum validation test, supports UEFI boot and therefore will have a small FAT32 partition. And the root of the issue is that:
 
@@ -1124,6 +1124,8 @@ The checksum error has to do with the fact that almost any recent ISOHybrid imag
 Because of this, and through no fault of the utility who created the drive, the image does get altered after it is copied on disk. It doesn't matter if you used something like Win32 Disk Imager, or created the image on Linux using <code>dd</code> and then plugged it on a Windows machine, it's just the '''default behaviour of Windows''' to alter the content of flash drives...
 
 As such, the only way to get a checksum that works is to have the distro maintainers acknowledge the issue, and update their checksum validation to ensure that the content that may get altered by Windows is excluded.
+
+Alternatively, if the ISOHybrid image is using GPT, then any "dumb" sector-by-sector validation will break if the media was ever inserted on a Windows platform, on account that a GPT-based ISOHybrid can '''NEVER''' produce a UEFI-specs compliant drive when writted in DD mode (and that Windows automatically fixes the GPT records as a result). This is furthed described in [https://bugzilla.redhat.com/show_bug.cgi?id=2420697 this Red Hat bug].
 
 == Rufus says that the download files for Syslinux/GRUB are missing on the server! ==
 
