@@ -73,7 +73,7 @@ This option is no longer available at this stage, as we consider that we have no
 '''IMPORTANT: Starting with version 3.2 you should NOT edit <code>rufus.loc</code> directly but use Pollock and Poedit instead, as advised below.'''
 
 # Make sure you have Poedit installed in the default location. If you don't have Poedit installed, download it from [https://poedit.net/download here].
-# Download the latest <code>pollock.exe</code> from [https://files.akeo.ie/pollock/pollock-1.6.exe here].
+# Download the latest <code>pollock.exe</code> from [https://files.akeo.ie/pollock/pollock-1.7.exe here].
 # Save it to the directory that you will use to carry out your translation work. Be mindful that Pollock might erase any previous translation files and data that exists there.
 # Launch Pollock and follow the instructions on the screen. Entries that require editing should be highlighted in orange in the right part of Poedit.
 # Make sure you have a look at the [https://github.com/pbatard/rufus/blob/master/res/loc/ChangeLog.txt Translation Changelog] that lists all the changes that occurred between the existing version of the translation and the one you are updating to. Especially, the Changelog may contain details on how you can proceed to display the new messages from within the application. Please make sure you translate/update '''ALL''' the messages mentioned in the Changelog or I will not be able to accept your translation!
