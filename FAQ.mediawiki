@@ -495,7 +495,7 @@ And unless the 2 conditions above are met, I'm afraid that your request to bypas
 
 Because it '''designed''' to be used by people who are familar with drive formatting as well as other '''basic''' Windows disk-level tasks, the Rufus UI is based on the disk formatting UI that Microsoft has been using since the 2000's:
 
-[[images/vhd_1.png|none|frame|Creating a VHD in Disk Manager]]
+[[images/windows_format_dialog.png|none|frame|Windows' default format dialog]]
 
 To us, it does make a lot of sense for Rufus to try to follow a UI that most Windows users are supposed to be familiar with, and add a few extra elements here and there, in a manner that doesn't distract too much from the original Microsoft-designed UI. So that is the reason why the Rufus UI is designed the way it is, instead of trying to follow the latest ephemereal fashion trends in UI design (such as ''slide-by-slide'' screens and whatnot) to end up with something that may look more "intuitive" or "modern" to some, but will be unfamiliar to everybody.
 
