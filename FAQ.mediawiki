@@ -491,6 +491,22 @@ Which means that, if you want Rufus to bypass &lt;Windows restriction X&gt;, it 
 
 And unless the 2 conditions above are met, I'm afraid that your request to bypass &lt;Windows restriction X&gt; will not happen in Rufus, as we simply don't have the scope to reverse-engineer or hack the Windows installation process.
 
+== Your UI sucks! Could you please redesign the Rufus UI to make it more "intuitive"? ==
+
+Because it '''designed''' to be used by people who are familar with drive formatting as well as other '''basic''' Windows disk-level tasks, the Rufus UI is based on the disk formatting UI that Microsoft has been using since the 2000's:
+
+[[images/vhd_1.png|none|frame|Creating a VHD in Disk Manager]]
+
+To us, it does make a lot of sense for Rufus to try to follow a UI that most Windows users are supposed to be familiar with, and add a few extra elements here and there, in a manner that doesn't distract too much from the original Microsoft-designed UI. So that is the reason why the Rufus UI is designed the way it is, instead of trying to follow the latest ephemereal fashion trends in UI design (such as ''slide-by-slide'' screens and whatnot) to end up with something that may look more "intuitive" or "modern" to some, but will be unfamiliar to everybody.
+
+Also, because what Rufus do can incur data loss, and also because booting a media is never as trivial as people make it to be, Rufus is not designed to be an application that ''"even your grandma could use"''. Instead, we do we expect people who use it to create boot media to run into issues that they will have to sort out on their own, and therefore have a decent level of computer-literacy.
+
+And that is why we very much want the application to look obtuse to people who we estimate should '''not''' be using Rufus, if they are unable to understand the various terminology, dialogs or alerts that might be issued to them, as they will be unable to troubleshoot issues that are likely to arise when trying to boot, or, worse, lose data that they didn't want to lose.
+
+This is also the reason why Rufus also does not shy away from using advanced technical computer terminology as, if you believe this is a tool for beginners, and treat it as such, you may pay the consequences very dearly, and are probably better of not using the application altogether.
+
+In other words, the Rufus UI is designed to ''drive away'' people who shouldn't be using it in the first place, and we very much plan to keep it that way.
+
 = General Application Behaviour =
 
 == Help, my USB drive is not detected! ==
