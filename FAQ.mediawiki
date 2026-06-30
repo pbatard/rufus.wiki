@@ -239,7 +239,7 @@ At the time of the 4.15 release, the QoL options applied by Rufus are:
 * Forcefully remove Teams. Same story. It should be '''illegal''' to push your own product into the user's face just because Microsoft, the OS manufacturer, happens to also have developed a collaboration product... that everyone finds utterly dreadful.
 * Disable CoPilot. Only execs, with a flory of assistants and actual employees to fix the higher ups mistakes, think AI (which is really predictive interpolation behind the scenes and no actual "intelligence") can actually be an erzats of an assistant.
 * Disable ''"Fast Startup"'' on account that Shutdown means shut down. We kind of find it disingenuous from Microsoft to try to promote energy saving actions to users in the Windows power options, while at the same time enabling powered-standby (even if low power) by default, as opposed to actual power off. We guess that companies like Microsoft, that are heavily invested in AI, don't have that great of an interest in helping the planet reduce its energy consumption as a whole. But we do.
-* Disable Windows Phone. It's a PC.
+* Disable Windows Phone features. It's a PC.
 * Disable ads in the Start Menu. Do we really need to explain that one?
 * Disable news on account that the news channels proposed by Microsoft are dreadful anyway and clearly only a vector to generate ad revenue. It's an OS:  '''if''' the user wants news, they can open their browser.
 * Skip Edge's first run dialog because most people don't want to to be bothered when they just use Edge to download and install a different browser.
