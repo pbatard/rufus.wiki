@@ -224,6 +224,32 @@ Therefore, I very much want all of the log messages to be in English always. Oth
 
 If you are an advanced user, you can, of course, use the log to find additional information with regards to what Rufus is doing, but, because this is not targeted at regular users, this data is not meant to be localized and you will be expected to understand English if you want to use the log.
 
+== What Windows features does Rufus' QoL option enable/disable exactly? ==
+
+The ''Quality of Life'' (QoL) option, from the Windows User Experience menu of Rufus, removes what we consider a set of annoyances and default Windows behaviours, that Microsoft is trying to '''force''' unto Windows users against their will.
+
+By definition, an Operating System should be designed to be as '''unobtrusive''' as possible, by empowering its user to run the software they want (and '''only''' the software they want) without interference, and by using a sensible set of defaults. However, the recent direction of Microsoft with the Windows Operating System has been to force features, software and defaults that are a far cry from unobtrusive and sensible, to instead force onto users features that are actively degrading their overall experience with the OS.
+
+As a result we have selected a few options, that attempt to restore the unobtrusive and sensible nature that an OS should have, that get applied '''if''' you select the QoL option of the Windows User Experience menu. It should also be noted that, since none of this is accomplihed by adding/removing Windows installation files, but instead through the use of Microsoft documented methods, all of these tweaks are reversible.
+
+At the time of the 4.15 release, the QoL options applied by Rufus are:
+
+- Forcefully remove '''and disable''' OneDrive, on account that Microsoft elected not to make OneDrive optional, as they should, but instead have the OS keep reinstall and pester the user about it. This is simply '''not''' proper software design practice, especially with an application that is designed to automatically upload your private data to a third party. Because we have to forecefully disable, it to prevent it from automatically reappearing on the system, if you wish to actually use OneDrive after having applied the QoL option, you should look at the next paragraph.
+- Forcefully remove Outlook, because there again, if you just uinstall the application, Microsoft designed Windows in such a way that it keeps re-appearing. Just like browser choice, mail client choice should be should be fully optional and up to the user. You may also want to refer to the famous words of the Artemis astronauts, as they were en route to the moon: ''"I have two Microsoft Outlooks and neither one is working!"''.
+- Forcefully remove Teams. Same story. It should be '''illegal''' to push your own product into the user's face just because Microsoft, the OS manufacturer, happens to also have developed a collaboration product... that everyone finds utterly dreadful.
+- Disable CoPilot. Only execs, with a flory of assistants and actual employees to fix the higher ups mistakes, think AI (which is really predictive interpolation behind the scenes and no actual "intelligence") can actually be an erzats of an assistant.
+- Disable '''"Fast Startup"''' on account that Shutdown means shut down. We kind of find it disingenuous from Microsoft to try to promote energy saving actions to users in the Windows power options, while at the same time enabling powered-standby (even if low power) by default, as opposed to actual power off. We guess that companies like Microsoft, that are heavily invested in AI, don't have that great of an interest in helping the planet reduce its energy consumption as a whole. But we do.
+- Disable Windows Phone. It's a PC.
+- Disable ads in the Start Menu. Do we really need to explain that one?
+- Disable news on account that the news channels proposed by Microsoft are dreadful anyway and clearly only a vector to generate ad revenue. It's an OS:  '''if''' the user wants news, they can open their browser.
+- Skip Edge's first run dialog because most people don't want to to be bothered when they just use Edge to download and install a different browser.
+- Make the Start Menu have more pinned applications by default (as opposed to more Microsoft-pushed crap). The goal of a Star Menu is to launch applications, but it looks like Microsoft didn't get that memo.
+- Add Documents, Downloads, Network, Personal Folder, File Explorer and Settings as Start Menu shortcuts (next to the power button icon). Considering that there is loads of wasted real-estate here, and having easily accessible shortcuts on the Start Menu '''does''' make a user's life easier, one has to wonder why this isn't enabled by default.
+
+=== How can I restore OneDrive after using the QoL option? ===
+
+Because we have to forcefully '''disable''' OneDrive, to prevent Windows from silently reinstalling and running it, Rufus sets the <code>DisableFileSyncNGSC</code> registry key. Therefore, if you want to use OneDrive again, you need to go to set the <code>HKLM\Software\Policies\Microsoft\Windows\OneDrive\DisableFileSyncNGS</code> back to <code>0</code>.
+
 == How do I create a VHD drive to use with Rufus? ==
 
 === Creating and using a VHD from scratch ===
