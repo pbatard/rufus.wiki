@@ -245,10 +245,11 @@ At the time of the 4.15 release, the QoL options applied by Rufus are:
 * Skip Edge's first run dialog because most people don't want to to be bothered when they just use Edge to download and install a different browser.
 * Make the Start Menu have more pinned applications by default (as opposed to more Microsoft-pushed crap). The goal of a Star Menu is to launch applications, but it looks like Microsoft didn't get that memo.
 * Add Documents, Downloads, Network, Personal Folder, File Explorer and Settings as Start Menu shortcuts (next to the power button icon). Considering that there is loads of wasted real-estate here, and having easily accessible shortcuts on the Start Menu '''does''' make a user's life easier, one has to wonder why this isn't enabled by default.
+* Collapse the search box into a search icon. It occupies way too much real estate on the task bar.
 
 === How can I restore OneDrive after using the QoL option? ===
 
-Because we have to forcefully '''disable''' OneDrive, to prevent Windows from silently reinstalling and running it, Rufus sets the <code>DisableFileSyncNGSC</code> registry key. Therefore, if you want to use OneDrive again, you need to go to set the <code>HKLM\Software\Policies\Microsoft\Windows\OneDrive\DisableFileSyncNGS</code> back to <code>0</code>.
+Because we have to forcefully '''disable''' OneDrive, to prevent Windows from silently reinstalling and running it, Rufus sets the <code>DisableFileSyncNGSC</code> registry key. Therefore, if you want to use OneDrive again, you need to go to set the <code>HKLM\Software\Policies\Microsoft\Windows\OneDrive\DisableFileSyncNGSC</code> back to <code>0</code>.
 
 == How do I create a VHD drive to use with Rufus? ==
 
