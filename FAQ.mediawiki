@@ -249,7 +249,7 @@ At the time of the 4.15 release, the QoL options applied by Rufus are:
 
 === How can I restore OneDrive after using the QoL option? ===
 
-Because we have to forcefully '''disable''' OneDrive, to prevent Windows from silently reinstalling and running it, Rufus sets the <code>DisableFileSyncNGSC</code> registry key. Therefore, if you want to use OneDrive again, you need to go to set the <code>HKLM\Software\Policies\Microsoft\Windows\OneDrive\DisableFileSyncNGSC</code> back to <code>0</code>.
+Because we have to forcefully '''disable''' OneDrive, to prevent Windows from silently reinstalling and running it, Rufus sets the <code>DisableFileSyncNGSC</code> registry key. Therefore, if you want to use OneDrive again, you need to set the <code>HKLM\Software\Policies\Microsoft\Windows\OneDrive\DisableFileSyncNGSC</code> back to <code>0</code>.
 
 == How do I create a VHD drive to use with Rufus? ==
 
