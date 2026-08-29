@@ -70,7 +70,7 @@ This option is no longer available at this stage, as we consider that we have no
 
 == Editing an existing translation ==
 
-'''IMPORTANT: Starting with version 3.2 you should NOT edit <code>rufus.loc</code> directly but use Pollock and Poedit instead, as advised below.'''
+'''IMPORTANT: Please be very mindful that if you contribute to a translation, and because I want to acknowledge your work, I will use the e-mail and name under which you contact me, which will therefore make it public in the Rufus repository. So please make sure that you contact me under a name/e-mail that you are okay to be made public.'''
 
 # Make sure you have Poedit installed in the default location. If you don't have Poedit installed, download it from [https://poedit.net/download here].
 # Download the latest <code>pollock.exe</code> from [https://files.akeo.ie/pollock/pollock-1.8.exe here].
