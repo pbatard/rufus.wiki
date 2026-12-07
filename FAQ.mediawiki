@@ -232,7 +232,7 @@ By definition, an Operating System should be designed to be as '''unobtrusive'''
 
 As a result we have selected a few options, that attempt to restore the unobtrusive and sensible nature that an OS should have, that get applied '''if''' you select the QoL option of the Windows User Experience menu. It should also be noted that, since none of this is accomplihed by adding/removing Windows installation files, but instead through the use of Microsoft documented methods, all of these tweaks are reversible.
 
-At the time of the 4.15 release, the QoL options applied by Rufus are:
+At the time of the 4.16 release, the QoL options applied by Rufus are:
 
 * Forcefully remove '''and disable''' OneDrive, on account that Microsoft elected not to make OneDrive optional, as they should, but instead have the OS keep reinstall and pester the user about it. This is simply '''not''' proper software design practice, especially with an application that is designed to automatically upload your private data to a third party. Because we have to forecefully disable, it to prevent it from automatically reappearing on the system, if you wish to actually use OneDrive after having applied the QoL option, you should look at the next paragraph.
 * Forcefully remove Outlook, because there again, if you just uinstall the application, Microsoft designed Windows in such a way that it keeps re-appearing. Just like browser choice, mail client choice should be should be fully optional and up to the user. You may also want to refer to the famous words of the Artemis astronauts, as they were en route to the moon: ''"I have two Microsoft Outlooks and neither one is working!"''.
