@@ -3,7 +3,7 @@ Rufus AI Policy
 
 ## Preamble
 
-Rufus has a policy of human-centric development, first and foremost, on account that, ultimately, only humans can be authors and be responsible for the quality of a contribution.
+Rufus has a policy of human-centric development, first and foremost, on account that, ultimately, only humans can be authors and responsible for the quality of a contribution.
 
 This being said, we do not discourage contributors from using assisted development with AI tools (particularly contemporary LLM-based tools) **as long as that usage is disclosed openly and in full**. 
 
