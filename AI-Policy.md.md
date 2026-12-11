@@ -29,6 +29,6 @@ Examples of such trailers:
 |GitHub Copilot|`Assisted-by: Copilot:gpt-4o`|
 |ChatGPT|`Assisted-by: ChatGPT:gpt-4o`|
 
-All submitted changes are the responsibility of the author of the pull request. The author **must** be a person and **should** be able to stand by their implementation for review and technical feedback. They should also have taken made an effort to understand the full scope of the change they are submitting.
+All submitted changes are the responsibility of the human author. The author **must** be a person and **should** be able to stand by their implementation for review and technical feedback. They should also have taken made an effort to understand the full scope of the change they are submitting.
 
 Any obfuscation or non-disclosure of AI tooling usage will be ground for rejection of contribution and, furthermore, may result in the author being blocked from any future contributions.
