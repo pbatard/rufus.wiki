@@ -1,6 +1,3 @@
-Rufus AI Policy
-===============
-
 ## Preamble
 
 Rufus has a policy of human-centric development, first and foremost, on account that, ultimately, only humans can be authors and responsible for the quality of a contribution.
